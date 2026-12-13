@@ -1,0 +1,10 @@
+{
+  "id": "CTC-bffbb1977dec",
+  "platform": "Game Boy Advance",
+  "game": "Castlevania: Aria of Sorrow",
+  "original_mode": "1 campaign",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Make a four-Soma boss room using separate soul loadouts.",
+  "repository": "cooptheclassics/castlevania-aria-gba-toolkit"
+}
