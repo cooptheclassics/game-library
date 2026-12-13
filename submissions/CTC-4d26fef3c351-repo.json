@@ -1,0 +1,10 @@
+{
+  "id": "CTC-4d26fef3c351",
+  "platform": "Nintendo 64",
+  "game": "Rocket: Robot on Wheels",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Have four robots deliver separate physics props to a shared drop-off.",
+  "repository": "cooptheclassics/rocket-robot-nintendo-64-toolkit"
+}
