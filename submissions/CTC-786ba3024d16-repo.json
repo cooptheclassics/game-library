@@ -1,0 +1,10 @@
+{
+  "id": "CTC-786ba3024d16",
+  "platform": "PC",
+  "game": "Arx Fatalis",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Run a four-adventurer supply raid across a single underground level.",
+  "repository": "cooptheclassics/arx-fatalis-pc-toolkit"
+}
