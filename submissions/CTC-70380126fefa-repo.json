@@ -1,0 +1,10 @@
+{
+  "id": "CTC-70380126fefa",
+  "platform": "PC",
+  "game": "Tyrian",
+  "original_mode": "1–2",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Fly four ships through one fixed-scrolling wave, with optional paired formations.",
+  "repository": "cooptheclassics/tyrian-pc-toolkit"
+}
