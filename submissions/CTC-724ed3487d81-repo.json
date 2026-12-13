@@ -1,0 +1,10 @@
+{
+  "id": "CTC-724ed3487d81",
+  "platform": "Nintendo 64",
+  "game": "Harvest Moon 64",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Four farmhands share a crop field, one day clock and a shipping bin.",
+  "repository": "cooptheclassics/harvest-moon-64-toolkit"
+}
