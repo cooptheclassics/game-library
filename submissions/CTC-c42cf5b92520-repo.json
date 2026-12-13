@@ -1,0 +1,10 @@
+{
+  "id": "CTC-c42cf5b92520",
+  "platform": "Game Boy Advance",
+  "game": "Fire Emblem: The Sacred Stones",
+  "original_mode": "1 campaign",
+  "target_size": "4–8",
+  "evidence": "Code or tools",
+  "first_playable": "Split a deployed squad across four to eight commanders on one map.",
+  "repository": "cooptheclassics/fire-emblem-sacred-stones-gba-toolkit"
+}
