@@ -1,0 +1,10 @@
+{
+  "id": "CTC-7933a26b3ee5",
+  "platform": "GameCube",
+  "game": "Paper Mario: The Thousand-Year Door",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Turn one room from the Tower of Trials mod into a four-combatant party fight.",
+  "repository": "cooptheclassics/paper-mario-ttyd-gamecube-toolkit"
+}
