@@ -2486,9 +2486,9 @@
       "platform": "PlayStation",
       "game": "Vagrant Story",
       "original_mode": "1",
-      "target_size": "4",
+      "target_size": "2",
       "evidence": "Code or tools",
-      "first_playable": "Let four Riskbreakers take turns striking one multi-part boss.",
+      "first_playable": "Test two-player co-op on Windows with the USA PlayStation edition. Each player controls their own character and camera. Try shared damage in two Wine Cellar fights. Test reports and pull requests are welcome.",
       "repository": null
     },
     {
