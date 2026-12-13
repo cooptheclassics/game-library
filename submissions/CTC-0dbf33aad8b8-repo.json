@@ -1,0 +1,10 @@
+{
+  "id": "CTC-0dbf33aad8b8",
+  "platform": "GameCube",
+  "game": "Pikmin 2",
+  "original_mode": "1 story. 2 challenge/battle",
+  "target_size": "4",
+  "evidence": "4+ documented",
+  "first_playable": "Take four captains into a treasure cave on the existing multiplayer patch.",
+  "repository": "cooptheclassics/pikmin-2-gamecube-toolkit"
+}
