@@ -1,0 +1,10 @@
+{
+  "id": "CTC-71233e4998f6",
+  "platform": "PlayStation",
+  "game": "Tomb Raider III",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Turn one TRX level into a four-explorer obstacle course with timed checkpoints.",
+  "repository": "cooptheclassics/tomb-raider-iii-ps1-toolkit"
+}
