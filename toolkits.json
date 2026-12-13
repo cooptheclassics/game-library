@@ -519,7 +519,7 @@
       "target_size": "4",
       "evidence": "MP groundwork",
       "first_playable": "Start with a four-marine room clear on a Doom 64 EX map.",
-      "repository": null
+      "repository": "cooptheclassics/doom-64-nintendo-64-toolkit"
     },
     {
       "id": "CTC-7e63c7e1e98e",
@@ -539,7 +539,7 @@
       "target_size": "4–8",
       "evidence": "Code or tools",
       "first_playable": "Run one simultaneous downhill heat, initially treating other riders as non-colliding ghosts.",
-      "repository": null
+      "repository": "cooptheclassics/1080-snowboarding-nintendo-64-toolkit"
     },
     {
       "id": "CTC-ec937e9c8487",
@@ -559,7 +559,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Build a four-person temple challenge around two separated Banjo-and-Kazooie pairs.",
-      "repository": null
+      "repository": "cooptheclassics/banjo-tooie-nintendo-64-toolkit"
     },
     {
       "id": "CTC-c7ce7676710a",
@@ -569,7 +569,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Give four drivers different demolition vehicles on the same carrier route.",
-      "repository": null
+      "repository": "cooptheclassics/blast-corps-nintendo-64-toolkit"
     },
     {
       "id": "CTC-c7216d90df1b",
@@ -579,7 +579,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Defend one town against an insect wave with four independently driven vehicles.",
-      "repository": null
+      "repository": "cooptheclassics/body-harvest-nintendo-64-toolkit"
     },
     {
       "id": "CTC-d9b69dfb89bf",
