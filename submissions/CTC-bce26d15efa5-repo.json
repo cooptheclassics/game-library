@@ -1,0 +1,10 @@
+{
+  "id": "CTC-bce26d15efa5",
+  "platform": "Wii",
+  "game": "Battalion Wars 2",
+  "original_mode": "1 campaign. 2 online",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Expand one two-player co-op map to two pairs, each controlling a separate squad.",
+  "repository": "cooptheclassics/battalion-wars-2-wii-toolkit"
+}
