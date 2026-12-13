@@ -1,0 +1,10 @@
+{
+  "id": "CTC-722d265c6b37",
+  "platform": "PlayStation",
+  "game": "Azure Dreams",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Give three players familiar bodies and raid one tower floor with Koh.",
+  "repository": "cooptheclassics/azure-dreams-ps1-toolkit"
+}
