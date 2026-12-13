@@ -1,0 +1,10 @@
+{
+  "id": "CTC-0e446e0fd6be",
+  "platform": "PC",
+  "game": "Sonic Mania",
+  "original_mode": "1–2 Mania mode",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Give four runners separate abilities in an act designed around parallel upper and lower routes.",
+  "repository": "cooptheclassics/sonic-mania-pc-toolkit"
+}
