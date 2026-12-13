@@ -1,0 +1,10 @@
+{
+  "id": "CTC-6968f7af04af",
+  "platform": "PlayStation 2",
+  "game": "Ratchet & Clank",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "4+ documented",
+  "first_playable": "Use the OpenRAC four-member party to tune a four-player planet challenge.",
+  "repository": "cooptheclassics/ratchet-clank-ps2-toolkit"
+}
