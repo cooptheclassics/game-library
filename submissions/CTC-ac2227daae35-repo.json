@@ -1,0 +1,10 @@
+{
+  "id": "CTC-ac2227daae35",
+  "platform": "Nintendo Switch",
+  "game": "Metroid Dread",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Give four bounty hunters an E.M.M.I.-free route through one area and a common exit.",
+  "repository": "cooptheclassics/metroid-dread-switch-toolkit"
+}
