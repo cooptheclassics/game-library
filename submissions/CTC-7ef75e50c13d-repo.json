@@ -1,0 +1,10 @@
+{
+  "id": "CTC-7ef75e50c13d",
+  "platform": "GameCube",
+  "game": "Pikmin",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "4+ documented",
+  "first_playable": "Play one four-captain day on the US GameCube version with the existing split-screen mod.",
+  "repository": "cooptheclassics/pikmin-gamecube-toolkit"
+}
