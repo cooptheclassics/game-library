@@ -1,0 +1,10 @@
+{
+  "id": "CTC-3a0fca45c3c1",
+  "platform": "Xbox",
+  "game": "Halo 2",
+  "original_mode": "1–2 campaign, separate MP",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Split a squad across two approach routes before a single regroup checkpoint.",
+  "repository": "cooptheclassics/halo-2-xbox-toolkit"
+}
