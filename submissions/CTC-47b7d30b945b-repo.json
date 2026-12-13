@@ -1,0 +1,10 @@
+{
+  "id": "CTC-47b7d30b945b",
+  "platform": "PC",
+  "game": "Hollow Knight",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "MP groundwork",
+  "first_playable": "Run a four-knight relay in one zone. For shared boss HP, add and test enemy synchronization.",
+  "repository": "cooptheclassics/hollow-knight-pc-toolkit"
+}
