@@ -1,0 +1,10 @@
+{
+  "id": "CTC-a0b1dbbc08d1",
+  "platform": "GameCube",
+  "game": "Skies of Arcadia Legends",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "One person chooses each active party member's move, then watch the round resolve together.",
+  "repository": "cooptheclassics/skies-arcadia-gamecube-toolkit"
+}
