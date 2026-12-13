@@ -659,7 +659,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Give Mario and three partners a turn apiece in a custom encounter.",
-      "repository": null
+      "repository": "cooptheclassics/paper-mario-nintendo-64-toolkit"
     },
     {
       "id": "CTC-02abcd8f1392",
@@ -669,7 +669,7 @@
       "target_size": "4–8",
       "evidence": "Code or tools",
       "first_playable": "Put four to eight photographers on one cart and compare the best photo from each seat.",
-      "repository": null
+      "repository": "cooptheclassics/pokemon-snap-nintendo-64-toolkit"
     },
     {
       "id": "CTC-4d26fef3c351",
@@ -699,7 +699,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Assign four players different robot animals in a small enclosure with a shared objective.",
-      "repository": null
+      "repository": "cooptheclassics/space-station-silicon-valley-nintendo-64-toolkit"
     },
     {
       "id": "CTC-388f16e976f9",
@@ -709,7 +709,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Put Fox, Falco, Slippy and Peppy under player control for one all-range campaign encounter.",
-      "repository": null
+      "repository": "cooptheclassics/star-fox-64-nintendo-64-toolkit"
     },
     {
       "id": "CTC-b86d24a613fc",
