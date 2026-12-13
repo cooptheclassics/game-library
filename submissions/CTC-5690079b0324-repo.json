@@ -1,0 +1,10 @@
+{
+  "id": "CTC-5690079b0324",
+  "platform": "Sega Dreamcast",
+  "game": "Skies of Arcadia",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Give each of four players one character in a Black Pirate fight.",
+  "repository": "cooptheclassics/skies-arcadia-dreamcast-toolkit"
+}
