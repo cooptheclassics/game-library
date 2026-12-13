@@ -1,0 +1,10 @@
+{
+  "id": "CTC-0f5d95f7bdf4",
+  "platform": "PlayStation",
+  "game": "Final Fantasy IX",
+  "original_mode": "1 field / 1–2 battles",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Assign each active battle character to a player and let the host walk between fights.",
+  "repository": "cooptheclassics/final-fantasy-ix-ps1-toolkit"
+}
