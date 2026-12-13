@@ -1,0 +1,10 @@
+{
+  "id": "CTC-071d275197b3",
+  "platform": "PC",
+  "game": "FreeSpace 2",
+  "original_mode": "1 main campaign, separate MP",
+  "target_size": "4–8",
+  "evidence": "Code or tools",
+  "first_playable": "Convert one escort into two player wings, one screening fighters and one intercepting bombers.",
+  "repository": "cooptheclassics/freespace-2-pc-toolkit"
+}
