@@ -1,0 +1,10 @@
+{
+  "id": "CTC-c7216d90df1b",
+  "platform": "Nintendo 64",
+  "game": "Body Harvest",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Defend one town against an insect wave with four independently driven vehicles.",
+  "repository": "cooptheclassics/body-harvest-nintendo-64-toolkit"
+}
