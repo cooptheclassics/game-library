@@ -1,0 +1,10 @@
+{
+  "id": "CTC-388f16e976f9",
+  "platform": "Nintendo 64",
+  "game": "Star Fox 64",
+  "original_mode": "1 campaign. 4 versus",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Put Fox, Falco, Slippy and Peppy under player control for one all-range campaign encounter.",
+  "repository": "cooptheclassics/star-fox-64-nintendo-64-toolkit"
+}
