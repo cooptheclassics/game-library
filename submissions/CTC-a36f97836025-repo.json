@@ -1,0 +1,10 @@
+{
+  "id": "CTC-a36f97836025",
+  "platform": "PC",
+  "game": "Star Wars: X-Wing Alliance",
+  "original_mode": "1 story, separate MP",
+  "target_size": "4–8",
+  "evidence": "Code or tools",
+  "first_playable": "Reauthor one convoy escort for two flights of player pilots in the multiplayer simulator.",
+  "repository": "cooptheclassics/xwing-alliance-pc-toolkit"
+}
