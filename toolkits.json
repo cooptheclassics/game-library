@@ -79,7 +79,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Give each player one job-changing hero in battles.",
-      "repository": null
+      "repository": "cooptheclassics/final-fantasy-iii-nes-toolkit"
     },
     {
       "id": "CTC-7b2b4e83a579",
@@ -89,7 +89,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Four climbers tackle one vertically scrolling mountain.",
-      "repository": null
+      "repository": "cooptheclassics/ice-climber-nes-toolkit"
     },
     {
       "id": "CTC-68d7f77e63ba",
@@ -99,7 +99,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Build a four-robot boss gauntlet with different weapons and a common boss health bar.",
-      "repository": null
+      "repository": "cooptheclassics/mega-man-2-nes-toolkit"
     },
     {
       "id": "CTC-a235ff7589c6",
@@ -259,7 +259,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Give four Kongs simultaneous control on a short barrel-free jungle course.",
-      "repository": null
+      "repository": "cooptheclassics/donkey-kong-country-snes-toolkit"
     },
     {
       "id": "CTC-5850a427d51e",
@@ -269,7 +269,7 @@
       "target_size": "4–5",
       "evidence": "Code or tools",
       "first_playable": "Give each player one active party member during a boss fight.",
-      "repository": null
+      "repository": "cooptheclassics/final-fantasy-iv-snes-toolkit"
     },
     {
       "id": "CTC-77df499afe2c",
@@ -279,7 +279,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Let four players choose their jobs and command one hero in battle.",
-      "repository": null
+      "repository": "cooptheclassics/final-fantasy-v-snes-toolkit"
     },
     {
       "id": "CTC-2054d56eacb1",
@@ -289,7 +289,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Give each active party member an independent battle controller.",
-      "repository": null
+      "repository": "cooptheclassics/final-fantasy-vi-snes-toolkit"
     },
     {
       "id": "CTC-1d50cc753b32",
@@ -509,7 +509,7 @@
       "target_size": "4",
       "evidence": "MP groundwork",
       "first_playable": "Send two pairs to collect Jiggies on opposite sides of Treasure Trove Cove.",
-      "repository": null
+      "repository": "cooptheclassics/banjo-kazooie-nintendo-64-toolkit"
     },
     {
       "id": "CTC-3c9510eec00f",
