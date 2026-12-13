@@ -1,0 +1,10 @@
+{
+  "id": "CTC-f1dc888122bb",
+  "platform": "Nintendo DS",
+  "game": "Castlevania: Portrait of Ruin",
+  "original_mode": "1 story / 2 boss rush",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Expand the boss rush into two Jonathan/Charlotte pairs.",
+  "repository": "cooptheclassics/castlevania-portrait-ds-toolkit"
+}
