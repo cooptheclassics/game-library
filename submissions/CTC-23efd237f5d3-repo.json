@@ -1,0 +1,10 @@
+{
+  "id": "CTC-23efd237f5d3",
+  "platform": "Game Boy Advance",
+  "game": "Final Fantasy IV Advance",
+  "original_mode": "1 campaign",
+  "target_size": "4–5",
+  "evidence": "Code or tools",
+  "first_playable": "A controller owns each of the four or five characters active in battle.",
+  "repository": "cooptheclassics/final-fantasy-iv-gba-toolkit"
+}
