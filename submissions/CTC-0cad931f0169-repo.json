@@ -1,0 +1,10 @@
+{
+  "id": "CTC-0cad931f0169",
+  "platform": "PC",
+  "game": "Duke Nukem II",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Give four rescuers a single lock-and-key facility with a shared extraction point.",
+  "repository": "cooptheclassics/duke-nukem-ii-pc-toolkit"
+}
