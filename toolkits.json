@@ -309,7 +309,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Start with a four-Samus fight against one boss.",
-      "repository": null
+      "repository": "cooptheclassics/super-metroid-snes-toolkit"
     },
     {
       "id": "CTC-748cec8d8860",
