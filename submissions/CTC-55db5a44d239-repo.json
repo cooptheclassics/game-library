@@ -1,0 +1,10 @@
+{
+  "id": "CTC-55db5a44d239",
+  "platform": "Genesis / Mega Drive",
+  "game": "Shining Force II",
+  "original_mode": "1 campaign",
+  "target_size": "4–8",
+  "evidence": "Code or tools",
+  "first_playable": "Split deployed Force members among players for a tactical battle.",
+  "repository": "cooptheclassics/shining-force-ii-genesis-toolkit"
+}
