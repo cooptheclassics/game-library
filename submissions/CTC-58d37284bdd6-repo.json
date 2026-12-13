@@ -1,0 +1,10 @@
+{
+  "id": "CTC-58d37284bdd6",
+  "platform": "Nintendo Switch",
+  "game": "Fire Emblem: Three Houses",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Have four commanders submit orders to one allied war council before the enemy phase.",
+  "repository": "cooptheclassics/fire-emblem-three-houses-switch-toolkit"
+}
