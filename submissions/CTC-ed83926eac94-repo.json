@@ -1,0 +1,10 @@
+{
+  "id": "CTC-ed83926eac94",
+  "platform": "Game Boy Advance",
+  "game": "Metroid Fusion",
+  "original_mode": "1 campaign",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Four hunters fight a single X boss in a sealed room.",
+  "repository": "cooptheclassics/metroid-fusion-gba-toolkit"
+}
