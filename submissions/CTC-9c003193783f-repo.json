@@ -1,0 +1,10 @@
+{
+  "id": "CTC-9c003193783f",
+  "platform": "NES",
+  "game": "Contra",
+  "original_mode": "2 co-op",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Run four commandos through the opening side-scrolling segment.",
+  "repository": "cooptheclassics/contra-nes-toolkit"
+}
