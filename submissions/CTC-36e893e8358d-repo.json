@@ -1,0 +1,10 @@
+{
+  "id": "CTC-36e893e8358d",
+  "platform": "Xbox 360 / PS3 era",
+  "game": "Gears of War",
+  "original_mode": "1–2 campaign, separate MP",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Give four Delta soldiers an isolated cover defense on a custom PC map.",
+  "repository": "cooptheclassics/gears-of-war-x360-toolkit"
+}
