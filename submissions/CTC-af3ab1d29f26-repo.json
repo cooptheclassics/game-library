@@ -1,0 +1,10 @@
+{
+  "id": "CTC-af3ab1d29f26",
+  "platform": "GameCube",
+  "game": "Super Mario Sunshine",
+  "original_mode": "1",
+  "target_size": "4–8",
+  "evidence": "MP groundwork",
+  "first_playable": "Build a Delfino Plaza coin hunt from the Better Sunshine Online Dolphin fork.",
+  "repository": "cooptheclassics/super-mario-sunshine-gamecube-toolkit"
+}
