@@ -1,0 +1,10 @@
+{
+  "id": "CTC-a181401d67f4",
+  "platform": "Wii",
+  "game": "Super Mario Galaxy 2",
+  "original_mode": "1 + Co-Star Luma",
+  "target_size": "4",
+  "evidence": "MP groundwork",
+  "first_playable": "Extend the split-screen multiplayer prototype to four astronauts on one small planetoid.",
+  "repository": "cooptheclassics/super-mario-galaxy-2-wii-toolkit"
+}
