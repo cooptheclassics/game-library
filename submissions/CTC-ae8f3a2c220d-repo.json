@@ -1,0 +1,10 @@
+{
+  "id": "CTC-ae8f3a2c220d",
+  "platform": "GameCube",
+  "game": "Battalion Wars",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Let four players control existing soldiers or vehicles in one authored skirmish.",
+  "repository": "cooptheclassics/battalion-wars-gamecube-toolkit"
+}
