@@ -49,7 +49,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Start with a flat arena and four independently targeted fighters.",
-      "repository": null
+      "repository": "cooptheclassics/double-dragon-ii-nes-toolkit"
     },
     {
       "id": "CTC-e5c62442029b",
@@ -109,7 +109,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Four commandos clear one overhead segment.",
-      "repository": null
+      "repository": "cooptheclassics/super-c-nes-toolkit"
     },
     {
       "id": "CTC-5a061269c3ea",
@@ -119,7 +119,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Four plumbers clear one ground course together, with a shared scroll boundary.",
-      "repository": null
+      "repository": "cooptheclassics/super-mario-bros-nes-toolkit"
     },
     {
       "id": "CTC-c2628520d732",
@@ -129,7 +129,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Expand the compact Mario Bros. Battle room into a four-player shell-and-coin contest.",
-      "repository": null
+      "repository": "cooptheclassics/super-mario-bros-3-nes-toolkit"
     },
     {
       "id": "CTC-75ceb9f0bf2a",
@@ -139,7 +139,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Build one four-Link dungeon room with a shared key drop.",
-      "repository": null
+      "repository": "cooptheclassics/the-legend-of-zelda-nes-toolkit"
     },
     {
       "id": "CTC-4bac33851971",
@@ -299,7 +299,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Use the C port to stage four runners in one large room, with a single midgate.",
-      "repository": null
+      "repository": "cooptheclassics/super-mario-world-snes-toolkit"
     },
     {
       "id": "CTC-7dfd8cccb6c6",
@@ -499,7 +499,7 @@
       "target_size": "4–8",
       "evidence": "4+ documented",
       "first_playable": "Hunt as a squad through the PC remaster's campaign with the Turok 2 Co-Op Mod.",
-      "repository": null
+      "repository": "cooptheclassics/turok-2-nintendo-64-toolkit"
     },
     {
       "id": "CTC-0066bca63754",
@@ -529,7 +529,7 @@
       "target_size": "4",
       "evidence": "MP groundwork",
       "first_playable": "Give four players a one-cycle Termina scavenger hunt using Zelda64 Online's time-sync mode.",
-      "repository": null
+      "repository": "cooptheclassics/zelda-majoras-mask-nintendo-64-toolkit"
     },
     {
       "id": "CTC-e4ba1843b14e",
@@ -549,7 +549,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Each participant commands one character in a four-member tactical encounter.",
-      "repository": null
+      "repository": "cooptheclassics/aidyn-chronicles-nintendo-64-toolkit"
     },
     {
       "id": "CTC-40be01a2d3de",
@@ -589,7 +589,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Put Cornell, Henry, Carrie and Reinhardt on the same Castle Wall stretch with one common exit.",
-      "repository": null
+      "repository": "cooptheclassics/castlevania-legacy-nintendo-64-toolkit"
     },
     {
       "id": "CTC-34ca1b411a69",
@@ -599,7 +599,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Run a simultaneous fishing and bug-catching contest in one village acre.",
-      "repository": null
+      "repository": "cooptheclassics/animal-forest-nintendo-64-toolkit"
     },
     {
       "id": "CTC-f7338ca4d45d",
@@ -629,7 +629,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Four farmhands share a crop field, one day clock and a shipping bin.",
-      "repository": null
+      "repository": "cooptheclassics/harvest-moon-64-toolkit"
     },
     {
       "id": "CTC-cae86818c464",
@@ -639,7 +639,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Let each of the four switchable heroes fight in a single dungeon chamber.",
-      "repository": null
+      "repository": "cooptheclassics/goemon-nintendo-64-toolkit"
     },
     {
       "id": "CTC-0cab44c12637",
@@ -649,7 +649,7 @@
       "target_size": "4–8",
       "evidence": "Code or tools",
       "first_playable": "Give each commander a deployed unit and let the group capture towns on a single real-time map.",
-      "repository": null
+      "repository": "cooptheclassics/ogre-battle-64-nintendo-64-toolkit"
     },
     {
       "id": "CTC-6e77f8f6326c",
@@ -679,7 +679,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Have four robots deliver separate physics props to a shared drop-off.",
-      "repository": null
+      "repository": "cooptheclassics/rocket-robot-nintendo-64-toolkit"
     },
     {
       "id": "CTC-70ad5a7c46e3",
@@ -719,7 +719,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Fly four Rebel snowspeeders through one Hoth defense wave. Give one pilot the tow cable while three cover the approach.",
-      "repository": null
+      "repository": "cooptheclassics/shadows-empire-nintendo-64-toolkit"
     },
     {
       "id": "CTC-ce865c365ace",
@@ -729,7 +729,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Have four riders race Sunny Beach using one buoy sequence and each racer's individual misses.",
-      "repository": null
+      "repository": "cooptheclassics/wave-race-64-nintendo-64-toolkit"
     },
     {
       "id": "CTC-7ef75e50c13d",
@@ -759,7 +759,7 @@
       "target_size": "4–8",
       "evidence": "MP groundwork",
       "first_playable": "Build a Delfino Plaza coin hunt from the Better Sunshine Online Dolphin fork.",
-      "repository": null
+      "repository": "cooptheclassics/super-mario-sunshine-gamecube-toolkit"
     },
     {
       "id": "CTC-ea79f98d0452",
@@ -769,7 +769,7 @@
       "target_size": "4",
       "evidence": "MP groundwork",
       "first_playable": "Have four boats recover treasure across the map toward one shared inventory.",
-      "repository": null
+      "repository": "cooptheclassics/zelda-wind-waker-gamecube-toolkit"
     },
     {
       "id": "CTC-ae8f3a2c220d",
@@ -789,7 +789,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Race the clock with four cleaners sharing one room, outlet and trash quota.",
-      "repository": null
+      "repository": "cooptheclassics/chibi-robo-gamecube-toolkit"
     },
     {
       "id": "CTC-fab53f8df6b7",
@@ -799,7 +799,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Divide a deployed army among four commanders in one chapter, with a shared player phase.",
-      "repository": null
+      "repository": "cooptheclassics/fire-emblem-path-radiance-gamecube-toolkit"
     },
     {
       "id": "CTC-15dc9a5b7a23",
@@ -829,7 +829,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Turn one room from the Tower of Trials mod into a four-combatant party fight.",
-      "repository": null
+      "repository": "cooptheclassics/paper-mario-ttyd-gamecube-toolkit"
     },
     {
       "id": "CTC-a0b1dbbc08d1",
@@ -839,7 +839,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "One person chooses each active party member's move, then watch the round resolve together.",
-      "repository": null
+      "repository": "cooptheclassics/skies-arcadia-gamecube-toolkit"
     },
     {
       "id": "CTC-a1ce15ba84ae",
@@ -849,7 +849,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Give four hunters separate emerald shards on one treasure-hunting stage.",
-      "repository": null
+      "repository": "cooptheclassics/sonic-adventure-2-gamecube-toolkit"
     },
     {
       "id": "CTC-35c42a8d24a5",
@@ -859,7 +859,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Prototype a four-explorer staff-combat encounter in a single courtyard.",
-      "repository": null
+      "repository": "cooptheclassics/star-fox-adventures-gamecube-toolkit"
     },
     {
       "id": "CTC-9d9891d87791",
@@ -869,7 +869,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Build a four-swordsman Cave of Ordeals floor with a host-controlled gate.",
-      "repository": null
+      "repository": "cooptheclassics/zelda-twilight-princess-gamecube-toolkit"
     },
     {
       "id": "CTC-52f039c3447f",
@@ -899,7 +899,7 @@
       "target_size": "4",
       "evidence": "MP groundwork",
       "first_playable": "Extend the split-screen multiplayer prototype to four astronauts on one small planetoid.",
-      "repository": null
+      "repository": "cooptheclassics/super-mario-galaxy-2-wii-toolkit"
     },
     {
       "id": "CTC-bce26d15efa5",
@@ -919,7 +919,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Run a four-Kong platforming stage with shared exits and synchronized respawn barrels.",
-      "repository": null
+      "repository": "cooptheclassics/dk-country-returns-wii-toolkit"
     },
     {
       "id": "CTC-202f816573dc",
@@ -929,7 +929,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Share one Dawn Brigade chapter among four commanders with assigned characters.",
-      "repository": null
+      "repository": "cooptheclassics/fire-emblem-radiant-dawn-wii-toolkit"
     },
     {
       "id": "CTC-37f2855430d3",
@@ -949,7 +949,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Put four bounty hunters in one defense encounter and make the host own the room state.",
-      "repository": null
+      "repository": "cooptheclassics/metroid-prime-3-wii-toolkit"
     },
     {
       "id": "CTC-3a3ea152e11f",
@@ -969,7 +969,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Put four independent collectible hunters on one spherical planetoid.",
-      "repository": null
+      "repository": "cooptheclassics/super-mario-galaxy-wii-toolkit"
     },
     {
       "id": "CTC-b4e47bc14e6d",
@@ -979,7 +979,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Give Mario, Luigi, Peach and Bowser one controller each in a 2D pit room.",
-      "repository": null
+      "repository": "cooptheclassics/super-paper-mario-wii-toolkit"
     },
     {
       "id": "CTC-1e4df703a8d0",
@@ -989,7 +989,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Put four trainees in the training hall with independently aimed swords and shared targets.",
-      "repository": null
+      "repository": "cooptheclassics/zelda-skyward-sword-wii-toolkit"
     },
     {
       "id": "CTC-c34dabe68350",
@@ -1069,7 +1069,7 @@
       "target_size": "4–8",
       "evidence": "4+ documented",
       "first_playable": "Stage an eight-person Moon hunt with most captures and Moon collection already synced by SMO Online.",
-      "repository": null
+      "repository": "cooptheclassics/super-mario-odyssey-switch-toolkit"
     },
     {
       "id": "CTC-58d37284bdd6",
@@ -1079,7 +1079,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Have four commanders submit orders to one allied war council before the enemy phase.",
-      "repository": null
+      "repository": "cooptheclassics/fire-emblem-three-houses-switch-toolkit"
     },
     {
       "id": "CTC-872c62685a5b",
@@ -1089,7 +1089,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Play a compact rescue arena with Kirby and three helper fighters.",
-      "repository": null
+      "repository": "cooptheclassics/kirby-forgotten-land-switch-toolkit"
     },
     {
       "id": "CTC-ac2227daae35",
@@ -1099,7 +1099,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Give four bounty hunters an E.M.M.I.-free route through one area and a common exit.",
-      "repository": null
+      "repository": "cooptheclassics/metroid-dread-switch-toolkit"
     },
     {
       "id": "CTC-b9001ebe6516",
@@ -1109,7 +1109,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Give four captains different squad colors in one custom Dandori challenge.",
-      "repository": null
+      "repository": "cooptheclassics/pikmin-4-switch-toolkit"
     },
     {
       "id": "CTC-d77419932fa6",
@@ -1119,7 +1119,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Make one dungeon a four-Link relay with a shared key pool and room-clear rewards.",
-      "repository": null
+      "repository": "cooptheclassics/zelda-links-awakening-switch-toolkit"
     },
     {
       "id": "CTC-e8a4546ec15d",
@@ -1179,7 +1179,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Two linked duels run side by side for a four-trainer team match.",
-      "repository": null
+      "repository": "cooptheclassics/pokemon-crystal-gbc-toolkit"
     },
     {
       "id": "CTC-dd60c43814f1",
@@ -1189,7 +1189,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Four trainers enter a round-robin link arena in paired battles.",
-      "repository": null
+      "repository": "cooptheclassics/pokemon-red-blue-gbc-toolkit"
     },
     {
       "id": "CTC-93745ba19b10",
@@ -1199,7 +1199,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Four Links operate switches and fight together in one room.",
-      "repository": null
+      "repository": "cooptheclassics/zelda-links-awakening-gbc-toolkit"
     },
     {
       "id": "CTC-e61451bfd46e",
@@ -1209,7 +1209,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Four Links solve one puzzle entirely in one era.",
-      "repository": null
+      "repository": "cooptheclassics/zelda-oracle-ages-gbc-toolkit"
     },
     {
       "id": "CTC-36af612d7a21",
@@ -1219,7 +1219,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Four Links clear one overworld objective in a fixed season.",
-      "repository": null
+      "repository": "cooptheclassics/zelda-oracle-seasons-gbc-toolkit"
     },
     {
       "id": "CTC-148f1e3109c5",
@@ -1329,7 +1329,7 @@
       "target_size": "4",
       "evidence": "MP groundwork",
       "first_playable": "Use GBA-PK Multiplayer for a four-trainer overworld meet-up and trade, then build a group objective on top.",
-      "repository": null
+      "repository": "cooptheclassics/pokemon-firered-leafgreen-gba-toolkit"
     },
     {
       "id": "CTC-bffbb1977dec",
@@ -1339,7 +1339,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Make a four-Soma boss room using separate soul loadouts.",
-      "repository": null
+      "repository": "cooptheclassics/castlevania-aria-gba-toolkit"
     },
     {
       "id": "CTC-5a8f4685fbbe",
@@ -1349,7 +1349,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Give four hunters different subweapons in one boss arena.",
-      "repository": null
+      "repository": "cooptheclassics/castlevania-harmony-gba-toolkit"
     },
     {
       "id": "CTC-23efd237f5d3",
@@ -1359,7 +1359,7 @@
       "target_size": "4–5",
       "evidence": "Code or tools",
       "first_playable": "A controller owns each of the four or five characters active in battle.",
-      "repository": null
+      "repository": "cooptheclassics/final-fantasy-iv-gba-toolkit"
     },
     {
       "id": "CTC-c42cf5b92520",
@@ -1369,7 +1369,7 @@
       "target_size": "4–8",
       "evidence": "Code or tools",
       "first_playable": "Split a deployed squad across four to eight commanders on one map.",
-      "repository": null
+      "repository": "cooptheclassics/fire-emblem-sacred-stones-gba-toolkit"
     },
     {
       "id": "CTC-ed83926eac94",
@@ -1379,7 +1379,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Four hunters fight a single X boss in a sealed room.",
-      "repository": null
+      "repository": "cooptheclassics/metroid-fusion-gba-toolkit"
     },
     {
       "id": "CTC-95f8e07b7bd0",
@@ -1389,7 +1389,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Clear one four-Samus room and award a shared upgrade.",
-      "repository": null
+      "repository": "cooptheclassics/metroid-zero-mission-gba-toolkit"
     },
     {
       "id": "CTC-e8675581b4d7",
@@ -1399,7 +1399,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Four players submit moves for four recruited team members on one ordinary floor.",
-      "repository": null
+      "repository": "cooptheclassics/pmd-red-rescue-gba-toolkit"
     },
     {
       "id": "CTC-3b9bed986eb5",
@@ -1409,7 +1409,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Give actual players independent control in one four-Link clone puzzle.",
-      "repository": null
+      "repository": "cooptheclassics/zelda-minish-cap-gba-toolkit"
     },
     {
       "id": "CTC-04088ac2365b",
@@ -1509,7 +1509,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Use four hunters in a Julius Mode arena, allowing repeated characters.",
-      "repository": null
+      "repository": "cooptheclassics/castlevania-dawn-ds-toolkit"
     },
     {
       "id": "CTC-11c04f9ba49f",
@@ -1519,7 +1519,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Four Shanoas equip complementary glyphs against a single boss.",
-      "repository": null
+      "repository": "cooptheclassics/castlevania-order-ds-toolkit"
     },
     {
       "id": "CTC-f1dc888122bb",
@@ -1529,7 +1529,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Expand the boss rush into two Jonathan/Charlotte pairs.",
-      "repository": null
+      "repository": "cooptheclassics/castlevania-portrait-ds-toolkit"
     },
     {
       "id": "CTC-cdb6c48d5923",
@@ -1539,7 +1539,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Replace follower AI with player orders on a four-member dungeon floor.",
-      "repository": null
+      "repository": "cooptheclassics/pmd-explorers-sky-ds-toolkit"
     },
     {
       "id": "CTC-77b65c689bcf",
@@ -1689,7 +1689,7 @@
       "target_size": "4",
       "evidence": "MP groundwork",
       "first_playable": "Give four Links one room-clear goal in the 3DS multiplayer fork.",
-      "repository": null
+      "repository": "cooptheclassics/zelda-oot3d-3ds-toolkit"
     },
     {
       "id": "CTC-a0ea6295ae43",
@@ -1699,7 +1699,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Give each of the four heroes a person to queue Brave or Default commands.",
-      "repository": null
+      "repository": "cooptheclassics/bravely-default-3ds-toolkit"
     },
     {
       "id": "CTC-57fbf1527ceb",
@@ -1709,7 +1709,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Assign four commanders separate soldiers for one rout-the-enemy battle.",
-      "repository": null
+      "repository": "cooptheclassics/fire-emblem-echoes-3ds-toolkit"
     },
     {
       "id": "CTC-a433dee6996c",
@@ -1719,7 +1719,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Have four hunters clear a single Metroid nest, with evacuation once the team meets the quota.",
-      "repository": null
+      "repository": "cooptheclassics/metroid-samus-returns-3ds-toolkit"
     },
     {
       "id": "CTC-0f771c63c98f",
@@ -1729,7 +1729,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Build a custom four-runner coin rush using the existing two-player level format.",
-      "repository": null
+      "repository": "cooptheclassics/new-super-mario-bros-2-3ds-toolkit"
     },
     {
       "id": "CTC-4818860563a1",
@@ -1739,7 +1739,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Have four explorers submit moves on a small floor and reveal them together each turn.",
-      "repository": null
+      "repository": "cooptheclassics/pmd-super-3ds-toolkit"
     },
     {
       "id": "CTC-79dd67957b43",
@@ -1749,7 +1749,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Create a short shared-camera obstacle course with wide platforms and four start positions.",
-      "repository": null
+      "repository": "cooptheclassics/super-mario-3d-land-3ds-toolkit"
     },
     {
       "id": "CTC-2dcf6acd3051",
@@ -1759,7 +1759,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Have four dungeon runners collect items for one common rental inventory.",
-      "repository": null
+      "repository": "cooptheclassics/zelda-albw-3ds-toolkit"
     },
     {
       "id": "CTC-8bd558f9f4c7",
@@ -1809,7 +1809,7 @@
       "target_size": "4",
       "evidence": "4+ documented",
       "first_playable": "New Era already supports the four-fighter campaign in local and online co-op.",
-      "repository": null
+      "repository": "cooptheclassics/streets-of-rage-2-genesis-toolkit"
     },
     {
       "id": "CTC-7f16efe3b5c3",
@@ -1819,7 +1819,7 @@
       "target_size": "4",
       "evidence": "4+ documented",
       "first_playable": "Build a mission with four different X-Men covering air, melee and ranged routes.",
-      "repository": null
+      "repository": "cooptheclassics/x-men-2-clone-wars-genesis-toolkit"
     },
     {
       "id": "CTC-eb812336bfde",
@@ -1829,7 +1829,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Four adventurers operate floor switches and fight inside one isometric room.",
-      "repository": null
+      "repository": "cooptheclassics/landstalker-genesis-toolkit"
     },
     {
       "id": "CTC-d779b527ce06",
@@ -1839,7 +1839,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Give four players one vertical climb where they grab and release moving handholds.",
-      "repository": null
+      "repository": "cooptheclassics/ristar-genesis-toolkit"
     },
     {
       "id": "CTC-96c2e4fbce0e",
@@ -1849,7 +1849,7 @@
       "target_size": "4–8",
       "evidence": "Code or tools",
       "first_playable": "Give every player a few units in one set-piece battle.",
-      "repository": null
+      "repository": "cooptheclassics/shining-force-genesis-toolkit"
     },
     {
       "id": "CTC-55db5a44d239",
@@ -1859,7 +1859,7 @@
       "target_size": "4–8",
       "evidence": "Code or tools",
       "first_playable": "Split deployed Force members among players for a tactical battle.",
-      "repository": null
+      "repository": "cooptheclassics/shining-force-ii-genesis-toolkit"
     },
     {
       "id": "CTC-d90bafad30c1",
@@ -1869,7 +1869,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Use four characters in a special four-route act with a timed finish.",
-      "repository": null
+      "repository": "cooptheclassics/sonic-3-knuckles-genesis-toolkit"
     },
     {
       "id": "CTC-6b02f28c07c2",
@@ -1879,7 +1879,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Start four simultaneous runners on one existing versus course.",
-      "repository": null
+      "repository": "cooptheclassics/sonic-2-genesis-toolkit"
     },
     {
       "id": "CTC-7d7b3f8f63c0",
@@ -1889,7 +1889,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Four aliens explore the same floor and regroup at its elevator.",
-      "repository": null
+      "repository": "cooptheclassics/toejam-earl-genesis-toolkit"
     },
     {
       "id": "CTC-6c07d609029d",
@@ -2049,7 +2049,7 @@
       "target_size": "4–8",
       "evidence": "Code or tools",
       "first_playable": "Divide deployed characters by player and resolve moves on the normal initiative order.",
-      "repository": null
+      "repository": "cooptheclassics/shining-force-iii-saturn-toolkit"
     },
     {
       "id": "CTC-ae404bbfac18",
@@ -2189,7 +2189,7 @@
       "target_size": "4",
       "evidence": "4+ documented",
       "first_playable": "Build a four-character Emerald Coast run on SADX Multiplayer.",
-      "repository": null
+      "repository": "cooptheclassics/sonic-adventure-dreamcast-toolkit"
     },
     {
       "id": "CTC-52987f82f12a",
@@ -2199,7 +2199,7 @@
       "target_size": "4",
       "evidence": "MP groundwork",
       "first_playable": "Expand one two-player Action Race to four racers on PC.",
-      "repository": null
+      "repository": "cooptheclassics/sonic-adventure-2-dreamcast-toolkit"
     },
     {
       "id": "CTC-5690079b0324",
@@ -2209,7 +2209,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Give each of four players one character in a Black Pirate fight.",
-      "repository": null
+      "repository": "cooptheclassics/skies-arcadia-dreamcast-toolkit"
     },
     {
       "id": "CTC-92a3b6f6d2e8",
@@ -2359,7 +2359,7 @@
       "target_size": "4",
       "evidence": "4+ documented",
       "first_playable": "Playtest a mansion survival run with four people on the SHATTERED PC project.",
-      "repository": null
+      "repository": "cooptheclassics/resident-ev-ps1-toolkit"
     },
     {
       "id": "CTC-19ecdc4c29f9",
@@ -2369,7 +2369,7 @@
       "target_size": "4–8",
       "evidence": "4+ documented",
       "first_playable": "Use the existing shared-world PC remaster mod to build a four-person timed relic hunt.",
-      "repository": null
+      "repository": "cooptheclassics/tomb-raider-ps1-toolkit"
     },
     {
       "id": "CTC-52521d770630",
@@ -2379,7 +2379,7 @@
       "target_size": "4–8",
       "evidence": "4+ documented",
       "first_playable": "Run a team race through Venice using the remaster’s shared-world public test.",
-      "repository": null
+      "repository": "cooptheclassics/tomb-raider-ii-ps1-toolkit"
     },
     {
       "id": "CTC-722d265c6b37",
@@ -2389,7 +2389,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Give three players familiar bodies and raid one tower floor with Koh.",
-      "repository": null
+      "repository": "cooptheclassics/azure-dreams-ps1-toolkit"
     },
     {
       "id": "CTC-705358b06dba",
@@ -2399,7 +2399,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Put four hunters into one boss room and share a boss-health bar.",
-      "repository": null
+      "repository": "cooptheclassics/castlevania-sotn-ps1-toolkit"
     },
     {
       "id": "CTC-c34121ce7d89",
@@ -2409,7 +2409,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Expand the arena to four pet handlers in a two-on-two match.",
-      "repository": null
+      "repository": "cooptheclassics/digimon-world-ps1-toolkit"
     },
     {
       "id": "CTC-c001bd62f1c0",
@@ -2419,7 +2419,7 @@
       "target_size": "4–8",
       "evidence": "Code or tools",
       "first_playable": "Run a cops-and-robbers chase in one city with a human getaway driver.",
-      "repository": null
+      "repository": "cooptheclassics/driver-2-ps1-toolkit"
     },
     {
       "id": "CTC-0f5d95f7bdf4",
@@ -2429,7 +2429,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Assign each active battle character to a player and let the host walk between fights.",
-      "repository": null
+      "repository": "cooptheclassics/final-fantasy-ix-ps1-toolkit"
     },
     {
       "id": "CTC-ef7071eb6f8d",
@@ -2439,7 +2439,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Give four players ownership of units in a custom battle.",
-      "repository": null
+      "repository": "cooptheclassics/final-fantasy-tactics-ps1-toolkit"
     },
     {
       "id": "CTC-30d3bc852b8a",
@@ -2449,7 +2449,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Let four adventurers clear one side-view stage, using the guest hero as a control template.",
-      "repository": null
+      "repository": "cooptheclassics/legend-of-mana-ps1-toolkit"
     },
     {
       "id": "CTC-5222951ea551",
@@ -2459,7 +2459,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Open one ruin to four Diggers defending separate approaches against Reaverbots.",
-      "repository": null
+      "repository": "cooptheclassics/mega-man-legends-ps1-toolkit"
     },
     {
       "id": "CTC-931f1362c832",
@@ -2469,7 +2469,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Build a four-survivor police-station defense using BioRand’s PC room and encounter data.",
-      "repository": null
+      "repository": "cooptheclassics/resident-ev-2-ps1-toolkit"
     },
     {
       "id": "CTC-71233e4998f6",
@@ -2479,7 +2479,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Turn one TRX level into a four-explorer obstacle course with timed checkpoints.",
-      "repository": null
+      "repository": "cooptheclassics/tomb-raider-iii-ps1-toolkit"
     },
     {
       "id": "CTC-0638fd8a4849",
@@ -2599,7 +2599,7 @@
       "target_size": "4–8",
       "evidence": "4+ documented",
       "first_playable": "Add scored team buggy races to the mod’s existing eight-player free roam.",
-      "repository": null
+      "repository": "cooptheclassics/jak-3-ps2-toolkit"
     },
     {
       "id": "CTC-6968f7af04af",
@@ -2609,7 +2609,7 @@
       "target_size": "4",
       "evidence": "4+ documented",
       "first_playable": "Use the OpenRAC four-member party to tune a four-player planet challenge.",
-      "repository": null
+      "repository": "cooptheclassics/ratchet-clank-ps2-toolkit"
     },
     {
       "id": "CTC-21d7e2022258",
@@ -2619,7 +2619,7 @@
       "target_size": "4",
       "evidence": "MP groundwork",
       "first_playable": "Build a four-runner Power Cell relay on the OpenGOAL TeamRuns code.",
-      "repository": null
+      "repository": "cooptheclassics/jak-daxter-ps2-toolkit"
     },
     {
       "id": "CTC-0c40e9f1c7ca",
@@ -2629,7 +2629,7 @@
       "target_size": "4",
       "evidence": "MP groundwork",
       "first_playable": "Expand the Steam two-Sora co-op prototype to four in one fight.",
-      "repository": null
+      "repository": "cooptheclassics/kingdom-hearts-ii-ps2-toolkit"
     },
     {
       "id": "CTC-cb5c95d77916",
@@ -2639,7 +2639,7 @@
       "target_size": "4",
       "evidence": "MP groundwork",
       "first_playable": "Add four heroes to a defense of Balin’s Tomb on top of the existing two-player couch co-op alpha.",
-      "repository": null
+      "repository": "cooptheclassics/lotr-two-towers-ps2-toolkit"
     },
     {
       "id": "CTC-1d174683973e",
@@ -2649,7 +2649,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Give four players party members on one dungeon floor and return to town together.",
-      "repository": null
+      "repository": "cooptheclassics/dark-cloud-ps2-toolkit"
     },
     {
       "id": "CTC-281b3c8403c9",
@@ -2659,7 +2659,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Give four players the three party members and a guest in one hunt.",
-      "repository": null
+      "repository": "cooptheclassics/final-fantasy-xii-ps2-toolkit"
     },
     {
       "id": "CTC-f400aa41907d",
@@ -2669,7 +2669,7 @@
       "target_size": "4–8",
       "evidence": "Code or tools",
       "first_playable": "Set up a timed zoomer pursuit on a closed route through Haven City.",
-      "repository": null
+      "repository": "cooptheclassics/jak-ii-ps2-toolkit"
     },
     {
       "id": "CTC-811710ce1f6b",
@@ -2839,7 +2839,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Give four players units in a single co-op Rendezvous mission.",
-      "repository": null
+      "repository": "cooptheclassics/ffa-war-lions-psp-toolkit"
     },
     {
       "id": "CTC-a6f0a37b57ba",
@@ -2959,7 +2959,7 @@
       "target_size": "4",
       "evidence": "MP groundwork",
       "first_playable": "Put a player in each Delta Squad role for one breach, slice and extraction.",
-      "repository": null
+      "repository": "cooptheclassics/republic-commando-xbox-toolkit"
     },
     {
       "id": "CTC-3a0fca45c3c1",
@@ -2969,7 +2969,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Split a squad across two approach routes before a single regroup checkpoint.",
-      "repository": null
+      "repository": "cooptheclassics/halo-2-xbox-toolkit"
     },
     {
       "id": "CTC-bd2b5ea0eb3b",
@@ -2979,7 +2979,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Make one two-Warthog rescue on a Halo ring using the PC MCC toolchain.",
-      "repository": null
+      "repository": "cooptheclassics/halo-ce-xbox-toolkit"
     },
     {
       "id": "CTC-182e4026f9bb",
@@ -3079,7 +3079,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Give four Delta soldiers an isolated cover defense on a custom PC map.",
-      "repository": null
+      "repository": "cooptheclassics/gears-of-war-x360-toolkit"
     },
     {
       "id": "CTC-944d67fb76f7",
@@ -3209,7 +3209,7 @@
       "target_size": "4",
       "evidence": "MP groundwork",
       "first_playable": "Add a fourth fighter to the public three-player Anniversary Edition and test one street fight.",
-      "repository": null
+      "repository": "cooptheclassics/final-fight-arcade-toolkit"
     },
     {
       "id": "CTC-7ed95229be9d",
@@ -3219,7 +3219,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Four ships share a wrapping asteroid field, each with a separate score and reserve lives.",
-      "repository": null
+      "repository": "cooptheclassics/asteroids-arcade-toolkit"
     },
     {
       "id": "CTC-809b6896e5b4",
@@ -3229,7 +3229,7 @@
       "target_size": "4–8",
       "evidence": "Code or tools",
       "first_playable": "Use the C port for a tank skirmish with a separate view per player and four tanks to start.",
-      "repository": null
+      "repository": "cooptheclassics/battlezone-arcade-toolkit"
     },
     {
       "id": "CTC-03ae58ee65b4",
@@ -3239,7 +3239,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Four ships fly the same looping landscape, escorting and catching abducted humans.",
-      "repository": null
+      "repository": "cooptheclassics/defender-arcade-toolkit"
     },
     {
       "id": "CTC-3607004db041",
@@ -3249,7 +3249,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Put four riders in one wave with the original egg pickups and altitude-based collisions.",
-      "repository": null
+      "repository": "cooptheclassics/joust-arcade-toolkit"
     },
     {
       "id": "CTC-aed08cc0a000",
@@ -3259,7 +3259,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Four soldiers rescue prisoners in a single section of Mission 1.",
-      "repository": null
+      "repository": "cooptheclassics/metal-slug-arcade-toolkit"
     },
     {
       "id": "CTC-404cc90cf180",
@@ -3269,7 +3269,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Start four moon buggies on a shared autoscrolling course with ghosts for the other drivers.",
-      "repository": null
+      "repository": "cooptheclassics/moon-patrol-arcade-toolkit"
     },
     {
       "id": "CTC-edb29c8d91af",
@@ -3279,7 +3279,7 @@
       "target_size": "4–8",
       "evidence": "Code or tools",
       "first_playable": "Use CannonBall for a timed pack race. Render the other cars as non-colliding opponents on a preselected route.",
-      "repository": null
+      "repository": "cooptheclassics/out-run-arcade-toolkit"
     },
     {
       "id": "CTC-ddfd7c7c64f5",
@@ -3289,7 +3289,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Four twin-stick players enter from different corners and protect the same family.",
-      "repository": null
+      "repository": "cooptheclassics/robotron-arcade-toolkit"
     },
     {
       "id": "CTC-5dabea4c1f7a",
@@ -3299,7 +3299,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "One player mines, another gathers crystals and two intercept workers in the same asteroid field.",
-      "repository": null
+      "repository": "cooptheclassics/sinistar-arcade-toolkit"
     },
     {
       "id": "CTC-bbd4279b3e7c",
@@ -3309,7 +3309,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Assign one cannon to each of four defenders beneath a shared alien formation.",
-      "repository": null
+      "repository": "cooptheclassics/space-invaders-arcade-toolkit"
     },
     {
       "id": "CTC-f412106194b2",
@@ -3389,7 +3389,7 @@
       "target_size": "4",
       "evidence": "4+ documented",
       "first_playable": "Design a four-Keen rescue course in the Shadowlands with different gem routes.",
-      "repository": null
+      "repository": "cooptheclassics/commander-keen-4-pc-toolkit"
     },
     {
       "id": "CTC-04be95f30e47",
@@ -3399,7 +3399,7 @@
       "target_size": "4",
       "evidence": "4+ documented",
       "first_playable": "Give four recruits different skills for one bunker assault.",
-      "repository": null
+      "repository": "cooptheclassics/fallout-tactics-pc-toolkit"
     },
     {
       "id": "CTC-ecd92cdd2a29",
@@ -3429,7 +3429,7 @@
       "target_size": "4",
       "evidence": "4+ documented",
       "first_playable": "Make each mutant carry one piece of a shared build through a short arena gauntlet.",
-      "repository": null
+      "repository": "cooptheclassics/nuclear-throne-pc-toolkit"
     },
     {
       "id": "CTC-ef710d6bd2fe",
@@ -3449,7 +3449,7 @@
       "target_size": "4–8",
       "evidence": "4+ documented",
       "first_playable": "Run a timed build-off in one park, with separate ride districts and one operating budget.",
-      "repository": null
+      "repository": "cooptheclassics/rct2-pc-toolkit"
     },
     {
       "id": "CTC-425ae735e955",
@@ -3459,7 +3459,7 @@
       "target_size": "4–8",
       "evidence": "4+ documented",
       "first_playable": "Build a Jedi strike-team mission with paired objectives and a regroup point before the duel.",
-      "repository": null
+      "repository": "cooptheclassics/jedi-academy-pc-toolkit"
     },
     {
       "id": "CTC-330b222cd7a7",
@@ -3469,7 +3469,7 @@
       "target_size": "4–8",
       "evidence": "4+ documented",
       "first_playable": "Build a four-diver salvage contract with a pilot, two divers and a base operator.",
-      "repository": null
+      "repository": "cooptheclassics/subnautica-pc-toolkit"
     },
     {
       "id": "CTC-daed11b13857",
@@ -3479,7 +3479,7 @@
       "target_size": "4–8",
       "evidence": "4+ documented",
       "first_playable": "Write a single ruin contract with a party leader and a rendezvous before the boss.",
-      "repository": null
+      "repository": "cooptheclassics/skyrim-pc-toolkit"
     },
     {
       "id": "CTC-4260336738fd",
@@ -3489,7 +3489,7 @@
       "target_size": "4",
       "evidence": "4+ documented",
       "first_playable": "Build a four-way castle escape around a single shared key and exit.",
-      "repository": null
+      "repository": "cooptheclassics/wolfenstein-3d-pc-toolkit"
     },
     {
       "id": "CTC-079f0dd6268d",
@@ -3499,7 +3499,7 @@
       "target_size": "4",
       "evidence": "MP groundwork",
       "first_playable": "Create a four-player room-clear challenge with separate weapons and one shared boss.",
-      "repository": null
+      "repository": "cooptheclassics/cave-story-pc-toolkit"
     },
     {
       "id": "CTC-cd64d4279288",
@@ -3549,7 +3549,7 @@
       "target_size": "4",
       "evidence": "MP groundwork",
       "first_playable": "Create a four-idol survival wave where each character covers a direction and the team picks upgrades between waves.",
-      "repository": null
+      "repository": "cooptheclassics/holocure-pc-toolkit"
     },
     {
       "id": "CTC-a533d50583ae",
@@ -3569,7 +3569,7 @@
       "target_size": "4–8",
       "evidence": "MP groundwork",
       "first_playable": "Script a guild expedition where scouts and fighters take separate routes to a tomb.",
-      "repository": null
+      "repository": "cooptheclassics/morrowind-pc-toolkit"
     },
     {
       "id": "CTC-110cf89c4836",
@@ -3579,7 +3579,7 @@
       "target_size": "4–8",
       "evidence": "MP groundwork",
       "first_playable": "Give each player aquanauts on a single undersea recovery mission.",
-      "repository": null
+      "repository": "cooptheclassics/xcom-tftd-pc-toolkit"
     },
     {
       "id": "CTC-f2922c09065c",
@@ -3589,7 +3589,7 @@
       "target_size": "4–8",
       "evidence": "MP groundwork",
       "first_playable": "Assign soldiers to four commanders at a crash site, then grow to eight in large deployments.",
-      "repository": null
+      "repository": "cooptheclassics/xcom-ufopaedia-pc-toolkit"
     },
     {
       "id": "CTC-786ba3024d16",
@@ -3619,7 +3619,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Stage a four-Gungeoneer boss room with individual loadouts and shared keys.",
-      "repository": null
+      "repository": "cooptheclassics/enter-gungeon-pc-toolkit"
     },
     {
       "id": "CTC-071d275197b3",
@@ -3639,7 +3639,7 @@
       "target_size": "4–8",
       "evidence": "Code or tools",
       "first_playable": "Put four people on one ship as helm, weapons, shields and damage control. Add boarding or medical roles for larger crews.",
-      "repository": null
+      "repository": "cooptheclassics/ftl-pc-toolkit"
     },
     {
       "id": "CTC-0e446e0fd6be",
@@ -3669,7 +3669,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Rebuild a detention-block rescue with two fire teams and a shared extraction lift.",
-      "repository": null
+      "repository": "cooptheclassics/dark-forces-pc-toolkit"
     },
     {
       "id": "CTC-a36f97836025",
@@ -3679,7 +3679,7 @@
       "target_size": "4–8",
       "evidence": "Code or tools",
       "first_playable": "Reauthor one convoy escort for two flights of player pilots in the multiplayer simulator.",
-      "repository": null
+      "repository": "cooptheclassics/xwing-alliance-pc-toolkit"
     },
     {
       "id": "CTC-70380126fefa",
@@ -3689,7 +3689,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Fly four ships through one fixed-scrolling wave, with optional paired formations.",
-      "repository": null
+      "repository": "cooptheclassics/tyrian-pc-toolkit"
     }
   ]
 }

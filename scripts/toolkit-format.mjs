@@ -45,7 +45,9 @@ export async function validateGame(game) {
   if (game.repository !== null) {
     const [owner,name,...parts] = typeof game.repository === 'string' ? game.repository.split('/') : [];
     if (!owner || !/^[a-z0-9](?:[a-z0-9-]{0,37}[a-z0-9])?$/i.test(owner) || owner.includes('--') ||
-        parts.length || name !== toolkitName(game)) throw Error('Use your GitHub username and the suggested toolkit name.');
+        parts.length) throw Error('Use your GitHub username for the repository.');
+    if (!name || !/^[a-z0-9](?:[a-z0-9-]{0,98}[a-z0-9])?$/i.test(name) || name.includes('--') ||
+        !name.endsWith('-toolkit')) throw Error('Repository name must be a valid slug ending in -toolkit.');
   }
 }
 
