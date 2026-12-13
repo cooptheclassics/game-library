@@ -1,0 +1,10 @@
+{
+  "id": "CTC-d77419932fa6",
+  "platform": "Nintendo Switch",
+  "game": "The Legend of Zelda: Link's Awakening (Switch)",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Make one dungeon a four-Link relay with a shared key pool and room-clear rewards.",
+  "repository": "cooptheclassics/zelda-links-awakening-switch-toolkit"
+}
