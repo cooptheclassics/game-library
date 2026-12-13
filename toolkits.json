@@ -3509,7 +3509,7 @@
       "target_size": "4–8",
       "evidence": "MP groundwork",
       "first_playable": "Run a team relay with checkpoints scored across independently moving climbers.",
-      "repository": null
+      "repository": "cooptheclassics/celeste-pc-toolkit"
     },
     {
       "id": "CTC-9c3a13727d50",
@@ -3519,7 +3519,7 @@
       "target_size": "4",
       "evidence": "MP groundwork",
       "first_playable": "Turn a Mars facility sector into a four-marine blackout defense.",
-      "repository": null
+      "repository": "cooptheclassics/doom-3-pc-toolkit"
     },
     {
       "id": "CTC-3b8f36f35df5",
@@ -3529,7 +3529,7 @@
       "target_size": "4",
       "evidence": "MP groundwork",
       "first_playable": "Build one caravan ambush where every survivor has a character and an action-point pool.",
-      "repository": null
+      "repository": "cooptheclassics/fallout-2-pc-toolkit"
     },
     {
       "id": "CTC-47b7d30b945b",
