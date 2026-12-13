@@ -1,0 +1,10 @@
+{
+  "id": "CTC-02abcd8f1392",
+  "platform": "Nintendo 64",
+  "game": "Pokémon Snap",
+  "original_mode": "1",
+  "target_size": "4–8",
+  "evidence": "Code or tools",
+  "first_playable": "Put four to eight photographers on one cart and compare the best photo from each seat.",
+  "repository": "cooptheclassics/pokemon-snap-nintendo-64-toolkit"
+}
