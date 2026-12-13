@@ -1,0 +1,10 @@
+{
+  "id": "CTC-3a152b0afaf9",
+  "platform": "PC",
+  "game": "FTL: Faster Than Light",
+  "original_mode": "1",
+  "target_size": "4–8",
+  "evidence": "Code or tools",
+  "first_playable": "Put four people on one ship as helm, weapons, shields and damage control. Add boarding or medical roles for larger crews.",
+  "repository": "cooptheclassics/ftl-pc-toolkit"
+}
