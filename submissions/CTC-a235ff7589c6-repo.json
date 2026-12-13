@@ -1,0 +1,10 @@
+{
+  "id": "CTC-a235ff7589c6",
+  "platform": "NES",
+  "game": "Super C",
+  "original_mode": "2 co-op",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Four commandos clear one overhead segment.",
+  "repository": "cooptheclassics/super-c-nes-toolkit"
+}
