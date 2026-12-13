@@ -1,0 +1,10 @@
+{
+  "id": "CTC-a0ea6295ae43",
+  "platform": "Nintendo 3DS",
+  "game": "Bravely Default",
+  "original_mode": "1 battle",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Give each of the four heroes a person to queue Brave or Default commands.",
+  "repository": "cooptheclassics/bravely-default-3ds-toolkit"
+}
