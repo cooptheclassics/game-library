@@ -1,0 +1,10 @@
+{
+  "id": "CTC-08f68f680f75",
+  "platform": "PC",
+  "game": "The Elder Scrolls III: Morrowind",
+  "original_mode": "1",
+  "target_size": "4–8",
+  "evidence": "MP groundwork",
+  "first_playable": "Script a guild expedition where scouts and fighters take separate routes to a tomb.",
+  "repository": "cooptheclassics/morrowind-pc-toolkit"
+}
