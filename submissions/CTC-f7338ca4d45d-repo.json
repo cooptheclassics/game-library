@@ -1,0 +1,10 @@
+{
+  "id": "CTC-f7338ca4d45d",
+  "platform": "Nintendo 64",
+  "game": "Donkey Kong 64",
+  "original_mode": "1 campaign. 4 battle",
+  "target_size": "4–5",
+  "evidence": "Code or tools",
+  "first_playable": "Start four or five different Kongs in Jungle Japes and let them split the color-coded banana routes.",
+  "repository": "cooptheclassics/donkey-kong-64-nintendo-64-toolkit"
+}
