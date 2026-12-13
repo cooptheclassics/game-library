@@ -819,7 +819,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Have a four-hunter fireteam clear a single Chozo Ruins combat room.",
-      "repository": null
+      "repository": "cooptheclassics/metroid-prime-gamecube-toolkit"
     },
     {
       "id": "CTC-7933a26b3ee5",
