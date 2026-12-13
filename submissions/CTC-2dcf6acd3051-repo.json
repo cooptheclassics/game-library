@@ -1,0 +1,10 @@
+{
+  "id": "CTC-2dcf6acd3051",
+  "platform": "Nintendo 3DS",
+  "game": "The Legend of Zelda: A Link Between Worlds",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Have four dungeon runners collect items for one common rental inventory.",
+  "repository": "cooptheclassics/zelda-albw-3ds-toolkit"
+}
