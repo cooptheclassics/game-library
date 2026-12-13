@@ -1,0 +1,10 @@
+{
+  "id": "CTC-8f85e229d891",
+  "platform": "NES",
+  "game": "Battle City",
+  "original_mode": "2 co-op",
+  "target_size": "4",
+  "evidence": "4+ documented",
+  "first_playable": "Battle City Reforged already supports four tank drivers on one PC.",
+  "repository": "cooptheclassics/battle-city-nes-toolkit"
+}
