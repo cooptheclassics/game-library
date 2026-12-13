@@ -1,0 +1,10 @@
+{
+  "id": "CTC-84d8cfb28d79",
+  "platform": "Game Boy / Color",
+  "game": "Pokémon Crystal",
+  "original_mode": "1 story / 2 link",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Two linked duels run side by side for a four-trainer team match.",
+  "repository": "cooptheclassics/pokemon-crystal-gbc-toolkit"
+}
