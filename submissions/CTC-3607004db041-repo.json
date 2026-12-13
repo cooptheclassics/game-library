@@ -1,0 +1,10 @@
+{
+  "id": "CTC-3607004db041",
+  "platform": "Arcade / Neo Geo",
+  "game": "Joust (Williams, 1982)",
+  "original_mode": "2 simultaneous",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Put four riders in one wave with the original egg pickups and altitude-based collisions.",
+  "repository": "cooptheclassics/joust-arcade-toolkit"
+}
