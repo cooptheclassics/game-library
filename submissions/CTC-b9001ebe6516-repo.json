@@ -1,0 +1,10 @@
+{
+  "id": "CTC-b9001ebe6516",
+  "platform": "Nintendo Switch",
+  "game": "Pikmin 4",
+  "original_mode": "1 + pebble assist. 2 battle",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Give four captains different squad colors in one custom Dandori challenge.",
+  "repository": "cooptheclassics/pikmin-4-switch-toolkit"
+}
