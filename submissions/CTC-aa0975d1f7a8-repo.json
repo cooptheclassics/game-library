@@ -1,0 +1,10 @@
+{
+  "id": "CTC-aa0975d1f7a8",
+  "platform": "NES",
+  "game": "Final Fantasy",
+  "original_mode": "1 campaign",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Assign each of the four Warriors of Light a battle command menu.",
+  "repository": "cooptheclassics/final-fantasy-nes-toolkit"
+}
