@@ -1,0 +1,10 @@
+{
+  "id": "CTC-ea79f98d0452",
+  "platform": "GameCube",
+  "game": "The Legend of Zelda: The Wind Waker",
+  "original_mode": "1 + optional Tingle Tuner",
+  "target_size": "4",
+  "evidence": "MP groundwork",
+  "first_playable": "Have four boats recover treasure across the map toward one shared inventory.",
+  "repository": "cooptheclassics/zelda-wind-waker-gamecube-toolkit"
+}
