@@ -1,0 +1,10 @@
+{
+  "id": "CTC-95f8e07b7bd0",
+  "platform": "Game Boy Advance",
+  "game": "Metroid: Zero Mission",
+  "original_mode": "1 campaign",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Clear one four-Samus room and award a shared upgrade.",
+  "repository": "cooptheclassics/metroid-zero-mission-gba-toolkit"
+}
