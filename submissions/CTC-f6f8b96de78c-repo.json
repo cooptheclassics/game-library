@@ -1,0 +1,10 @@
+{
+  "id": "CTC-f6f8b96de78c",
+  "platform": "Sega Saturn",
+  "game": "Shining Force III: Scenario 1",
+  "original_mode": "1",
+  "target_size": "4–8",
+  "evidence": "Code or tools",
+  "first_playable": "Divide deployed characters by player and resolve moves on the normal initiative order.",
+  "repository": "cooptheclassics/shining-force-iii-saturn-toolkit"
+}
