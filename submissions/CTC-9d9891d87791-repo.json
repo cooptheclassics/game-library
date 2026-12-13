@@ -1,0 +1,10 @@
+{
+  "id": "CTC-9d9891d87791",
+  "platform": "GameCube",
+  "game": "The Legend of Zelda: Twilight Princess",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Build a four-swordsman Cave of Ordeals floor with a host-controlled gate.",
+  "repository": "cooptheclassics/zelda-twilight-princess-gamecube-toolkit"
+}
