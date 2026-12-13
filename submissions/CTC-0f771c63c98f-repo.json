@@ -1,0 +1,10 @@
+{
+  "id": "CTC-0f771c63c98f",
+  "platform": "Nintendo 3DS",
+  "game": "New Super Mario Bros. 2",
+  "original_mode": "1–2 local wireless",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Build a custom four-runner coin rush using the existing two-player level format.",
+  "repository": "cooptheclassics/new-super-mario-bros-2-3ds-toolkit"
+}
