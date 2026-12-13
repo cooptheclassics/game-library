@@ -1,0 +1,10 @@
+{
+  "id": "CTC-809b6896e5b4",
+  "platform": "Arcade / Neo Geo",
+  "game": "Battlezone (Atari, 1980)",
+  "original_mode": "1 active tank",
+  "target_size": "4–8",
+  "evidence": "Code or tools",
+  "first_playable": "Use the C port for a tank skirmish with a separate view per player and four tanks to start.",
+  "repository": "cooptheclassics/battlezone-arcade-toolkit"
+}
