@@ -739,7 +739,7 @@
       "target_size": "4",
       "evidence": "4+ documented",
       "first_playable": "Play one four-captain day on the US GameCube version with the existing split-screen mod.",
-      "repository": null
+      "repository": "cooptheclassics/pikmin-gamecube-toolkit"
     },
     {
       "id": "CTC-0dbf33aad8b8",
@@ -749,7 +749,7 @@
       "target_size": "4",
       "evidence": "4+ documented",
       "first_playable": "Take four captains into a treasure cave on the existing multiplayer patch.",
-      "repository": null
+      "repository": "cooptheclassics/pikmin-2-gamecube-toolkit"
     },
     {
       "id": "CTC-af3ab1d29f26",
@@ -779,7 +779,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Let four players control existing soldiers or vehicles in one authored skirmish.",
-      "repository": null
+      "repository": "cooptheclassics/battalion-wars-gamecube-toolkit"
     },
     {
       "id": "CTC-c5785e1171b6",
