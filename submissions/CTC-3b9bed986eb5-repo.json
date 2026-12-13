@@ -1,0 +1,10 @@
+{
+  "id": "CTC-3b9bed986eb5",
+  "platform": "Game Boy Advance",
+  "game": "The Legend of Zelda: The Minish Cap",
+  "original_mode": "1 campaign",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Give actual players independent control in one four-Link clone puzzle.",
+  "repository": "cooptheclassics/zelda-minish-cap-gba-toolkit"
+}
