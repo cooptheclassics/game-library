@@ -1,0 +1,10 @@
+{
+  "id": "CTC-bbd4279b3e7c",
+  "platform": "Arcade / Neo Geo",
+  "game": "Space Invaders (Taito, 1978)",
+  "original_mode": "1 active / 2 alternating",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Assign one cannon to each of four defenders beneath a shared alien formation.",
+  "repository": "cooptheclassics/space-invaders-arcade-toolkit"
+}
