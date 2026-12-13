@@ -2489,7 +2489,7 @@
       "target_size": "2",
       "evidence": "Code or tools",
       "first_playable": "Test two-player co-op on Windows with the USA PlayStation edition. Each player controls their own character and camera. Try shared damage in two Wine Cellar fights. Test reports and pull requests are welcome.",
-      "repository": null
+      "repository": "cooptheclassics/vagrant-story-playstation-toolkit"
     },
     {
       "id": "CTC-7f56c0799a61",
