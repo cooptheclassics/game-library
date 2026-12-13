@@ -1,0 +1,10 @@
+{
+  "id": "CTC-e61451bfd46e",
+  "platform": "Game Boy / Color",
+  "game": "The Legend of Zelda: Oracle of Ages",
+  "original_mode": "1 quest",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Four Links solve one puzzle entirely in one era.",
+  "repository": "cooptheclassics/zelda-oracle-ages-gbc-toolkit"
+}
