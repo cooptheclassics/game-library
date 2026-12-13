@@ -1,0 +1,10 @@
+{
+  "id": "CTC-232ca830d266",
+  "platform": "Nintendo DS",
+  "game": "Castlevania: Dawn of Sorrow",
+  "original_mode": "1 story",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Use four hunters in a Julius Mode arena, allowing repeated characters.",
+  "repository": "cooptheclassics/castlevania-dawn-ds-toolkit"
+}
