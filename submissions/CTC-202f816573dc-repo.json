@@ -1,0 +1,10 @@
+{
+  "id": "CTC-202f816573dc",
+  "platform": "Wii",
+  "game": "Fire Emblem: Radiant Dawn",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Share one Dawn Brigade chapter among four commanders with assigned characters.",
+  "repository": "cooptheclassics/fire-emblem-radiant-dawn-wii-toolkit"
+}
