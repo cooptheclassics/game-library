@@ -1,0 +1,10 @@
+{
+  "id": "CTC-872c62685a5b",
+  "platform": "Nintendo Switch",
+  "game": "Kirby and the Forgotten Land",
+  "original_mode": "1–2",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Play a compact rescue arena with Kirby and three helper fighters.",
+  "repository": "cooptheclassics/kirby-forgotten-land-switch-toolkit"
+}
