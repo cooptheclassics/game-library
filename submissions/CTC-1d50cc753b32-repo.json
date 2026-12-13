@@ -1,0 +1,10 @@
+{
+  "id": "CTC-1d50cc753b32",
+  "platform": "SNES",
+  "game": "Super Mario World",
+  "original_mode": "1–2 alternating",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Use the C port to stage four runners in one large room, with a single midgate.",
+  "repository": "cooptheclassics/super-mario-world-snes-toolkit"
+}
