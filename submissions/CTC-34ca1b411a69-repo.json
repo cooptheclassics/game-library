@@ -1,0 +1,10 @@
+{
+  "id": "CTC-34ca1b411a69",
+  "platform": "Nintendo 64",
+  "game": "Dōbutsu no Mori (Animal Forest)",
+  "original_mode": "1 at a time",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Run a simultaneous fishing and bug-catching contest in one village acre.",
+  "repository": "cooptheclassics/animal-forest-nintendo-64-toolkit"
+}
