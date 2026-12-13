@@ -1,0 +1,10 @@
+{
+  "id": "CTC-851e26ca0d46",
+  "platform": "Genesis / Mega Drive",
+  "game": "Streets of Rage 2",
+  "original_mode": "2 co-op",
+  "target_size": "4",
+  "evidence": "4+ documented",
+  "first_playable": "New Era already supports the four-fighter campaign in local and online co-op.",
+  "repository": "cooptheclassics/streets-of-rage-2-genesis-toolkit"
+}
