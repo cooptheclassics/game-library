@@ -1,0 +1,10 @@
+{
+  "id": "CTC-705358b06dba",
+  "platform": "PlayStation",
+  "game": "Castlevania: Symphony of the Night",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Put four hunters into one boss room and share a boss-health bar.",
+  "repository": "cooptheclassics/castlevania-sotn-ps1-toolkit"
+}
