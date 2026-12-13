@@ -1,0 +1,10 @@
+{
+  "id": "CTC-79dd67957b43",
+  "platform": "Nintendo 3DS",
+  "game": "Super Mario 3D Land",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Create a short shared-camera obstacle course with wide platforms and four start positions.",
+  "repository": "cooptheclassics/super-mario-3d-land-3ds-toolkit"
+}
