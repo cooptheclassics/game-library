@@ -1,0 +1,56 @@
+name: Publish toolkit index
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: publish-toolkit-index
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.repository == 'cooptheclassics/game-library' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    outputs:
+      changed: ${{ steps.index.outputs.changed }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - run: node --test scripts/update-toolkits.test.mjs
+      - id: index
+        run: |
+          set -euo pipefail
+          node scripts/update-toolkits.mjs publish
+          git add -- toolkits.json
+          if ! git diff --cached --quiet -- toolkits.json; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Refresh public toolkit index' -- toolkits.json
+            git push origin HEAD:main
+            echo 'changed=true' >> "$GITHUB_OUTPUT"
+          fi
+
+  notify:
+    needs: publish
+    if: needs.publish.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Request a platform refresh if configured
+        env:
+          GH_TOKEN: ${{ secrets.CLASSICS_DISPATCH_TOKEN }}
+        run: |
+          if [[ -n "$GH_TOKEN" ]]; then
+            gh api --silent --method POST repos/cooptheclassics/classics-platform/dispatches -f event_type=toolkits-updated
+          else
+            echo 'The platform will pick up the index on its schedule.'
+          fi

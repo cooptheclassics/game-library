@@ -1,0 +1,3695 @@
+{
+  "schema": 1,
+  "games": [
+    {
+      "id": "CTC-8f85e229d891",
+      "platform": "NES",
+      "game": "Battle City",
+      "original_mode": "2 co-op",
+      "target_size": "4",
+      "evidence": "4+ documented",
+      "first_playable": "Battle City Reforged already supports four tank drivers on one PC.",
+      "repository": null
+    },
+    {
+      "id": "CTC-b5b739e6d108",
+      "platform": "NES",
+      "game": "Castlevania III: Dracula's Curse",
+      "original_mode": "1 campaign",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Trevor, Grant, Sypha and Alucard fight together in one room.",
+      "repository": null
+    },
+    {
+      "id": "CTC-9c003193783f",
+      "platform": "NES",
+      "game": "Contra",
+      "original_mode": "2 co-op",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Run four commandos through the opening side-scrolling segment.",
+      "repository": null
+    },
+    {
+      "id": "CTC-ab9fec5bdfb2",
+      "platform": "NES",
+      "game": "Contra Force",
+      "original_mode": "2 co-op",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Give one of the four selectable squad members to each player.",
+      "repository": null
+    },
+    {
+      "id": "CTC-e25010ef3f1e",
+      "platform": "NES",
+      "game": "Double Dragon II: The Revenge",
+      "original_mode": "2 co-op",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Start with a flat arena and four independently targeted fighters.",
+      "repository": null
+    },
+    {
+      "id": "CTC-e5c62442029b",
+      "platform": "NES",
+      "game": "Dr. Mario",
+      "original_mode": "2 versus",
+      "target_size": "4–8",
+      "evidence": "Code or tools",
+      "first_playable": "Run several bottles in separate clients and route garbage to live opponents.",
+      "repository": null
+    },
+    {
+      "id": "CTC-aa0975d1f7a8",
+      "platform": "NES",
+      "game": "Final Fantasy",
+      "original_mode": "1 campaign",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Assign each of the four Warriors of Light a battle command menu.",
+      "repository": null
+    },
+    {
+      "id": "CTC-95d1e954dd13",
+      "platform": "NES",
+      "game": "Final Fantasy III",
+      "original_mode": "1 campaign",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Give each player one job-changing hero in battles.",
+      "repository": null
+    },
+    {
+      "id": "CTC-7b2b4e83a579",
+      "platform": "NES",
+      "game": "Ice Climber",
+      "original_mode": "2 co-op",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Four climbers tackle one vertically scrolling mountain.",
+      "repository": null
+    },
+    {
+      "id": "CTC-68d7f77e63ba",
+      "platform": "NES",
+      "game": "Mega Man 2",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Build a four-robot boss gauntlet with different weapons and a common boss health bar.",
+      "repository": null
+    },
+    {
+      "id": "CTC-a235ff7589c6",
+      "platform": "NES",
+      "game": "Super C",
+      "original_mode": "2 co-op",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Four commandos clear one overhead segment.",
+      "repository": null
+    },
+    {
+      "id": "CTC-5a061269c3ea",
+      "platform": "NES",
+      "game": "Super Mario Bros.",
+      "original_mode": "1–2 alternating",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Four plumbers clear one ground course together, with a shared scroll boundary.",
+      "repository": null
+    },
+    {
+      "id": "CTC-c2628520d732",
+      "platform": "NES",
+      "game": "Super Mario Bros. 3",
+      "original_mode": "1–2 alternating, 2P battle",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Expand the compact Mario Bros. Battle room into a four-player shell-and-coin contest.",
+      "repository": null
+    },
+    {
+      "id": "CTC-75ceb9f0bf2a",
+      "platform": "NES",
+      "game": "The Legend of Zelda",
+      "original_mode": "1 quest",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Build one four-Link dungeon room with a shared key drop.",
+      "repository": null
+    },
+    {
+      "id": "CTC-4bac33851971",
+      "platform": "NES",
+      "game": "Bubble Bobble",
+      "original_mode": "2 co-op",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Four dragons clear one fixed-screen bubble room.",
+      "repository": null
+    },
+    {
+      "id": "CTC-b03d4abb4fc5",
+      "platform": "NES",
+      "game": "Chip 'n Dale Rescue Rangers",
+      "original_mode": "2 co-op",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Have four chipmunks pass crates through one warehouse room.",
+      "repository": null
+    },
+    {
+      "id": "CTC-bc6c62be3dea",
+      "platform": "NES",
+      "game": "Chip 'n Dale Rescue Rangers 2",
+      "original_mode": "2 co-op",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Build a four-chipmunk relay using the team throw.",
+      "repository": null
+    },
+    {
+      "id": "CTC-9afc5f8c878f",
+      "platform": "NES",
+      "game": "Fire Emblem Gaiden",
+      "original_mode": "1 campaign",
+      "target_size": "4–8",
+      "evidence": "Design lead",
+      "first_playable": "Assign the deployed allies of one battle to different commanders.",
+      "repository": null
+    },
+    {
+      "id": "CTC-ab6776e594da",
+      "platform": "NES",
+      "game": "Guerrilla War",
+      "original_mode": "2 co-op",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Split an infantry squad across one scrolling rescue mission.",
+      "repository": null
+    },
+    {
+      "id": "CTC-8a14e9689ddf",
+      "platform": "NES",
+      "game": "Jackal",
+      "original_mode": "2 co-op",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Four jeeps extract prisoners from one compound.",
+      "repository": null
+    },
+    {
+      "id": "CTC-16072cc413ab",
+      "platform": "NES",
+      "game": "Life Force",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Fly a formation of four ships through a single scrolling boss encounter.",
+      "repository": null
+    },
+    {
+      "id": "CTC-85d24ce0ebca",
+      "platform": "NES",
+      "game": "River City Ransom",
+      "original_mode": "2 co-op",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Four brawlers split a street's enemies and spend their own cash.",
+      "repository": null
+    },
+    {
+      "id": "CTC-48a7fa814af3",
+      "platform": "NES",
+      "game": "Snow Bros.",
+      "original_mode": "2 co-op",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Run a four-player race to roll the same wave of enemies.",
+      "repository": null
+    },
+    {
+      "id": "CTC-e82211de64fe",
+      "platform": "NES",
+      "game": "Teenage Mutant Ninja Turtles III: The Manhattan Project",
+      "original_mode": "2 co-op",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Put the four distinct turtles on one street together.",
+      "repository": null
+    },
+    {
+      "id": "CTC-708027193f86",
+      "platform": "SNES",
+      "game": "The Legend of Zelda: A Link to the Past",
+      "original_mode": "1 campaign",
+      "target_size": "4",
+      "evidence": "MP groundwork",
+      "first_playable": "Use ALttP Online as the starting point for a four-Link room with shared combat.",
+      "repository": null
+    },
+    {
+      "id": "CTC-cbb3b4dfb2a0",
+      "platform": "SNES",
+      "game": "Donkey Kong Country",
+      "original_mode": "1–2 team or contest",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Give four Kongs simultaneous control on a short barrel-free jungle course.",
+      "repository": null
+    },
+    {
+      "id": "CTC-5850a427d51e",
+      "platform": "SNES",
+      "game": "Final Fantasy IV",
+      "original_mode": "1–2 battle controls",
+      "target_size": "4–5",
+      "evidence": "Code or tools",
+      "first_playable": "Give each player one active party member during a boss fight.",
+      "repository": null
+    },
+    {
+      "id": "CTC-77df499afe2c",
+      "platform": "SNES",
+      "game": "Final Fantasy V",
+      "original_mode": "1–2 battle controls",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Let four players choose their jobs and command one hero in battle.",
+      "repository": null
+    },
+    {
+      "id": "CTC-2054d56eacb1",
+      "platform": "SNES",
+      "game": "Final Fantasy VI",
+      "original_mode": "1–2 battle controls",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Give each active party member an independent battle controller.",
+      "repository": null
+    },
+    {
+      "id": "CTC-1d50cc753b32",
+      "platform": "SNES",
+      "game": "Super Mario World",
+      "original_mode": "1–2 alternating",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Use the C port to stage four runners in one large room, with a single midgate.",
+      "repository": null
+    },
+    {
+      "id": "CTC-7dfd8cccb6c6",
+      "platform": "SNES",
+      "game": "Super Metroid",
+      "original_mode": "1 campaign",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Start with a four-Samus fight against one boss.",
+      "repository": null
+    },
+    {
+      "id": "CTC-748cec8d8860",
+      "platform": "SNES",
+      "game": "Breath of Fire II",
+      "original_mode": "1 campaign",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Assign each deployed hero to a controller during encounters.",
+      "repository": null
+    },
+    {
+      "id": "CTC-7548a92431cf",
+      "platform": "SNES",
+      "game": "EarthBound",
+      "original_mode": "1 campaign",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Give Ness, Paula, Jeff and Poo separate battle orders.",
+      "repository": null
+    },
+    {
+      "id": "CTC-bd23108e547a",
+      "platform": "SNES",
+      "game": "Fire Emblem: Genealogy of the Holy War",
+      "original_mode": "1 campaign",
+      "target_size": "4–8",
+      "evidence": "Design lead",
+      "first_playable": "Each commander claims a group of units to move during the player phase.",
+      "repository": null
+    },
+    {
+      "id": "CTC-103bd3990092",
+      "platform": "SNES",
+      "game": "Fire Emblem: Thracia 776",
+      "original_mode": "1 campaign",
+      "target_size": "4–8",
+      "evidence": "Design lead",
+      "first_playable": "Split the recruited army across players for one escape map.",
+      "repository": null
+    },
+    {
+      "id": "CTC-e7a355de9599",
+      "platform": "SNES",
+      "game": "Front Mission",
+      "original_mode": "1 campaign",
+      "target_size": "4–8",
+      "evidence": "Design lead",
+      "first_playable": "Divide one deployed wanzer squad among the players.",
+      "repository": null
+    },
+    {
+      "id": "CTC-7279502dbda0",
+      "platform": "SNES",
+      "game": "Ghoul Patrol",
+      "original_mode": "2 co-op",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Four rescuers clear one haunted stage using distinct weapons.",
+      "repository": null
+    },
+    {
+      "id": "CTC-ae540cc60e95",
+      "platform": "SNES",
+      "game": "Goof Troop",
+      "original_mode": "2 co-op",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Four players each carry a tool and cooperate in one puzzle room.",
+      "repository": null
+    },
+    {
+      "id": "CTC-5ccb42de19a8",
+      "platform": "SNES",
+      "game": "Lufia II: Rise of the Sinistrals",
+      "original_mode": "1 campaign",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Four players command the regular battle party in an Ancient Cave run.",
+      "repository": null
+    },
+    {
+      "id": "CTC-38128ee3ebad",
+      "platform": "SNES",
+      "game": "Metal Warriors",
+      "original_mode": "1 campaign / 2 versus",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Four pilots fight for spare mechs in a versus arena.",
+      "repository": null
+    },
+    {
+      "id": "CTC-568c3bd18f4a",
+      "platform": "SNES",
+      "game": "Ogre Battle: The March of the Black Queen",
+      "original_mode": "1 campaign",
+      "target_size": "4–8",
+      "evidence": "Design lead",
+      "first_playable": "Give each player a roaming squad to send toward cities.",
+      "repository": null
+    },
+    {
+      "id": "CTC-21e040916fe0",
+      "platform": "SNES",
+      "game": "Pocky & Rocky",
+      "original_mode": "2 co-op",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Two shrine maidens and two tanuki defend one arena.",
+      "repository": null
+    },
+    {
+      "id": "CTC-de9cc9f1e496",
+      "platform": "SNES",
+      "game": "Super Bomberman 2",
+      "original_mode": "1 story, separate 4P battle",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Move four battle players into a small single-player enemy maze with a common exit.",
+      "repository": null
+    },
+    {
+      "id": "CTC-a9852e3cf32a",
+      "platform": "SNES",
+      "game": "Super Smash T.V.",
+      "original_mode": "2 co-op",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Four twin-stick players survive one room of waves.",
+      "repository": null
+    },
+    {
+      "id": "CTC-43266cbeafd9",
+      "platform": "SNES",
+      "game": "Teenage Mutant Ninja Turtles IV: Turtles in Time",
+      "original_mode": "1–2 SNES",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Put all four turtles in the SNES version of a single street fight, using the arcade original as a reference.",
+      "repository": null
+    },
+    {
+      "id": "CTC-f0f807aff28e",
+      "platform": "SNES",
+      "game": "The Firemen",
+      "original_mode": "1 campaign",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Turn the fire crew into a four-player hose-and-axe rescue team.",
+      "repository": null
+    },
+    {
+      "id": "CTC-f5701680ed59",
+      "platform": "SNES",
+      "game": "Wild Guns",
+      "original_mode": "2 co-op",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Give four gunslingers their own crosshair on one shooting-gallery screen.",
+      "repository": null
+    },
+    {
+      "id": "CTC-4a7e3feb30e9",
+      "platform": "SNES",
+      "game": "Zombies Ate My Neighbors",
+      "original_mode": "2 co-op",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Four rescuers divide the victims on a single neighborhood map.",
+      "repository": null
+    },
+    {
+      "id": "CTC-f29b3e91e320",
+      "platform": "Nintendo 64",
+      "game": "Super Mario 64",
+      "original_mode": "1",
+      "target_size": "4–8",
+      "evidence": "4+ documented",
+      "first_playable": "Run an eight-person star hunt in one existing course with SM64CoopDX and a Lua scoring rule.",
+      "repository": null
+    },
+    {
+      "id": "CTC-068127a1bb6c",
+      "platform": "Nintendo 64",
+      "game": "Turok 2: Seeds of Evil",
+      "original_mode": "1 campaign. 4 versus",
+      "target_size": "4–8",
+      "evidence": "4+ documented",
+      "first_playable": "Hunt as a squad through the PC remaster's campaign with the Turok 2 Co-Op Mod.",
+      "repository": null
+    },
+    {
+      "id": "CTC-0066bca63754",
+      "platform": "Nintendo 64",
+      "game": "Banjo-Kazooie",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "MP groundwork",
+      "first_playable": "Send two pairs to collect Jiggies on opposite sides of Treasure Trove Cove.",
+      "repository": null
+    },
+    {
+      "id": "CTC-3c9510eec00f",
+      "platform": "Nintendo 64",
+      "game": "Doom 64",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "MP groundwork",
+      "first_playable": "Start with a four-marine room clear on a Doom 64 EX map.",
+      "repository": null
+    },
+    {
+      "id": "CTC-7e63c7e1e98e",
+      "platform": "Nintendo 64",
+      "game": "The Legend of Zelda: Majora's Mask",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "MP groundwork",
+      "first_playable": "Give four players a one-cycle Termina scavenger hunt using Zelda64 Online's time-sync mode.",
+      "repository": null
+    },
+    {
+      "id": "CTC-e4ba1843b14e",
+      "platform": "Nintendo 64",
+      "game": "1080° Snowboarding",
+      "original_mode": "1–2",
+      "target_size": "4–8",
+      "evidence": "Code or tools",
+      "first_playable": "Run one simultaneous downhill heat, initially treating other riders as non-colliding ghosts.",
+      "repository": null
+    },
+    {
+      "id": "CTC-ec937e9c8487",
+      "platform": "Nintendo 64",
+      "game": "Aidyn Chronicles: The First Mage",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Each participant commands one character in a four-member tactical encounter.",
+      "repository": null
+    },
+    {
+      "id": "CTC-40be01a2d3de",
+      "platform": "Nintendo 64",
+      "game": "Banjo-Tooie",
+      "original_mode": "1 campaign. 4 minigames",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Build a four-person temple challenge around two separated Banjo-and-Kazooie pairs.",
+      "repository": null
+    },
+    {
+      "id": "CTC-c7ce7676710a",
+      "platform": "Nintendo 64",
+      "game": "Blast Corps",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Give four drivers different demolition vehicles on the same carrier route.",
+      "repository": null
+    },
+    {
+      "id": "CTC-c7216d90df1b",
+      "platform": "Nintendo 64",
+      "game": "Body Harvest",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Defend one town against an insect wave with four independently driven vehicles.",
+      "repository": null
+    },
+    {
+      "id": "CTC-d9b69dfb89bf",
+      "platform": "Nintendo 64",
+      "game": "Castlevania: Legacy of Darkness",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Put Cornell, Henry, Carrie and Reinhardt on the same Castle Wall stretch with one common exit.",
+      "repository": null
+    },
+    {
+      "id": "CTC-34ca1b411a69",
+      "platform": "Nintendo 64",
+      "game": "Dōbutsu no Mori (Animal Forest)",
+      "original_mode": "1 at a time",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Run a simultaneous fishing and bug-catching contest in one village acre.",
+      "repository": null
+    },
+    {
+      "id": "CTC-f7338ca4d45d",
+      "platform": "Nintendo 64",
+      "game": "Donkey Kong 64",
+      "original_mode": "1 campaign. 4 battle",
+      "target_size": "4–5",
+      "evidence": "Code or tools",
+      "first_playable": "Start four or five different Kongs in Jungle Japes and let them split the color-coded banana routes.",
+      "repository": null
+    },
+    {
+      "id": "CTC-fa0261051252",
+      "platform": "Nintendo 64",
+      "game": "Glover",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Make a four-glove relay where teammates throw and catch one ball across a short obstacle course.",
+      "repository": null
+    },
+    {
+      "id": "CTC-724ed3487d81",
+      "platform": "Nintendo 64",
+      "game": "Harvest Moon 64",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Four farmhands share a crop field, one day clock and a shipping bin.",
+      "repository": null
+    },
+    {
+      "id": "CTC-cae86818c464",
+      "platform": "Nintendo 64",
+      "game": "Mystical Ninja Starring Goemon",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Let each of the four switchable heroes fight in a single dungeon chamber.",
+      "repository": null
+    },
+    {
+      "id": "CTC-0cab44c12637",
+      "platform": "Nintendo 64",
+      "game": "Ogre Battle 64: Person of Lordly Caliber",
+      "original_mode": "1",
+      "target_size": "4–8",
+      "evidence": "Code or tools",
+      "first_playable": "Give each commander a deployed unit and let the group capture towns on a single real-time map.",
+      "repository": null
+    },
+    {
+      "id": "CTC-6e77f8f6326c",
+      "platform": "Nintendo 64",
+      "game": "Paper Mario",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Give Mario and three partners a turn apiece in a custom encounter.",
+      "repository": null
+    },
+    {
+      "id": "CTC-02abcd8f1392",
+      "platform": "Nintendo 64",
+      "game": "Pokémon Snap",
+      "original_mode": "1",
+      "target_size": "4–8",
+      "evidence": "Code or tools",
+      "first_playable": "Put four to eight photographers on one cart and compare the best photo from each seat.",
+      "repository": null
+    },
+    {
+      "id": "CTC-4d26fef3c351",
+      "platform": "Nintendo 64",
+      "game": "Rocket: Robot on Wheels",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Have four robots deliver separate physics props to a shared drop-off.",
+      "repository": null
+    },
+    {
+      "id": "CTC-70ad5a7c46e3",
+      "platform": "Nintendo 64",
+      "game": "Sin and Punishment",
+      "original_mode": "1–2 shared character",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Keep the pilot's movement, give three friends their own targeting reticles, and test on one rail segment.",
+      "repository": null
+    },
+    {
+      "id": "CTC-ce50ed5ca5ef",
+      "platform": "Nintendo 64",
+      "game": "Space Station Silicon Valley",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Assign four players different robot animals in a small enclosure with a shared objective.",
+      "repository": null
+    },
+    {
+      "id": "CTC-388f16e976f9",
+      "platform": "Nintendo 64",
+      "game": "Star Fox 64",
+      "original_mode": "1 campaign. 4 versus",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Put Fox, Falco, Slippy and Peppy under player control for one all-range campaign encounter.",
+      "repository": null
+    },
+    {
+      "id": "CTC-b86d24a613fc",
+      "platform": "Nintendo 64",
+      "game": "Star Wars: Shadows of the Empire",
+      "original_mode": "1 campaign",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Fly four Rebel snowspeeders through one Hoth defense wave. Give one pilot the tow cable while three cover the approach.",
+      "repository": null
+    },
+    {
+      "id": "CTC-ce865c365ace",
+      "platform": "Nintendo 64",
+      "game": "Wave Race 64",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Have four riders race Sunny Beach using one buoy sequence and each racer's individual misses.",
+      "repository": null
+    },
+    {
+      "id": "CTC-7ef75e50c13d",
+      "platform": "GameCube",
+      "game": "Pikmin",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "4+ documented",
+      "first_playable": "Play one four-captain day on the US GameCube version with the existing split-screen mod.",
+      "repository": null
+    },
+    {
+      "id": "CTC-0dbf33aad8b8",
+      "platform": "GameCube",
+      "game": "Pikmin 2",
+      "original_mode": "1 story. 2 challenge/battle",
+      "target_size": "4",
+      "evidence": "4+ documented",
+      "first_playable": "Take four captains into a treasure cave on the existing multiplayer patch.",
+      "repository": null
+    },
+    {
+      "id": "CTC-af3ab1d29f26",
+      "platform": "GameCube",
+      "game": "Super Mario Sunshine",
+      "original_mode": "1",
+      "target_size": "4–8",
+      "evidence": "MP groundwork",
+      "first_playable": "Build a Delfino Plaza coin hunt from the Better Sunshine Online Dolphin fork.",
+      "repository": null
+    },
+    {
+      "id": "CTC-ea79f98d0452",
+      "platform": "GameCube",
+      "game": "The Legend of Zelda: The Wind Waker",
+      "original_mode": "1 + optional Tingle Tuner",
+      "target_size": "4",
+      "evidence": "MP groundwork",
+      "first_playable": "Have four boats recover treasure across the map toward one shared inventory.",
+      "repository": null
+    },
+    {
+      "id": "CTC-ae8f3a2c220d",
+      "platform": "GameCube",
+      "game": "Battalion Wars",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Let four players control existing soldiers or vehicles in one authored skirmish.",
+      "repository": null
+    },
+    {
+      "id": "CTC-c5785e1171b6",
+      "platform": "GameCube",
+      "game": "Chibi-Robo! Plug Into Adventure!",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Race the clock with four cleaners sharing one room, outlet and trash quota.",
+      "repository": null
+    },
+    {
+      "id": "CTC-fab53f8df6b7",
+      "platform": "GameCube",
+      "game": "Fire Emblem: Path of Radiance",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Divide a deployed army among four commanders in one chapter, with a shared player phase.",
+      "repository": null
+    },
+    {
+      "id": "CTC-15dc9a5b7a23",
+      "platform": "GameCube",
+      "game": "Luigi's Mansion",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Set four vacuum operators against one room of ordinary ghosts.",
+      "repository": null
+    },
+    {
+      "id": "CTC-b7814c417182",
+      "platform": "GameCube",
+      "game": "Metroid Prime",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Have a four-hunter fireteam clear a single Chozo Ruins combat room.",
+      "repository": null
+    },
+    {
+      "id": "CTC-7933a26b3ee5",
+      "platform": "GameCube",
+      "game": "Paper Mario: The Thousand-Year Door",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Turn one room from the Tower of Trials mod into a four-combatant party fight.",
+      "repository": null
+    },
+    {
+      "id": "CTC-a0b1dbbc08d1",
+      "platform": "GameCube",
+      "game": "Skies of Arcadia Legends",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "One person chooses each active party member's move, then watch the round resolve together.",
+      "repository": null
+    },
+    {
+      "id": "CTC-a1ce15ba84ae",
+      "platform": "GameCube",
+      "game": "Sonic Adventure 2: Battle",
+      "original_mode": "1 story. 2 versus",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Give four hunters separate emerald shards on one treasure-hunting stage.",
+      "repository": null
+    },
+    {
+      "id": "CTC-35c42a8d24a5",
+      "platform": "GameCube",
+      "game": "Star Fox Adventures",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Prototype a four-explorer staff-combat encounter in a single courtyard.",
+      "repository": null
+    },
+    {
+      "id": "CTC-9d9891d87791",
+      "platform": "GameCube",
+      "game": "The Legend of Zelda: Twilight Princess",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Build a four-swordsman Cave of Ordeals floor with a host-controlled gate.",
+      "repository": null
+    },
+    {
+      "id": "CTC-52f039c3447f",
+      "platform": "GameCube",
+      "game": "Lost Kingdoms II",
+      "original_mode": "1 story. 2 versus",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Use a versus arena as a four-summoner survival encounter with player-owned decks.",
+      "repository": null
+    },
+    {
+      "id": "CTC-25d861592e44",
+      "platform": "GameCube",
+      "game": "Star Wars Rogue Squadron III: Rebel Strike",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Extend the two-pilot Rogue Leader co-op missions into a four-ship flight.",
+      "repository": null
+    },
+    {
+      "id": "CTC-a181401d67f4",
+      "platform": "Wii",
+      "game": "Super Mario Galaxy 2",
+      "original_mode": "1 + Co-Star Luma",
+      "target_size": "4",
+      "evidence": "MP groundwork",
+      "first_playable": "Extend the split-screen multiplayer prototype to four astronauts on one small planetoid.",
+      "repository": null
+    },
+    {
+      "id": "CTC-bce26d15efa5",
+      "platform": "Wii",
+      "game": "Battalion Wars 2",
+      "original_mode": "1 campaign. 2 online",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Expand one two-player co-op map to two pairs, each controlling a separate squad.",
+      "repository": null
+    },
+    {
+      "id": "CTC-e27cdf321ad7",
+      "platform": "Wii",
+      "game": "Donkey Kong Country Returns",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Run a four-Kong platforming stage with shared exits and synchronized respawn barrels.",
+      "repository": null
+    },
+    {
+      "id": "CTC-202f816573dc",
+      "platform": "Wii",
+      "game": "Fire Emblem: Radiant Dawn",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Share one Dawn Brigade chapter among four commanders with assigned characters.",
+      "repository": null
+    },
+    {
+      "id": "CTC-37f2855430d3",
+      "platform": "Wii",
+      "game": "Kirby's Epic Yarn",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Add two more yarn characters to a single shared-screen stage.",
+      "repository": null
+    },
+    {
+      "id": "CTC-fe9ac30ff043",
+      "platform": "Wii",
+      "game": "Metroid Prime 3: Corruption",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Put four bounty hunters in one defense encounter and make the host own the room state.",
+      "repository": null
+    },
+    {
+      "id": "CTC-3a3ea152e11f",
+      "platform": "Wii",
+      "game": "Rhythm Heaven Fever",
+      "original_mode": "1–2 depending on minigame",
+      "target_size": "4–8",
+      "evidence": "Code or tools",
+      "first_playable": "Give each player a percussion part on one clock, then score the ensemble.",
+      "repository": null
+    },
+    {
+      "id": "CTC-094fdb6468ac",
+      "platform": "Wii",
+      "game": "Super Mario Galaxy",
+      "original_mode": "1 + pointer assist",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Put four independent collectible hunters on one spherical planetoid.",
+      "repository": null
+    },
+    {
+      "id": "CTC-b4e47bc14e6d",
+      "platform": "Wii",
+      "game": "Super Paper Mario",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Give Mario, Luigi, Peach and Bowser one controller each in a 2D pit room.",
+      "repository": null
+    },
+    {
+      "id": "CTC-1e4df703a8d0",
+      "platform": "Wii",
+      "game": "The Legend of Zelda: Skyward Sword",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Put four trainees in the training hall with independently aimed swords and shared targets.",
+      "repository": null
+    },
+    {
+      "id": "CTC-c34dabe68350",
+      "platform": "Wii",
+      "game": "Dead Space: Extraction",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Put four dismemberment reticles on the shared rail camera for one swarm.",
+      "repository": null
+    },
+    {
+      "id": "CTC-c1eb688ca54e",
+      "platform": "Wii",
+      "game": "Resident Evil: The Darkside Chronicles",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Run one four-gunner rail chapter with common health items and separate weapons.",
+      "repository": null
+    },
+    {
+      "id": "CTC-34b0281633aa",
+      "platform": "Wii",
+      "game": "Resident Evil: The Umbrella Chronicles",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Extend one rail-shooter chapter to four reticles and independent reloads.",
+      "repository": null
+    },
+    {
+      "id": "CTC-b0594050529c",
+      "platform": "Wii",
+      "game": "Sin & Punishment: Star Successor",
+      "original_mode": "1 + gunner assist",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Put three assist gunners around the lead pilot on one rail stage.",
+      "repository": null
+    },
+    {
+      "id": "CTC-99106d11a9f6",
+      "platform": "Wii",
+      "game": "Trauma Center: New Blood",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Start a four-surgeon operation with each person handling a different wound.",
+      "repository": null
+    },
+    {
+      "id": "CTC-5db84e9f0a65",
+      "platform": "Wii",
+      "game": "Trauma Team",
+      "original_mode": "1–2 depending on specialty",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Give four first responders different patients and one shared triage deadline.",
+      "repository": null
+    },
+    {
+      "id": "CTC-5694d2b31e6b",
+      "platform": "Nintendo Switch",
+      "game": "Bowser's Fury",
+      "original_mode": "1 + Bowser Jr.",
+      "target_size": "4–5",
+      "evidence": "4+ documented",
+      "first_playable": "Run a four- or five-person Cat Shine hunt with the mod's five 3D World characters.",
+      "repository": null
+    },
+    {
+      "id": "CTC-b1b94742fde3",
+      "platform": "Nintendo Switch",
+      "game": "Super Mario Odyssey",
+      "original_mode": "1 + Cappy",
+      "target_size": "4–8",
+      "evidence": "4+ documented",
+      "first_playable": "Stage an eight-person Moon hunt with most captures and Moon collection already synced by SMO Online.",
+      "repository": null
+    },
+    {
+      "id": "CTC-58d37284bdd6",
+      "platform": "Nintendo Switch",
+      "game": "Fire Emblem: Three Houses",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Have four commanders submit orders to one allied war council before the enemy phase.",
+      "repository": null
+    },
+    {
+      "id": "CTC-872c62685a5b",
+      "platform": "Nintendo Switch",
+      "game": "Kirby and the Forgotten Land",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Play a compact rescue arena with Kirby and three helper fighters.",
+      "repository": null
+    },
+    {
+      "id": "CTC-ac2227daae35",
+      "platform": "Nintendo Switch",
+      "game": "Metroid Dread",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Give four bounty hunters an E.M.M.I.-free route through one area and a common exit.",
+      "repository": null
+    },
+    {
+      "id": "CTC-b9001ebe6516",
+      "platform": "Nintendo Switch",
+      "game": "Pikmin 4",
+      "original_mode": "1 + pebble assist. 2 battle",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Give four captains different squad colors in one custom Dandori challenge.",
+      "repository": null
+    },
+    {
+      "id": "CTC-d77419932fa6",
+      "platform": "Nintendo Switch",
+      "game": "The Legend of Zelda: Link's Awakening (Switch)",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Make one dungeon a four-Link relay with a shared key pool and room-clear rewards.",
+      "repository": null
+    },
+    {
+      "id": "CTC-e8a4546ec15d",
+      "platform": "Nintendo Switch",
+      "game": "Astral Chain",
+      "original_mode": "1–2 officer/Legion",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Give two pairs an officer and a Legion each in one training encounter.",
+      "repository": null
+    },
+    {
+      "id": "CTC-8a11b4dfff5e",
+      "platform": "Nintendo Switch",
+      "game": "Captain Toad: Treasure Tracker",
+      "original_mode": "1–2 (updated Switch version)",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Give four Toads one diorama and a shared gem quota, with the host rotating the stage.",
+      "repository": null
+    },
+    {
+      "id": "CTC-f2f6ad9993bd",
+      "platform": "Nintendo Switch",
+      "game": "Hyrule Warriors: Age of Calamity",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Assign each person a different allied captain and a keep to defend on one battlefield.",
+      "repository": null
+    },
+    {
+      "id": "CTC-a67af18222ea",
+      "platform": "Nintendo Switch",
+      "game": "Luigi's Mansion 3",
+      "original_mode": "1–2 story. 8 ScareScraper",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Port the group ghost-catching rules from ScareScraper into one hotel-story floor.",
+      "repository": null
+    },
+    {
+      "id": "CTC-4179e71a2a3e",
+      "platform": "Nintendo Switch",
+      "game": "Xenoblade Chronicles 3",
+      "original_mode": "1",
+      "target_size": "4–6",
+      "evidence": "Design lead",
+      "first_playable": "Replace AI for four to six of the already-active Ouroboros party members in one unique-monster hunt.",
+      "repository": null
+    },
+    {
+      "id": "CTC-84d8cfb28d79",
+      "platform": "Game Boy / Color",
+      "game": "Pokémon Crystal",
+      "original_mode": "1 story / 2 link",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Two linked duels run side by side for a four-trainer team match.",
+      "repository": null
+    },
+    {
+      "id": "CTC-dd60c43814f1",
+      "platform": "Game Boy / Color",
+      "game": "Pokémon Red / Blue",
+      "original_mode": "1 story / 2 link",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Four trainers enter a round-robin link arena in paired battles.",
+      "repository": null
+    },
+    {
+      "id": "CTC-93745ba19b10",
+      "platform": "Game Boy / Color",
+      "game": "The Legend of Zelda: Link's Awakening DX",
+      "original_mode": "1 quest",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Four Links operate switches and fight together in one room.",
+      "repository": null
+    },
+    {
+      "id": "CTC-e61451bfd46e",
+      "platform": "Game Boy / Color",
+      "game": "The Legend of Zelda: Oracle of Ages",
+      "original_mode": "1 quest",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Four Links solve one puzzle entirely in one era.",
+      "repository": null
+    },
+    {
+      "id": "CTC-36af612d7a21",
+      "platform": "Game Boy / Color",
+      "game": "The Legend of Zelda: Oracle of Seasons",
+      "original_mode": "1 quest",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Four Links clear one overworld objective in a fixed season.",
+      "repository": null
+    },
+    {
+      "id": "CTC-148f1e3109c5",
+      "platform": "Game Boy / Color",
+      "game": "Cave Noire",
+      "original_mode": "1 campaign",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Four party members queue moves on one randomized dungeon floor.",
+      "repository": null
+    },
+    {
+      "id": "CTC-1f115f59a744",
+      "platform": "Game Boy / Color",
+      "game": "Dragon Warrior III (GBC)",
+      "original_mode": "1 campaign",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Four players build an adventuring party and command a member per turn.",
+      "repository": null
+    },
+    {
+      "id": "CTC-4765af9b057b",
+      "platform": "Game Boy / Color",
+      "game": "Dragon Warrior Monsters",
+      "original_mode": "1 story / 2 link",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Run a four-tamer team tournament using paired monster battles.",
+      "repository": null
+    },
+    {
+      "id": "CTC-ec4d2d6ae6e1",
+      "platform": "Game Boy / Color",
+      "game": "Final Fantasy Adventure",
+      "original_mode": "1 campaign",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Expand the AI companion role into three allies for a boss arena.",
+      "repository": null
+    },
+    {
+      "id": "CTC-e0c9531addf4",
+      "platform": "Game Boy / Color",
+      "game": "Final Fantasy Legend II",
+      "original_mode": "1 campaign",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Four party members select battle actions independently.",
+      "repository": null
+    },
+    {
+      "id": "CTC-3ff41939b64b",
+      "platform": "Game Boy / Color",
+      "game": "Final Fantasy Legend III",
+      "original_mode": "1 campaign",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Give the four central heroes their own combat orders.",
+      "repository": null
+    },
+    {
+      "id": "CTC-5734d46d5a79",
+      "platform": "Game Boy / Color",
+      "game": "Gargoyle's Quest",
+      "original_mode": "1 campaign",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Four gargoyles enter a single flying-and-climbing challenge.",
+      "repository": null
+    },
+    {
+      "id": "CTC-bb6028173016",
+      "platform": "Game Boy / Color",
+      "game": "Metroid II: Return of Samus",
+      "original_mode": "1 campaign",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Four hunters clear a single Metroid nest together.",
+      "repository": null
+    },
+    {
+      "id": "CTC-7d65240620ac",
+      "platform": "Game Boy / Color",
+      "game": "Survival Kids",
+      "original_mode": "1 campaign",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Four survivors forage on a small shared island section.",
+      "repository": null
+    },
+    {
+      "id": "CTC-3706cb3f2cbd",
+      "platform": "Game Boy / Color",
+      "game": "The Final Fantasy Legend",
+      "original_mode": "1 campaign",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Each player owns one of the four party members and its orders.",
+      "repository": null
+    },
+    {
+      "id": "CTC-58ef8a210450",
+      "platform": "Game Boy Advance",
+      "game": "Pokémon FireRed / LeafGreen",
+      "original_mode": "1 story (link modes separate)",
+      "target_size": "4",
+      "evidence": "MP groundwork",
+      "first_playable": "Use GBA-PK Multiplayer for a four-trainer overworld meet-up and trade, then build a group objective on top.",
+      "repository": null
+    },
+    {
+      "id": "CTC-bffbb1977dec",
+      "platform": "Game Boy Advance",
+      "game": "Castlevania: Aria of Sorrow",
+      "original_mode": "1 campaign",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Make a four-Soma boss room using separate soul loadouts.",
+      "repository": null
+    },
+    {
+      "id": "CTC-5a8f4685fbbe",
+      "platform": "Game Boy Advance",
+      "game": "Castlevania: Harmony of Dissonance",
+      "original_mode": "1 campaign",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Give four hunters different subweapons in one boss arena.",
+      "repository": null
+    },
+    {
+      "id": "CTC-23efd237f5d3",
+      "platform": "Game Boy Advance",
+      "game": "Final Fantasy IV Advance",
+      "original_mode": "1 campaign",
+      "target_size": "4–5",
+      "evidence": "Code or tools",
+      "first_playable": "A controller owns each of the four or five characters active in battle.",
+      "repository": null
+    },
+    {
+      "id": "CTC-c42cf5b92520",
+      "platform": "Game Boy Advance",
+      "game": "Fire Emblem: The Sacred Stones",
+      "original_mode": "1 campaign",
+      "target_size": "4–8",
+      "evidence": "Code or tools",
+      "first_playable": "Split a deployed squad across four to eight commanders on one map.",
+      "repository": null
+    },
+    {
+      "id": "CTC-ed83926eac94",
+      "platform": "Game Boy Advance",
+      "game": "Metroid Fusion",
+      "original_mode": "1 campaign",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Four hunters fight a single X boss in a sealed room.",
+      "repository": null
+    },
+    {
+      "id": "CTC-95f8e07b7bd0",
+      "platform": "Game Boy Advance",
+      "game": "Metroid: Zero Mission",
+      "original_mode": "1 campaign",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Clear one four-Samus room and award a shared upgrade.",
+      "repository": null
+    },
+    {
+      "id": "CTC-e8675581b4d7",
+      "platform": "Game Boy Advance",
+      "game": "Pokémon Mystery Dungeon: Red Rescue Team",
+      "original_mode": "1 dungeon",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Four players submit moves for four recruited team members on one ordinary floor.",
+      "repository": null
+    },
+    {
+      "id": "CTC-3b9bed986eb5",
+      "platform": "Game Boy Advance",
+      "game": "The Legend of Zelda: The Minish Cap",
+      "original_mode": "1 campaign",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Give actual players independent control in one four-Link clone puzzle.",
+      "repository": null
+    },
+    {
+      "id": "CTC-04088ac2365b",
+      "platform": "Game Boy Advance",
+      "game": "Drill Dozer",
+      "original_mode": "1 campaign",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Four dozers clear a custom room of drill blocks in teams.",
+      "repository": null
+    },
+    {
+      "id": "CTC-d1fd994eca7e",
+      "platform": "Game Boy Advance",
+      "game": "Final Fantasy Tactics Advance",
+      "original_mode": "1 campaign",
+      "target_size": "4–6",
+      "evidence": "Design lead",
+      "first_playable": "Each player commands a deployed clan member in a mission.",
+      "repository": null
+    },
+    {
+      "id": "CTC-d079ee4b7ccd",
+      "platform": "Game Boy Advance",
+      "game": "Golden Sun",
+      "original_mode": "1 campaign / 2 battle",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Give Isaac, Garet, Ivan and Mia one battle controller apiece.",
+      "repository": null
+    },
+    {
+      "id": "CTC-68fd6105b838",
+      "platform": "Game Boy Advance",
+      "game": "Golden Sun: The Lost Age",
+      "original_mode": "1 campaign / 2 battle",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Four players own one active Adept each in battle.",
+      "repository": null
+    },
+    {
+      "id": "CTC-640ad6092335",
+      "platform": "Game Boy Advance",
+      "game": "Gunstar Super Heroes",
+      "original_mode": "1 campaign",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Put four differently armed Gunstars in one ground combat arena.",
+      "repository": null
+    },
+    {
+      "id": "CTC-2906b545e93f",
+      "platform": "Game Boy Advance",
+      "game": "Onimusha Tactics",
+      "original_mode": "1 campaign",
+      "target_size": "4–8",
+      "evidence": "Design lead",
+      "first_playable": "Assign distinct squad members to different players in a tactical mission.",
+      "repository": null
+    },
+    {
+      "id": "CTC-e5e08aff474a",
+      "platform": "Game Boy Advance",
+      "game": "Rebelstar: Tactical Command",
+      "original_mode": "1 campaign",
+      "target_size": "4–8",
+      "evidence": "Design lead",
+      "first_playable": "Give each player a soldier for a squad mission.",
+      "repository": null
+    },
+    {
+      "id": "CTC-28cf04225515",
+      "platform": "Game Boy Advance",
+      "game": "Super Robot Taisen: Original Generation",
+      "original_mode": "1 campaign",
+      "target_size": "4–8",
+      "evidence": "Design lead",
+      "first_playable": "Each player commands a small flight of mechs in one sortie.",
+      "repository": null
+    },
+    {
+      "id": "CTC-68cda92904e3",
+      "platform": "Game Boy Advance",
+      "game": "Tactics Ogre: The Knight of Lodis",
+      "original_mode": "1 campaign",
+      "target_size": "4–8",
+      "evidence": "Design lead",
+      "first_playable": "Split an army into small groups under different players for one map.",
+      "repository": null
+    },
+    {
+      "id": "CTC-232ca830d266",
+      "platform": "Nintendo DS",
+      "game": "Castlevania: Dawn of Sorrow",
+      "original_mode": "1 story",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Use four hunters in a Julius Mode arena, allowing repeated characters.",
+      "repository": null
+    },
+    {
+      "id": "CTC-11c04f9ba49f",
+      "platform": "Nintendo DS",
+      "game": "Castlevania: Order of Ecclesia",
+      "original_mode": "1 story",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Four Shanoas equip complementary glyphs against a single boss.",
+      "repository": null
+    },
+    {
+      "id": "CTC-f1dc888122bb",
+      "platform": "Nintendo DS",
+      "game": "Castlevania: Portrait of Ruin",
+      "original_mode": "1 story / 2 boss rush",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Expand the boss rush into two Jonathan/Charlotte pairs.",
+      "repository": null
+    },
+    {
+      "id": "CTC-cdb6c48d5923",
+      "platform": "Nintendo DS",
+      "game": "Pokémon Mystery Dungeon: Explorers of Sky",
+      "original_mode": "1 dungeon",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Replace follower AI with player orders on a four-member dungeon floor.",
+      "repository": null
+    },
+    {
+      "id": "CTC-77b65c689bcf",
+      "platform": "Nintendo DS",
+      "game": "Etrian Odyssey",
+      "original_mode": "1 campaign",
+      "target_size": "4–5",
+      "evidence": "Design lead",
+      "first_playable": "Give each member of a five-adventurer guild party a player.",
+      "repository": null
+    },
+    {
+      "id": "CTC-715df1e41445",
+      "platform": "Nintendo DS",
+      "game": "Etrian Odyssey II: Heroes of Lagaard",
+      "original_mode": "1 campaign",
+      "target_size": "4–5",
+      "evidence": "Design lead",
+      "first_playable": "Players own front- or back-row adventurers on one dungeon excursion.",
+      "repository": null
+    },
+    {
+      "id": "CTC-1c37e693b1b4",
+      "platform": "Nintendo DS",
+      "game": "Final Fantasy Tactics A2",
+      "original_mode": "1 campaign",
+      "target_size": "4–6",
+      "evidence": "Design lead",
+      "first_playable": "Split control of six deployed clan members for one engagement.",
+      "repository": null
+    },
+    {
+      "id": "CTC-8c226d74303b",
+      "platform": "Nintendo DS",
+      "game": "Fire Emblem: Shadow Dragon",
+      "original_mode": "1 campaign",
+      "target_size": "4–8",
+      "evidence": "Design lead",
+      "first_playable": "Distribute a deployment among players, including Marth.",
+      "repository": null
+    },
+    {
+      "id": "CTC-ff0985fa013c",
+      "platform": "Nintendo DS",
+      "game": "From the Abyss",
+      "original_mode": "1–2 dungeon play",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Scale one linked dungeon floor from two explorers to four.",
+      "repository": null
+    },
+    {
+      "id": "CTC-74e87a27d9b6",
+      "platform": "Nintendo DS",
+      "game": "Front Mission",
+      "original_mode": "1 campaign",
+      "target_size": "4–8",
+      "evidence": "Design lead",
+      "first_playable": "Players distribute a deployed wanzer squad for one campaign battle.",
+      "repository": null
+    },
+    {
+      "id": "CTC-48da26ee4bf5",
+      "platform": "Nintendo DS",
+      "game": "Heroes of Mana",
+      "original_mode": "1 campaign",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Four players direct separate squads in one real-time mission.",
+      "repository": null
+    },
+    {
+      "id": "CTC-309879cb59da",
+      "platform": "Nintendo DS",
+      "game": "Luminous Arc",
+      "original_mode": "1 campaign",
+      "target_size": "4–8",
+      "evidence": "Design lead",
+      "first_playable": "Assign the combatants of one tactical battle to different players.",
+      "repository": null
+    },
+    {
+      "id": "CTC-1e196437ee64",
+      "platform": "Nintendo DS",
+      "game": "Metal Slug 7",
+      "original_mode": "1 campaign",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Put four soldiers into one short run-and-gun stage.",
+      "repository": null
+    },
+    {
+      "id": "CTC-1cc5f2ec4d1e",
+      "platform": "Nintendo DS",
+      "game": "Mystery Dungeon: Shiren the Wanderer",
+      "original_mode": "1 dungeon",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Give three companions independent turns alongside Shiren in one floor trial.",
+      "repository": null
+    },
+    {
+      "id": "CTC-b2d5052b759c",
+      "platform": "Nintendo DS",
+      "game": "Pokémon Mystery Dungeon: Blue Rescue Team",
+      "original_mode": "1 dungeon",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Four players drive their recruited Pokémon through one normal floor.",
+      "repository": null
+    },
+    {
+      "id": "CTC-6cd6efbbde9c",
+      "platform": "Nintendo DS",
+      "game": "Suikoden Tierkreis",
+      "original_mode": "1 campaign",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Assign the four active party members to different controllers.",
+      "repository": null
+    },
+    {
+      "id": "CTC-a901f3d16393",
+      "platform": "Nintendo DS",
+      "game": "The Dark Spire",
+      "original_mode": "1 campaign",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "One adventurer per controller explores a first-person dungeon as a party.",
+      "repository": null
+    },
+    {
+      "id": "CTC-266aca6ba0b6",
+      "platform": "Nintendo DS",
+      "game": "Valkyrie Profile: Covenant of the Plume",
+      "original_mode": "1 campaign",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Give the four combatants independent attack inputs for a formation assault.",
+      "repository": null
+    },
+    {
+      "id": "CTC-d4cf59e08270",
+      "platform": "Nintendo 3DS",
+      "game": "The Legend of Zelda: Ocarina of Time 3D",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "MP groundwork",
+      "first_playable": "Give four Links one room-clear goal in the 3DS multiplayer fork.",
+      "repository": null
+    },
+    {
+      "id": "CTC-a0ea6295ae43",
+      "platform": "Nintendo 3DS",
+      "game": "Bravely Default",
+      "original_mode": "1 battle",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Give each of the four heroes a person to queue Brave or Default commands.",
+      "repository": null
+    },
+    {
+      "id": "CTC-57fbf1527ceb",
+      "platform": "Nintendo 3DS",
+      "game": "Fire Emblem Echoes: Shadows of Valentia",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Assign four commanders separate soldiers for one rout-the-enemy battle.",
+      "repository": null
+    },
+    {
+      "id": "CTC-a433dee6996c",
+      "platform": "Nintendo 3DS",
+      "game": "Metroid: Samus Returns",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Have four hunters clear a single Metroid nest, with evacuation once the team meets the quota.",
+      "repository": null
+    },
+    {
+      "id": "CTC-0f771c63c98f",
+      "platform": "Nintendo 3DS",
+      "game": "New Super Mario Bros. 2",
+      "original_mode": "1–2 local wireless",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Build a custom four-runner coin rush using the existing two-player level format.",
+      "repository": null
+    },
+    {
+      "id": "CTC-4818860563a1",
+      "platform": "Nintendo 3DS",
+      "game": "Pokémon Super Mystery Dungeon",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Have four explorers submit moves on a small floor and reveal them together each turn.",
+      "repository": null
+    },
+    {
+      "id": "CTC-79dd67957b43",
+      "platform": "Nintendo 3DS",
+      "game": "Super Mario 3D Land",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Create a short shared-camera obstacle course with wide platforms and four start positions.",
+      "repository": null
+    },
+    {
+      "id": "CTC-2dcf6acd3051",
+      "platform": "Nintendo 3DS",
+      "game": "The Legend of Zelda: A Link Between Worlds",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Have four dungeon runners collect items for one common rental inventory.",
+      "repository": null
+    },
+    {
+      "id": "CTC-8bd558f9f4c7",
+      "platform": "Nintendo 3DS",
+      "game": "Kid Icarus: Uprising",
+      "original_mode": "1 story. 6 competitive",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Bring four fighters equipped with their own weapons into one ground-combat campaign arena.",
+      "repository": null
+    },
+    {
+      "id": "CTC-d9dc3daa2805",
+      "platform": "Nintendo 3DS",
+      "game": "Luigi's Mansion (3DS)",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Expand the remake's wireless co-op into a four-vacuum boss rematch.",
+      "repository": null
+    },
+    {
+      "id": "CTC-97b2ad63bb99",
+      "platform": "Nintendo 3DS",
+      "game": "Miitopia",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Give friends their own Miis in one four-person party and let them pick actions together.",
+      "repository": null
+    },
+    {
+      "id": "CTC-258cefa01d2b",
+      "platform": "Nintendo 3DS",
+      "game": "Theatrhythm Final Fantasy: Curtain Call",
+      "original_mode": "1–2 versus",
+      "target_size": "4–8",
+      "evidence": "Design lead",
+      "first_playable": "Replace a two-person duel with a cooperative boss song scored across four to eight local charts.",
+      "repository": null
+    },
+    {
+      "id": "CTC-851e26ca0d46",
+      "platform": "Genesis / Mega Drive",
+      "game": "Streets of Rage 2",
+      "original_mode": "2 co-op",
+      "target_size": "4",
+      "evidence": "4+ documented",
+      "first_playable": "New Era already supports the four-fighter campaign in local and online co-op.",
+      "repository": null
+    },
+    {
+      "id": "CTC-7f16efe3b5c3",
+      "platform": "Genesis / Mega Drive",
+      "game": "X-Men 2: Clone Wars",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "4+ documented",
+      "first_playable": "Build a mission with four different X-Men covering air, melee and ranged routes.",
+      "repository": null
+    },
+    {
+      "id": "CTC-eb812336bfde",
+      "platform": "Genesis / Mega Drive",
+      "game": "Landstalker",
+      "original_mode": "1 campaign",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Four adventurers operate floor switches and fight inside one isometric room.",
+      "repository": null
+    },
+    {
+      "id": "CTC-d779b527ce06",
+      "platform": "Genesis / Mega Drive",
+      "game": "Ristar",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Give four players one vertical climb where they grab and release moving handholds.",
+      "repository": null
+    },
+    {
+      "id": "CTC-96c2e4fbce0e",
+      "platform": "Genesis / Mega Drive",
+      "game": "Shining Force",
+      "original_mode": "1 campaign",
+      "target_size": "4–8",
+      "evidence": "Code or tools",
+      "first_playable": "Give every player a few units in one set-piece battle.",
+      "repository": null
+    },
+    {
+      "id": "CTC-55db5a44d239",
+      "platform": "Genesis / Mega Drive",
+      "game": "Shining Force II",
+      "original_mode": "1 campaign",
+      "target_size": "4–8",
+      "evidence": "Code or tools",
+      "first_playable": "Split deployed Force members among players for a tactical battle.",
+      "repository": null
+    },
+    {
+      "id": "CTC-d90bafad30c1",
+      "platform": "Genesis / Mega Drive",
+      "game": "Sonic 3 & Knuckles",
+      "original_mode": "1–2 (Tails assist)",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Use four characters in a special four-route act with a timed finish.",
+      "repository": null
+    },
+    {
+      "id": "CTC-6b02f28c07c2",
+      "platform": "Genesis / Mega Drive",
+      "game": "Sonic the Hedgehog 2",
+      "original_mode": "2 versus / 2 campaign",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Start four simultaneous runners on one existing versus course.",
+      "repository": null
+    },
+    {
+      "id": "CTC-7d7b3f8f63c0",
+      "platform": "Genesis / Mega Drive",
+      "game": "ToeJam & Earl",
+      "original_mode": "2 co-op",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Four aliens explore the same floor and regroup at its elevator.",
+      "repository": null
+    },
+    {
+      "id": "CTC-6c07d609029d",
+      "platform": "Genesis / Mega Drive",
+      "game": "Alien Storm",
+      "original_mode": "2 co-op",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Start with four alien hunters on the scrolling street stage.",
+      "repository": null
+    },
+    {
+      "id": "CTC-db489b4ecaee",
+      "platform": "Genesis / Mega Drive",
+      "game": "Bonanza Bros.",
+      "original_mode": "2 co-op",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Four thieves split the valuables across one building floor.",
+      "repository": null
+    },
+    {
+      "id": "CTC-1dbcf506345b",
+      "platform": "Genesis / Mega Drive",
+      "game": "Crack Down",
+      "original_mode": "2 co-op",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Four operatives plant bombs across one maze before time expires.",
+      "repository": null
+    },
+    {
+      "id": "CTC-0ad969c8d24b",
+      "platform": "Genesis / Mega Drive",
+      "game": "Gain Ground",
+      "original_mode": "2 co-op (Genesis)",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Four players draft rescued fighters and clear one fixed-screen stage.",
+      "repository": null
+    },
+    {
+      "id": "CTC-727a8e3750cb",
+      "platform": "Genesis / Mega Drive",
+      "game": "Golden Axe",
+      "original_mode": "2 co-op",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Four warriors fight for rideable beasts on one stage.",
+      "repository": null
+    },
+    {
+      "id": "CTC-62cc6b26abd5",
+      "platform": "Genesis / Mega Drive",
+      "game": "Golden Axe II",
+      "original_mode": "2 co-op",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Four warriors attack one group while sharing the magic pickups.",
+      "repository": null
+    },
+    {
+      "id": "CTC-e3b7993a1046",
+      "platform": "Genesis / Mega Drive",
+      "game": "Golden Axe III",
+      "original_mode": "2 co-op",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Put four selectable fighters into a single side-scrolling stage.",
+      "repository": null
+    },
+    {
+      "id": "CTC-14a76ef84450",
+      "platform": "Genesis / Mega Drive",
+      "game": "Gunstar Heroes",
+      "original_mode": "2 co-op",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Four gunners tackle one room with individual weapon combinations.",
+      "repository": null
+    },
+    {
+      "id": "CTC-fb5724a2417d",
+      "platform": "Genesis / Mega Drive",
+      "game": "Langrisser II",
+      "original_mode": "1 campaign",
+      "target_size": "4–8",
+      "evidence": "Design lead",
+      "first_playable": "Split commander-led battalions across players for a campaign map.",
+      "repository": null
+    },
+    {
+      "id": "CTC-248e2899eb1c",
+      "platform": "Genesis / Mega Drive",
+      "game": "Phantasy Star IV",
+      "original_mode": "1 campaign",
+      "target_size": "4–5",
+      "evidence": "Design lead",
+      "first_playable": "Let each player command one active hero, then resolve the round.",
+      "repository": null
+    },
+    {
+      "id": "CTC-ca3fc92439b9",
+      "platform": "Genesis / Mega Drive",
+      "game": "Soldiers of Fortune (The Chaos Engine)",
+      "original_mode": "2 co-op",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Pick four mercenaries from the roster and power the nodes in one level.",
+      "repository": null
+    },
+    {
+      "id": "CTC-741071e52cd0",
+      "platform": "Genesis / Mega Drive",
+      "game": "Streets of Rage",
+      "original_mode": "2 co-op",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Four fighters clear the street and call for support.",
+      "repository": null
+    },
+    {
+      "id": "CTC-145b1bb11dbf",
+      "platform": "Genesis / Mega Drive",
+      "game": "Streets of Rage 3",
+      "original_mode": "2 co-op",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Play one stage as the four starting fighters together.",
+      "repository": null
+    },
+    {
+      "id": "CTC-34477acc9aa8",
+      "platform": "Genesis / Mega Drive",
+      "game": "Warsong",
+      "original_mode": "1 campaign",
+      "target_size": "4–8",
+      "evidence": "Design lead",
+      "first_playable": "Each player leads a commander and that commander's troops.",
+      "repository": null
+    },
+    {
+      "id": "CTC-b4e53baf06f1",
+      "platform": "Genesis / Mega Drive",
+      "game": "World of Illusion Starring Mickey Mouse and Donald Duck",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Send two magician pairs down neighboring puzzle routes and reunite their tricks at the exit.",
+      "repository": null
+    },
+    {
+      "id": "CTC-f6f8b96de78c",
+      "platform": "Sega Saturn",
+      "game": "Shining Force III: Scenario 1",
+      "original_mode": "1",
+      "target_size": "4–8",
+      "evidence": "Code or tools",
+      "first_playable": "Divide deployed characters by player and resolve moves on the normal initiative order.",
+      "repository": null
+    },
+    {
+      "id": "CTC-ae404bbfac18",
+      "platform": "Sega Saturn",
+      "game": "Batsugun",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Create a four-ship squad with individual weapon experience.",
+      "repository": null
+    },
+    {
+      "id": "CTC-a9b036653d9f",
+      "platform": "Sega Saturn",
+      "game": "Battle Garegga",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Take four distinct ships through one stage and pool medals.",
+      "repository": null
+    },
+    {
+      "id": "CTC-8cf608face9d",
+      "platform": "Sega Saturn",
+      "game": "Darius Gaiden",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Four Silver Hawks fight a boss and vote on the branch.",
+      "repository": null
+    },
+    {
+      "id": "CTC-7f8d828e79b0",
+      "platform": "Sega Saturn",
+      "game": "Die Hard Arcade",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Try four officers against a room full of enemies and throwable items.",
+      "repository": null
+    },
+    {
+      "id": "CTC-508a029347aa",
+      "platform": "Sega Saturn",
+      "game": "Dungeons & Dragons Collection: Shadow over Mystara",
+      "original_mode": "1–2 Saturn / 4 arcade",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Restore four classes to one Saturn dungeon with shared camera.",
+      "repository": null
+    },
+    {
+      "id": "CTC-de2b0181037c",
+      "platform": "Sega Saturn",
+      "game": "Dungeons & Dragons Collection: Tower of Doom",
+      "original_mode": "1–2 Saturn / 4 arcade",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Restore a four-hero party for one Saturn encounter using the arcade version as a gameplay reference.",
+      "repository": null
+    },
+    {
+      "id": "CTC-17032ec7d419",
+      "platform": "Sega Saturn",
+      "game": "Grandia",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Build a four-character encounter where each player directs one party member on the IP gauge.",
+      "repository": null
+    },
+    {
+      "id": "CTC-af33ba9e7d63",
+      "platform": "Sega Saturn",
+      "game": "Guardian Heroes",
+      "original_mode": "1–2 story / up to 6 battle",
+      "target_size": "4–6",
+      "evidence": "Design lead",
+      "first_playable": "Put four battle-mode fighters into one campaign encounter before tackling branching story routes.",
+      "repository": null
+    },
+    {
+      "id": "CTC-dae80573d79f",
+      "platform": "Sega Saturn",
+      "game": "Hyper Duel",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Let four pilots transform independently in a boss arena.",
+      "repository": null
+    },
+    {
+      "id": "CTC-c2c23b3572fa",
+      "platform": "Sega Saturn",
+      "game": "Layer Section",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Four ships get separate ground-target lock cursors on one scrolling stage.",
+      "repository": null
+    },
+    {
+      "id": "CTC-492ba7f94069",
+      "platform": "Sega Saturn",
+      "game": "Radiant Silvergun",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Give four ships one short color-chain stage or boss rush.",
+      "repository": null
+    },
+    {
+      "id": "CTC-e95d93b2482f",
+      "platform": "Sega Saturn",
+      "game": "Virtua Cop",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Add two reticles and four individual scores to the bank stage.",
+      "repository": null
+    },
+    {
+      "id": "CTC-70fd6c8ff162",
+      "platform": "Sega Saturn",
+      "game": "Virtua Cop 2",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Give four officers a shared rail-shooter route.",
+      "repository": null
+    },
+    {
+      "id": "CTC-f9a40aac0073",
+      "platform": "Sega Dreamcast",
+      "game": "Sonic Adventure",
+      "original_mode": "1 main / limited 2P Tails",
+      "target_size": "4",
+      "evidence": "4+ documented",
+      "first_playable": "Build a four-character Emerald Coast run on SADX Multiplayer.",
+      "repository": null
+    },
+    {
+      "id": "CTC-52987f82f12a",
+      "platform": "Sega Dreamcast",
+      "game": "Sonic Adventure 2",
+      "original_mode": "1 story / 2 battle",
+      "target_size": "4",
+      "evidence": "MP groundwork",
+      "first_playable": "Expand one two-player Action Race to four racers on PC.",
+      "repository": null
+    },
+    {
+      "id": "CTC-5690079b0324",
+      "platform": "Sega Dreamcast",
+      "game": "Skies of Arcadia",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Give each of four players one character in a Black Pirate fight.",
+      "repository": null
+    },
+    {
+      "id": "CTC-92a3b6f6d2e8",
+      "platform": "Sega Dreamcast",
+      "game": "Cannon Spike",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Put four Capcom characters in one overhead arena against a boss.",
+      "repository": null
+    },
+    {
+      "id": "CTC-4663debcbe38",
+      "platform": "Sega Dreamcast",
+      "game": "Confidential Mission",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Give four agents one timed shooting gallery and personal accuracy scores.",
+      "repository": null
+    },
+    {
+      "id": "CTC-696101283670",
+      "platform": "Sega Dreamcast",
+      "game": "Dynamite Cop",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Give a four-person team one room full of enemies and throwable props.",
+      "repository": null
+    },
+    {
+      "id": "CTC-ec9b7229d3d2",
+      "platform": "Sega Dreamcast",
+      "game": "Giga Wing",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Bring four ships to the first game’s scoring routes, using its four-player sequel for comparison.",
+      "repository": null
+    },
+    {
+      "id": "CTC-b8571cd530ae",
+      "platform": "Sega Dreamcast",
+      "game": "Gunbird 2",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Pick four distinct pilots and play one boss route.",
+      "repository": null
+    },
+    {
+      "id": "CTC-863a9d367bb0",
+      "platform": "Sega Dreamcast",
+      "game": "Ikaruga",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Attempt one four-ship stage with two light and two dark ships.",
+      "repository": null
+    },
+    {
+      "id": "CTC-98dae92a51ba",
+      "platform": "Sega Dreamcast",
+      "game": "Mars Matrix",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Run one four-ship stage with shared screen scroll and personal scoring.",
+      "repository": null
+    },
+    {
+      "id": "CTC-676537ca6795",
+      "platform": "Sega Dreamcast",
+      "game": "Power Stone",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Build a four-person battle on one of the original arenas. Its sequel provides a direct four-player design reference.",
+      "repository": null
+    },
+    {
+      "id": "CTC-281f9695bfba",
+      "platform": "Sega Dreamcast",
+      "game": "The House of the Dead 2",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Put four independently colored reticles on one rail-shooter chapter.",
+      "repository": null
+    },
+    {
+      "id": "CTC-05e26883daca",
+      "platform": "Sega Dreamcast",
+      "game": "The Typing of the Dead",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Allocate separate words to four typists on one encounter wave.",
+      "repository": null
+    },
+    {
+      "id": "CTC-50a4105e5b99",
+      "platform": "Sega Dreamcast",
+      "game": "Trizeal",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Give four players transforming ships on a fixed-scroll stage.",
+      "repository": null
+    },
+    {
+      "id": "CTC-bacb2b5036ef",
+      "platform": "Sega Dreamcast",
+      "game": "Under Defeat",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Fly a four-helicopter sortie against one ground convoy.",
+      "repository": null
+    },
+    {
+      "id": "CTC-92739e835b4f",
+      "platform": "Sega Dreamcast",
+      "game": "Zero Gunner 2",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Take four helicopters into a single rotating boss fight.",
+      "repository": null
+    },
+    {
+      "id": "CTC-1fafca3b7804",
+      "platform": "Sega Dreamcast",
+      "game": "Zombie Revenge",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Make a four-player undead survival room with guns and melee.",
+      "repository": null
+    },
+    {
+      "id": "CTC-696115c811e6",
+      "platform": "PlayStation",
+      "game": "Resident Evil (1996)",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "4+ documented",
+      "first_playable": "Playtest a mansion survival run with four people on the SHATTERED PC project.",
+      "repository": null
+    },
+    {
+      "id": "CTC-19ecdc4c29f9",
+      "platform": "PlayStation",
+      "game": "Tomb Raider",
+      "original_mode": "1",
+      "target_size": "4–8",
+      "evidence": "4+ documented",
+      "first_playable": "Use the existing shared-world PC remaster mod to build a four-person timed relic hunt.",
+      "repository": null
+    },
+    {
+      "id": "CTC-52521d770630",
+      "platform": "PlayStation",
+      "game": "Tomb Raider II",
+      "original_mode": "1",
+      "target_size": "4–8",
+      "evidence": "4+ documented",
+      "first_playable": "Run a team race through Venice using the remaster’s shared-world public test.",
+      "repository": null
+    },
+    {
+      "id": "CTC-722d265c6b37",
+      "platform": "PlayStation",
+      "game": "Azure Dreams",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Give three players familiar bodies and raid one tower floor with Koh.",
+      "repository": null
+    },
+    {
+      "id": "CTC-705358b06dba",
+      "platform": "PlayStation",
+      "game": "Castlevania: Symphony of the Night",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Put four hunters into one boss room and share a boss-health bar.",
+      "repository": null
+    },
+    {
+      "id": "CTC-c34121ce7d89",
+      "platform": "PlayStation",
+      "game": "Digimon World",
+      "original_mode": "1 adventure / 2 battle",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Expand the arena to four pet handlers in a two-on-two match.",
+      "repository": null
+    },
+    {
+      "id": "CTC-c001bd62f1c0",
+      "platform": "PlayStation",
+      "game": "Driver 2",
+      "original_mode": "1 story / 2 driving",
+      "target_size": "4–8",
+      "evidence": "Code or tools",
+      "first_playable": "Run a cops-and-robbers chase in one city with a human getaway driver.",
+      "repository": null
+    },
+    {
+      "id": "CTC-0f5d95f7bdf4",
+      "platform": "PlayStation",
+      "game": "Final Fantasy IX",
+      "original_mode": "1 field / 1–2 battles",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Assign each active battle character to a player and let the host walk between fights.",
+      "repository": null
+    },
+    {
+      "id": "CTC-ef7071eb6f8d",
+      "platform": "PlayStation",
+      "game": "Final Fantasy Tactics",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Give four players ownership of units in a custom battle.",
+      "repository": null
+    },
+    {
+      "id": "CTC-30d3bc852b8a",
+      "platform": "PlayStation",
+      "game": "Legend of Mana",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Let four adventurers clear one side-view stage, using the guest hero as a control template.",
+      "repository": null
+    },
+    {
+      "id": "CTC-5222951ea551",
+      "platform": "PlayStation",
+      "game": "Mega Man Legends",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Open one ruin to four Diggers defending separate approaches against Reaverbots.",
+      "repository": null
+    },
+    {
+      "id": "CTC-931f1362c832",
+      "platform": "PlayStation",
+      "game": "Resident Evil 2 (1998)",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Build a four-survivor police-station defense using BioRand’s PC room and encounter data.",
+      "repository": null
+    },
+    {
+      "id": "CTC-71233e4998f6",
+      "platform": "PlayStation",
+      "game": "Tomb Raider III",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Turn one TRX level into a four-explorer obstacle course with timed checkpoints.",
+      "repository": null
+    },
+    {
+      "id": "CTC-0638fd8a4849",
+      "platform": "PlayStation",
+      "game": "Vagrant Story",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Let four Riskbreakers take turns striking one multi-part boss.",
+      "repository": null
+    },
+    {
+      "id": "CTC-7f56c0799a61",
+      "platform": "PlayStation",
+      "game": "Armored Core",
+      "original_mode": "1 mission / 2 versus",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Prototype a two-on-two arena fight with one mech per player.",
+      "repository": null
+    },
+    {
+      "id": "CTC-9bd915537d80",
+      "platform": "PlayStation",
+      "game": "Chocobo’s Dungeon 2",
+      "original_mode": "1–2 dungeon",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Put three human-controlled companions beside Chocobo on a single floor.",
+      "repository": null
+    },
+    {
+      "id": "CTC-3cd877c5f8a2",
+      "platform": "PlayStation",
+      "game": "Crisis Beat",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Combine both character pairs into a single cruise-ship fight.",
+      "repository": null
+    },
+    {
+      "id": "CTC-481ad3989113",
+      "platform": "PlayStation",
+      "game": "Fighting Force",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Put Hawk, Mace, Smasher and Alana in the same first-stage fight.",
+      "repository": null
+    },
+    {
+      "id": "CTC-b202552f933e",
+      "platform": "PlayStation",
+      "game": "G-Darius",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Let four ships capture enemies and fight a single boss route together.",
+      "repository": null
+    },
+    {
+      "id": "CTC-2539203b6090",
+      "platform": "PlayStation",
+      "game": "RayStorm",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Fly one shared-camera stage with four independent lock-on cursors.",
+      "repository": null
+    },
+    {
+      "id": "CTC-6cece6ef74c9",
+      "platform": "PlayStation",
+      "game": "Silent Bomber",
+      "original_mode": "1 story / 2 battle",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Build a four-person bomb arena using Battle Mode.",
+      "repository": null
+    },
+    {
+      "id": "CTC-2a8133ab8408",
+      "platform": "PlayStation",
+      "game": "Star Ocean: The Second Story",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Hand each active combatant to a player during one battle against multiple enemies.",
+      "repository": null
+    },
+    {
+      "id": "CTC-e19153b87dcf",
+      "platform": "PlayStation",
+      "game": "Twisted Metal 2",
+      "original_mode": "1–2 on PS1",
+      "target_size": "4–8",
+      "evidence": "Design lead",
+      "first_playable": "Run a team deathmatch across the Paris arena with one view per driver.",
+      "repository": null
+    },
+    {
+      "id": "CTC-cda1a94921fb",
+      "platform": "PlayStation",
+      "game": "Valkyrie Profile",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Give each of four players one warrior’s attack button and chain a boss combo.",
+      "repository": null
+    },
+    {
+      "id": "CTC-d51576bc765d",
+      "platform": "PlayStation 2",
+      "game": "Jak 3",
+      "original_mode": "1",
+      "target_size": "4–8",
+      "evidence": "4+ documented",
+      "first_playable": "Add scored team buggy races to the mod’s existing eight-player free roam.",
+      "repository": null
+    },
+    {
+      "id": "CTC-6968f7af04af",
+      "platform": "PlayStation 2",
+      "game": "Ratchet & Clank",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "4+ documented",
+      "first_playable": "Use the OpenRAC four-member party to tune a four-player planet challenge.",
+      "repository": null
+    },
+    {
+      "id": "CTC-21d7e2022258",
+      "platform": "PlayStation 2",
+      "game": "Jak and Daxter: The Precursor Legacy",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "MP groundwork",
+      "first_playable": "Build a four-runner Power Cell relay on the OpenGOAL TeamRuns code.",
+      "repository": null
+    },
+    {
+      "id": "CTC-0c40e9f1c7ca",
+      "platform": "PlayStation 2",
+      "game": "Kingdom Hearts II Final Mix",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "MP groundwork",
+      "first_playable": "Expand the Steam two-Sora co-op prototype to four in one fight.",
+      "repository": null
+    },
+    {
+      "id": "CTC-cb5c95d77916",
+      "platform": "PlayStation 2",
+      "game": "The Lord of the Rings: The Two Towers",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "MP groundwork",
+      "first_playable": "Add four heroes to a defense of Balin’s Tomb on top of the existing two-player couch co-op alpha.",
+      "repository": null
+    },
+    {
+      "id": "CTC-1d174683973e",
+      "platform": "PlayStation 2",
+      "game": "Dark Cloud",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Give four players party members on one dungeon floor and return to town together.",
+      "repository": null
+    },
+    {
+      "id": "CTC-281b3c8403c9",
+      "platform": "PlayStation 2",
+      "game": "Final Fantasy XII",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Give four players the three party members and a guest in one hunt.",
+      "repository": null
+    },
+    {
+      "id": "CTC-f400aa41907d",
+      "platform": "PlayStation 2",
+      "game": "Jak II",
+      "original_mode": "1",
+      "target_size": "4–8",
+      "evidence": "Code or tools",
+      "first_playable": "Set up a timed zoomer pursuit on a closed route through Haven City.",
+      "repository": null
+    },
+    {
+      "id": "CTC-811710ce1f6b",
+      "platform": "PlayStation 2",
+      "game": "Baldur’s Gate: Dark Alliance",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Make a four-hero sewer run with shared gold and a single exit.",
+      "repository": null
+    },
+    {
+      "id": "CTC-a91bfd37a0a2",
+      "platform": "PlayStation 2",
+      "game": "Baldur’s Gate: Dark Alliance II",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Pick four of its five base heroes and clear a dungeon together.",
+      "repository": null
+    },
+    {
+      "id": "CTC-3b56fc26cb06",
+      "platform": "PlayStation 2",
+      "game": "Contra: Shattered Soldier",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Run the first stage as a four-person fire team.",
+      "repository": null
+    },
+    {
+      "id": "CTC-a637c6ce91f8",
+      "platform": "PlayStation 2",
+      "game": "Dynasty Warriors 3",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Assign four officers to defend separate gates in one battle.",
+      "repository": null
+    },
+    {
+      "id": "CTC-746eadbf8e97",
+      "platform": "PlayStation 2",
+      "game": "Dynasty Warriors 4",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Run a four-officer fort assault under one shared win condition.",
+      "repository": null
+    },
+    {
+      "id": "CTC-eee02b03478d",
+      "platform": "PlayStation 2",
+      "game": "Dynasty Warriors 5",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Let four officers hold different bases on one battlefield.",
+      "repository": null
+    },
+    {
+      "id": "CTC-e6dfc4d5562a",
+      "platform": "PlayStation 2",
+      "game": "Fallout: Brotherhood of Steel",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Send four Initiates through a single combat zone.",
+      "repository": null
+    },
+    {
+      "id": "CTC-74354f2e0700",
+      "platform": "PlayStation 2",
+      "game": "Mortal Kombat: Shaolin Monks",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Put four monks in a single room and chain launchers against one wave.",
+      "repository": null
+    },
+    {
+      "id": "CTC-d26658feefe5",
+      "platform": "PlayStation 2",
+      "game": "Neo Contra",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Deploy four characters in a single overhead mission.",
+      "repository": null
+    },
+    {
+      "id": "CTC-15cbbd5196bd",
+      "platform": "PlayStation 2",
+      "game": "Obscure",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Let four students clear a single school corridor together.",
+      "repository": null
+    },
+    {
+      "id": "CTC-63a9c0379c39",
+      "platform": "PlayStation 2",
+      "game": "Obscure II",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Control four students in a self-contained university encounter.",
+      "repository": null
+    },
+    {
+      "id": "CTC-e18557f1d98f",
+      "platform": "PlayStation 2",
+      "game": "Rogue Galaxy",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Take three human fighters and a fourth guest into a battle challenge.",
+      "repository": null
+    },
+    {
+      "id": "CTC-c72f207700cc",
+      "platform": "PlayStation 2",
+      "game": "Samurai Warriors 2",
+      "original_mode": "1–2 battle",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Assign four officers to fight down different approaches to one castle.",
+      "repository": null
+    },
+    {
+      "id": "CTC-9b1b65f14d8c",
+      "platform": "PlayStation 2",
+      "game": "The Red Star",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Clear a short shared-screen boss gauntlet with four combatants.",
+      "repository": null
+    },
+    {
+      "id": "CTC-773cf09c41a7",
+      "platform": "PlayStation 2",
+      "game": "The Warriors",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Replace two AI gang members with players in a street brawl.",
+      "repository": null
+    },
+    {
+      "id": "CTC-3cb5fe23f12e",
+      "platform": "PlayStation 2",
+      "game": "Warriors Orochi",
+      "original_mode": "1–2 battle",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Give four players one warrior each and clear a single crossover battle.",
+      "repository": null
+    },
+    {
+      "id": "CTC-7cd683bd1f51",
+      "platform": "PSP",
+      "game": "Final Fantasy Tactics: The War of the Lions",
+      "original_mode": "1 story / 2 link missions",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Give four players units in a single co-op Rendezvous mission.",
+      "repository": null
+    },
+    {
+      "id": "CTC-a6f0a37b57ba",
+      "platform": "PSP",
+      "game": "Persona 3 Portable",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Give each player one active character during a Tartarus battle.",
+      "repository": null
+    },
+    {
+      "id": "CTC-8e0de3d253ad",
+      "platform": "PSP",
+      "game": "Dungeon Siege: Throne of Agony",
+      "original_mode": "1–2 ad hoc",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Run one short dungeon with four humans, starting from the existing ad hoc game.",
+      "repository": null
+    },
+    {
+      "id": "CTC-276aa2c0d450",
+      "platform": "PSP",
+      "game": "Hammerin’ Hero",
+      "original_mode": "1–2 ad hoc",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Take four construction workers through one compact stage.",
+      "repository": null
+    },
+    {
+      "id": "CTC-b2feda76b36d",
+      "platform": "PSP",
+      "game": "Jeanne d’Arc",
+      "original_mode": "1",
+      "target_size": "4–8",
+      "evidence": "Design lead",
+      "first_playable": "Give each player one deployed unit on a tactical map.",
+      "repository": null
+    },
+    {
+      "id": "CTC-99a89dd7ef8f",
+      "platform": "PSP",
+      "game": "Killzone: Liberation",
+      "original_mode": "1–2 campaign / up to 6 versus",
+      "target_size": "4–6",
+      "evidence": "Design lead",
+      "first_playable": "Extend one two-player cooperative firefight to a four-person squad.",
+      "repository": null
+    },
+    {
+      "id": "CTC-c235cce43828",
+      "platform": "PSP",
+      "game": "Metal Gear Acid 2",
+      "original_mode": "1 story / 2 link battle",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Stage a four-operative card battle on a single grid.",
+      "repository": null
+    },
+    {
+      "id": "CTC-439c7abd269b",
+      "platform": "PSP",
+      "game": "Metal Gear Solid: Peace Walker",
+      "original_mode": "1–2 normal co-op / 4 bosses / 6 versus",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Open an ordinary guard-patrol mission to four operatives.",
+      "repository": null
+    },
+    {
+      "id": "CTC-38f17baae7b4",
+      "platform": "PSP",
+      "game": "Patapon",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Give each of four players one drum in a shared rhythm-command round.",
+      "repository": null
+    },
+    {
+      "id": "CTC-e3000619f262",
+      "platform": "PSP",
+      "game": "Tactics Ogre: Let Us Cling Together",
+      "original_mode": "1",
+      "target_size": "4–8",
+      "evidence": "Design lead",
+      "first_playable": "Split a deployed squad among players for a single tactical battle.",
+      "repository": null
+    },
+    {
+      "id": "CTC-ac9936a03c96",
+      "platform": "PSP",
+      "game": "Valkyrie Profile: Lenneth",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Assign each face button to a different human for a four-way party combo.",
+      "repository": null
+    },
+    {
+      "id": "CTC-5c3b4ef536dd",
+      "platform": "PSP",
+      "game": "Ys Seven",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Put humans on the three active party members and add a fourth for a boss hunt.",
+      "repository": null
+    },
+    {
+      "id": "CTC-7abd8896f28e",
+      "platform": "Xbox",
+      "game": "Star Wars: Republic Commando",
+      "original_mode": "1 campaign, separate MP",
+      "target_size": "4",
+      "evidence": "MP groundwork",
+      "first_playable": "Put a player in each Delta Squad role for one breach, slice and extraction.",
+      "repository": null
+    },
+    {
+      "id": "CTC-3a0fca45c3c1",
+      "platform": "Xbox",
+      "game": "Halo 2",
+      "original_mode": "1–2 campaign, separate MP",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Split a squad across two approach routes before a single regroup checkpoint.",
+      "repository": null
+    },
+    {
+      "id": "CTC-bd2b5ea0eb3b",
+      "platform": "Xbox",
+      "game": "Halo: Combat Evolved",
+      "original_mode": "1–2 Xbox campaign, separate MP",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Make one two-Warthog rescue on a Halo ring using the PC MCC toolchain.",
+      "repository": null
+    },
+    {
+      "id": "CTC-182e4026f9bb",
+      "platform": "Xbox",
+      "game": "Crimson Skies: High Road to Revenge",
+      "original_mode": "1 campaign, separate MP",
+      "target_size": "4–8",
+      "evidence": "Design lead",
+      "first_playable": "Make a co-op gunship raid using fighters in the multiplayer flight space.",
+      "repository": null
+    },
+    {
+      "id": "CTC-b8c81165ed5f",
+      "platform": "Xbox",
+      "game": "Fable",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Build an arena contract with four heroes and a single reward chest.",
+      "repository": null
+    },
+    {
+      "id": "CTC-eab9a36cec60",
+      "platform": "Xbox",
+      "game": "Freedom Fighters",
+      "original_mode": "1 campaign, separate console MP",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Give four resistance players one capture-and-hold street mission with recruits to command.",
+      "repository": null
+    },
+    {
+      "id": "CTC-055a4d7443a2",
+      "platform": "Xbox",
+      "game": "MechAssault",
+      "original_mode": "1 campaign, separate MP",
+      "target_size": "4–8",
+      "evidence": "Design lead",
+      "first_playable": "Stage a convoy interception with laser, missile and scouting mechs.",
+      "repository": null
+    },
+    {
+      "id": "CTC-06721286c50f",
+      "platform": "Xbox",
+      "game": "Otogi 2: Immortal Warriors",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Spawn four of the selectable warriors together in a ground-level encounter.",
+      "repository": null
+    },
+    {
+      "id": "CTC-f873d293878d",
+      "platform": "Xbox",
+      "game": "Otogi: Myth of Demons",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Build a compact demon-slaying arena with four fighters and one destruction target.",
+      "repository": null
+    },
+    {
+      "id": "CTC-67d5411733f1",
+      "platform": "Xbox",
+      "game": "Panzer Dragoon Orta",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Give four dragons assigned lock-on sectors around a single moving boss.",
+      "repository": null
+    },
+    {
+      "id": "CTC-e6276b7dbade",
+      "platform": "Xbox",
+      "game": "Stubbs the Zombie in Rebel Without a Pulse",
+      "original_mode": "1–2 local",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Let four zombies overrun one city block, each leading a small pack.",
+      "repository": null
+    },
+    {
+      "id": "CTC-78e0b6e5164c",
+      "platform": "Xbox",
+      "game": "Tom Clancy’s Splinter Cell: Chaos Theory",
+      "original_mode": "2 co-op missions, separate versus",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Design one vault for two infiltrator pairs, each with its own entry and assist moves.",
+      "repository": null
+    },
+    {
+      "id": "CTC-36e893e8358d",
+      "platform": "Xbox 360 / PS3 era",
+      "game": "Gears of War",
+      "original_mode": "1–2 campaign, separate MP",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Give four Delta soldiers an isolated cover defense on a custom PC map.",
+      "repository": null
+    },
+    {
+      "id": "CTC-944d67fb76f7",
+      "platform": "Xbox 360 / PS3 era",
+      "game": "Army of Two",
+      "original_mode": "1–2 campaign, separate MP",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Run two pairs through one firefight, with a separate aggro meter for each pair.",
+      "repository": null
+    },
+    {
+      "id": "CTC-155b9b2d9114",
+      "platform": "Xbox 360 / PS3 era",
+      "game": "Crackdown",
+      "original_mode": "1–2 campaign",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Let two agent pairs hit neighboring gang strongholds and meet for a rooftop extraction.",
+      "repository": null
+    },
+    {
+      "id": "CTC-202bb7871281",
+      "platform": "Xbox 360 / PS3 era",
+      "game": "Dead Rising 2",
+      "original_mode": "1–2 story, separate 4P competition",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Run two two-person survivor rescues across one mall and regroup at the safehouse.",
+      "repository": null
+    },
+    {
+      "id": "CTC-6c07b8fa8845",
+      "platform": "Xbox 360 / PS3 era",
+      "game": "Dead Rising 2: Off the Record",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Use Sandbox Mode for a four-player timed rescue circuit in Fortune City.",
+      "repository": null
+    },
+    {
+      "id": "CTC-b79dc198c54d",
+      "platform": "Xbox 360 / PS3 era",
+      "game": "Dead Space 3",
+      "original_mode": "1–2 co-op",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Build one four-engineer salvage run with shared objectives and one extraction elevator.",
+      "repository": null
+    },
+    {
+      "id": "CTC-6424d08b2560",
+      "platform": "Xbox 360 / PS3 era",
+      "game": "Fable II",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Build a four-hero Crucible round with independent loadouts and one shared camera.",
+      "repository": null
+    },
+    {
+      "id": "CTC-27184bf2bd49",
+      "platform": "Xbox 360 / PS3 era",
+      "game": "Fable III",
+      "original_mode": "1–2 co-op",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Put four heroes in a standalone Hobbe hunt with one quest owner.",
+      "repository": null
+    },
+    {
+      "id": "CTC-07848955cecd",
+      "platform": "Xbox 360 / PS3 era",
+      "game": "Gears of War 2",
+      "original_mode": "1–2 campaign, separate Horde",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Adapt one campaign defense as a four-Gear encounter using Horde as a behavior reference.",
+      "repository": null
+    },
+    {
+      "id": "CTC-bf95d1cfe4cb",
+      "platform": "Xbox 360 / PS3 era",
+      "game": "Lara Croft and the Guardian of Light",
+      "original_mode": "1–2 co-op",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Give two Lara–Totec pairs a trap room with two grappling lines and two spear-wall routes.",
+      "repository": null
+    },
+    {
+      "id": "CTC-dad382d62db2",
+      "platform": "Xbox 360 / PS3 era",
+      "game": "Mercenaries 2: World in Flames",
+      "original_mode": "1–2 campaign co-op",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Use four mercs for a convoy robbery, with two vehicles and one extraction zone.",
+      "repository": null
+    },
+    {
+      "id": "CTC-b2131cd28bf9",
+      "platform": "Xbox 360 / PS3 era",
+      "game": "Resident Evil 5",
+      "original_mode": "1–2 campaign, separate versus",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Build a four-person village defense, with paired revives and independent inventories.",
+      "repository": null
+    },
+    {
+      "id": "CTC-a944e43d7719",
+      "platform": "Xbox 360 / PS3 era",
+      "game": "Tom Clancy’s Splinter Cell: Conviction",
+      "original_mode": "1–2 co-op",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Give two stealth pairs a single Deniable Ops Hunter map with four extraction seats.",
+      "repository": null
+    },
+    {
+      "id": "CTC-608d24ce1b0f",
+      "platform": "Arcade / Neo Geo",
+      "game": "Final Fight (CPS-1, World)",
+      "original_mode": "2 co-op",
+      "target_size": "4",
+      "evidence": "MP groundwork",
+      "first_playable": "Add a fourth fighter to the public three-player Anniversary Edition and test one street fight.",
+      "repository": null
+    },
+    {
+      "id": "CTC-7ed95229be9d",
+      "platform": "Arcade / Neo Geo",
+      "game": "Asteroids (Atari, 1979)",
+      "original_mode": "1 active / 2 alternating",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Four ships share a wrapping asteroid field, each with a separate score and reserve lives.",
+      "repository": null
+    },
+    {
+      "id": "CTC-809b6896e5b4",
+      "platform": "Arcade / Neo Geo",
+      "game": "Battlezone (Atari, 1980)",
+      "original_mode": "1 active tank",
+      "target_size": "4–8",
+      "evidence": "Code or tools",
+      "first_playable": "Use the C port for a tank skirmish with a separate view per player and four tanks to start.",
+      "repository": null
+    },
+    {
+      "id": "CTC-03ae58ee65b4",
+      "platform": "Arcade / Neo Geo",
+      "game": "Defender (Williams, original)",
+      "original_mode": "1 active / 2 alternating",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Four ships fly the same looping landscape, escorting and catching abducted humans.",
+      "repository": null
+    },
+    {
+      "id": "CTC-3607004db041",
+      "platform": "Arcade / Neo Geo",
+      "game": "Joust (Williams, 1982)",
+      "original_mode": "2 simultaneous",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Put four riders in one wave with the original egg pickups and altitude-based collisions.",
+      "repository": null
+    },
+    {
+      "id": "CTC-aed08cc0a000",
+      "platform": "Arcade / Neo Geo",
+      "game": "Metal Slug (Neo Geo MVS, 1996)",
+      "original_mode": "2 co-op",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Four soldiers rescue prisoners in a single section of Mission 1.",
+      "repository": null
+    },
+    {
+      "id": "CTC-404cc90cf180",
+      "platform": "Arcade / Neo Geo",
+      "game": "Moon Patrol (Irem)",
+      "original_mode": "1 active / 2 alternating",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Start four moon buggies on a shared autoscrolling course with ghosts for the other drivers.",
+      "repository": null
+    },
+    {
+      "id": "CTC-edb29c8d91af",
+      "platform": "Arcade / Neo Geo",
+      "game": "Out Run (Sega, 1986)",
+      "original_mode": "1 driver",
+      "target_size": "4–8",
+      "evidence": "Code or tools",
+      "first_playable": "Use CannonBall for a timed pack race. Render the other cars as non-colliding opponents on a preselected route.",
+      "repository": null
+    },
+    {
+      "id": "CTC-ddfd7c7c64f5",
+      "platform": "Arcade / Neo Geo",
+      "game": "Robotron: 2084 (Williams)",
+      "original_mode": "1 active / 2 alternating",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Four twin-stick players enter from different corners and protect the same family.",
+      "repository": null
+    },
+    {
+      "id": "CTC-5dabea4c1f7a",
+      "platform": "Arcade / Neo Geo",
+      "game": "Sinistar (Williams)",
+      "original_mode": "1 active / 2 alternating",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "One player mines, another gathers crystals and two intercept workers in the same asteroid field.",
+      "repository": null
+    },
+    {
+      "id": "CTC-bbd4279b3e7c",
+      "platform": "Arcade / Neo Geo",
+      "game": "Space Invaders (Taito, 1978)",
+      "original_mode": "1 active / 2 alternating",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Assign one cannon to each of four defenders beneath a shared alien formation.",
+      "repository": null
+    },
+    {
+      "id": "CTC-f412106194b2",
+      "platform": "Arcade / Neo Geo",
+      "game": "Blazing Star (Neo Geo MVS)",
+      "original_mode": "2 co-op",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Four pilots choose distinct ships and coordinate charge shots in one boss stage.",
+      "repository": null
+    },
+    {
+      "id": "CTC-1866015f730c",
+      "platform": "Arcade / Neo Geo",
+      "game": "Neo Turf Masters / Big Tournament Golf (Neo Geo MVS)",
+      "original_mode": "1–2 golf",
+      "target_size": "4–8",
+      "evidence": "Design lead",
+      "first_playable": "Use a common wind seed and let four to eight golfers submit scores on one three-hole card.",
+      "repository": null
+    },
+    {
+      "id": "CTC-5476905541af",
+      "platform": "Arcade / Neo Geo",
+      "game": "Shock Troopers (Neo Geo MVS)",
+      "original_mode": "2 co-op",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Give four people different soldiers from the eight-character roster and clear one overhead section.",
+      "repository": null
+    },
+    {
+      "id": "CTC-17a9787ddb10",
+      "platform": "Arcade / Neo Geo",
+      "game": "Shock Troopers: 2nd Squad (Neo Geo MVS)",
+      "original_mode": "2 co-op",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Assign the four mercenaries to four players and fight to the first vehicle.",
+      "repository": null
+    },
+    {
+      "id": "CTC-7ce088abee4c",
+      "platform": "Arcade / Neo Geo",
+      "game": "Top Hunter: Roddy & Cathy (Neo Geo MVS)",
+      "original_mode": "2 co-op",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Four bounty hunters divide two across each depth plane in one stage.",
+      "repository": null
+    },
+    {
+      "id": "CTC-1f233b686152",
+      "platform": "Arcade / Neo Geo",
+      "game": "Twinkle Star Sprites (Neo Geo MVS)",
+      "original_mode": "2 versus",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Use four independent playfields in a 2v2 match. Send each chain attack to one opponent.",
+      "repository": null
+    },
+    {
+      "id": "CTC-9f992b64b22c",
+      "platform": "Arcade / Neo Geo",
+      "game": "Windjammers (Neo Geo MVS)",
+      "original_mode": "2 versus",
+      "target_size": "4",
+      "evidence": "Design lead",
+      "first_playable": "Play doubles with a front and back defender per side on one court.",
+      "repository": null
+    },
+    {
+      "id": "CTC-5aa0e3c47ae9",
+      "platform": "PC",
+      "game": "Commander Keen 4: Secret of the Oracle",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "4+ documented",
+      "first_playable": "Design a four-Keen rescue course in the Shadowlands with different gem routes.",
+      "repository": null
+    },
+    {
+      "id": "CTC-04be95f30e47",
+      "platform": "PC",
+      "game": "Fallout Tactics: Brotherhood of Steel",
+      "original_mode": "1 campaign, separate MP",
+      "target_size": "4",
+      "evidence": "4+ documented",
+      "first_playable": "Give four recruits different skills for one bunker assault.",
+      "repository": null
+    },
+    {
+      "id": "CTC-ecd92cdd2a29",
+      "platform": "PC",
+      "game": "Half-Life",
+      "original_mode": "1 campaign, separate MP",
+      "target_size": "4–8",
+      "evidence": "4+ documented",
+      "first_playable": "Build a Black Mesa rescue with a science team and a security team taking different routes.",
+      "repository": null
+    },
+    {
+      "id": "CTC-062cd1a82b1d",
+      "platform": "PC",
+      "game": "Half-Life 2",
+      "original_mode": "1 campaign",
+      "target_size": "4–8",
+      "evidence": "4+ documented",
+      "first_playable": "Give a squad one Highway 17 defense and a convoy extraction in Synergy.",
+      "repository": null
+    },
+    {
+      "id": "CTC-0250eab623a4",
+      "platform": "PC",
+      "game": "Nuclear Throne",
+      "original_mode": "1–2 local",
+      "target_size": "4",
+      "evidence": "4+ documented",
+      "first_playable": "Make each mutant carry one piece of a shared build through a short arena gauntlet.",
+      "repository": null
+    },
+    {
+      "id": "CTC-ef710d6bd2fe",
+      "platform": "PC",
+      "game": "RimWorld",
+      "original_mode": "1",
+      "target_size": "4–8",
+      "evidence": "4+ documented",
+      "first_playable": "Make an eight-person settlement scenario with rotating construction, defense and medicine assignments.",
+      "repository": null
+    },
+    {
+      "id": "CTC-b84502f91163",
+      "platform": "PC",
+      "game": "RollerCoaster Tycoon 2",
+      "original_mode": "1",
+      "target_size": "4–8",
+      "evidence": "4+ documented",
+      "first_playable": "Run a timed build-off in one park, with separate ride districts and one operating budget.",
+      "repository": null
+    },
+    {
+      "id": "CTC-425ae735e955",
+      "platform": "PC",
+      "game": "Star Wars Jedi Knight: Jedi Academy",
+      "original_mode": "1 campaign, separate MP",
+      "target_size": "4–8",
+      "evidence": "4+ documented",
+      "first_playable": "Build a Jedi strike-team mission with paired objectives and a regroup point before the duel.",
+      "repository": null
+    },
+    {
+      "id": "CTC-330b222cd7a7",
+      "platform": "PC",
+      "game": "Subnautica",
+      "original_mode": "1",
+      "target_size": "4–8",
+      "evidence": "4+ documented",
+      "first_playable": "Build a four-diver salvage contract with a pilot, two divers and a base operator.",
+      "repository": null
+    },
+    {
+      "id": "CTC-daed11b13857",
+      "platform": "PC",
+      "game": "The Elder Scrolls V: Skyrim",
+      "original_mode": "1",
+      "target_size": "4–8",
+      "evidence": "4+ documented",
+      "first_playable": "Write a single ruin contract with a party leader and a rendezvous before the boss.",
+      "repository": null
+    },
+    {
+      "id": "CTC-4260336738fd",
+      "platform": "PC",
+      "game": "Wolfenstein 3D",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "4+ documented",
+      "first_playable": "Build a four-way castle escape around a single shared key and exit.",
+      "repository": null
+    },
+    {
+      "id": "CTC-079f0dd6268d",
+      "platform": "PC",
+      "game": "Cave Story",
+      "original_mode": "1 in original freeware",
+      "target_size": "4",
+      "evidence": "MP groundwork",
+      "first_playable": "Create a four-player room-clear challenge with separate weapons and one shared boss.",
+      "repository": null
+    },
+    {
+      "id": "CTC-cd64d4279288",
+      "platform": "PC",
+      "game": "Celeste",
+      "original_mode": "1",
+      "target_size": "4–8",
+      "evidence": "MP groundwork",
+      "first_playable": "Run a team relay with checkpoints scored across independently moving climbers.",
+      "repository": null
+    },
+    {
+      "id": "CTC-9c3a13727d50",
+      "platform": "PC",
+      "game": "Doom 3",
+      "original_mode": "1 campaign, separate MP",
+      "target_size": "4",
+      "evidence": "MP groundwork",
+      "first_playable": "Turn a Mars facility sector into a four-marine blackout defense.",
+      "repository": null
+    },
+    {
+      "id": "CTC-3b8f36f35df5",
+      "platform": "PC",
+      "game": "Fallout 2",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "MP groundwork",
+      "first_playable": "Build one caravan ambush where every survivor has a character and an action-point pool.",
+      "repository": null
+    },
+    {
+      "id": "CTC-47b7d30b945b",
+      "platform": "PC",
+      "game": "Hollow Knight",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "MP groundwork",
+      "first_playable": "Run a four-knight relay in one zone. For shared boss HP, add and test enemy synchronization.",
+      "repository": null
+    },
+    {
+      "id": "CTC-836d121c7c2c",
+      "platform": "PC",
+      "game": "HoloCure: Save the Fans!",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "MP groundwork",
+      "first_playable": "Create a four-idol survival wave where each character covers a direction and the team picks upgrades between waves.",
+      "repository": null
+    },
+    {
+      "id": "CTC-a533d50583ae",
+      "platform": "PC",
+      "game": "Noita",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "MP groundwork",
+      "first_playable": "Build a four-wizard expedition with a shared wand cache and one biome exit.",
+      "repository": null
+    },
+    {
+      "id": "CTC-08f68f680f75",
+      "platform": "PC",
+      "game": "The Elder Scrolls III: Morrowind",
+      "original_mode": "1",
+      "target_size": "4–8",
+      "evidence": "MP groundwork",
+      "first_playable": "Script a guild expedition where scouts and fighters take separate routes to a tomb.",
+      "repository": null
+    },
+    {
+      "id": "CTC-110cf89c4836",
+      "platform": "PC",
+      "game": "X-COM: Terror from the Deep",
+      "original_mode": "1",
+      "target_size": "4–8",
+      "evidence": "MP groundwork",
+      "first_playable": "Give each player aquanauts on a single undersea recovery mission.",
+      "repository": null
+    },
+    {
+      "id": "CTC-f2922c09065c",
+      "platform": "PC",
+      "game": "X-COM: UFO Defense",
+      "original_mode": "1",
+      "target_size": "4–8",
+      "evidence": "MP groundwork",
+      "first_playable": "Assign soldiers to four commanders at a crash site, then grow to eight in large deployments.",
+      "repository": null
+    },
+    {
+      "id": "CTC-786ba3024d16",
+      "platform": "PC",
+      "game": "Arx Fatalis",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Run a four-adventurer supply raid across a single underground level.",
+      "repository": null
+    },
+    {
+      "id": "CTC-0cad931f0169",
+      "platform": "PC",
+      "game": "Duke Nukem II",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Give four rescuers a single lock-and-key facility with a shared extraction point.",
+      "repository": null
+    },
+    {
+      "id": "CTC-c042b08fae65",
+      "platform": "PC",
+      "game": "Enter the Gungeon",
+      "original_mode": "1–2 local",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Stage a four-Gungeoneer boss room with individual loadouts and shared keys.",
+      "repository": null
+    },
+    {
+      "id": "CTC-071d275197b3",
+      "platform": "PC",
+      "game": "FreeSpace 2",
+      "original_mode": "1 main campaign, separate MP",
+      "target_size": "4–8",
+      "evidence": "Code or tools",
+      "first_playable": "Convert one escort into two player wings, one screening fighters and one intercepting bombers.",
+      "repository": null
+    },
+    {
+      "id": "CTC-3a152b0afaf9",
+      "platform": "PC",
+      "game": "FTL: Faster Than Light",
+      "original_mode": "1",
+      "target_size": "4–8",
+      "evidence": "Code or tools",
+      "first_playable": "Put four people on one ship as helm, weapons, shields and damage control. Add boarding or medical roles for larger crews.",
+      "repository": null
+    },
+    {
+      "id": "CTC-0e446e0fd6be",
+      "platform": "PC",
+      "game": "Sonic Mania",
+      "original_mode": "1–2 Mania mode",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Give four runners separate abilities in an act designed around parallel upper and lower routes.",
+      "repository": null
+    },
+    {
+      "id": "CTC-14eda368ae42",
+      "platform": "PC",
+      "game": "Spelunky Classic",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Build one four-explorer mine with shared ropes, player revives and one exit.",
+      "repository": null
+    },
+    {
+      "id": "CTC-67ce48c35110",
+      "platform": "PC",
+      "game": "Star Wars: Dark Forces",
+      "original_mode": "1",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Rebuild a detention-block rescue with two fire teams and a shared extraction lift.",
+      "repository": null
+    },
+    {
+      "id": "CTC-a36f97836025",
+      "platform": "PC",
+      "game": "Star Wars: X-Wing Alliance",
+      "original_mode": "1 story, separate MP",
+      "target_size": "4–8",
+      "evidence": "Code or tools",
+      "first_playable": "Reauthor one convoy escort for two flights of player pilots in the multiplayer simulator.",
+      "repository": null
+    },
+    {
+      "id": "CTC-70380126fefa",
+      "platform": "PC",
+      "game": "Tyrian",
+      "original_mode": "1–2",
+      "target_size": "4",
+      "evidence": "Code or tools",
+      "first_playable": "Fly four ships through one fixed-scrolling wave, with optional paired formations.",
+      "repository": null
+    }
+  ]
+}
