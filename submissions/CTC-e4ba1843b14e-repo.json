@@ -1,0 +1,10 @@
+{
+  "id": "CTC-e4ba1843b14e",
+  "platform": "Nintendo 64",
+  "game": "1080° Snowboarding",
+  "original_mode": "1–2",
+  "target_size": "4–8",
+  "evidence": "Code or tools",
+  "first_playable": "Run one simultaneous downhill heat, initially treating other riders as non-colliding ghosts.",
+  "repository": "cooptheclassics/1080-snowboarding-nintendo-64-toolkit"
+}
