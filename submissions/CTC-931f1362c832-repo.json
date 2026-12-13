@@ -1,0 +1,10 @@
+{
+  "id": "CTC-931f1362c832",
+  "platform": "PlayStation",
+  "game": "Resident Evil 2 (1998)",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Build a four-survivor police-station defense using BioRand’s PC room and encounter data.",
+  "repository": "cooptheclassics/resident-ev-2-ps1-toolkit"
+}
