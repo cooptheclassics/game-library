@@ -1,0 +1,10 @@
+{
+  "id": "CTC-5aa0e3c47ae9",
+  "platform": "PC",
+  "game": "Commander Keen 4: Secret of the Oracle",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "4+ documented",
+  "first_playable": "Design a four-Keen rescue course in the Shadowlands with different gem routes.",
+  "repository": "cooptheclassics/commander-keen-4-pc-toolkit"
+}
