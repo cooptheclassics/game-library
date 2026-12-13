@@ -1,0 +1,10 @@
+{
+  "id": "CTC-cd64d4279288",
+  "platform": "PC",
+  "game": "Celeste",
+  "original_mode": "1",
+  "target_size": "4–8",
+  "evidence": "MP groundwork",
+  "first_playable": "Run a team relay with checkpoints scored across independently moving climbers.",
+  "repository": "cooptheclassics/celeste-pc-toolkit"
+}
