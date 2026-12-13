@@ -1,0 +1,10 @@
+{
+  "id": "CTC-7b2b4e83a579",
+  "platform": "NES",
+  "game": "Ice Climber",
+  "original_mode": "2 co-op",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Four climbers tackle one vertically scrolling mountain.",
+  "repository": "cooptheclassics/ice-climber-nes-toolkit"
+}
