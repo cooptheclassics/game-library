@@ -1,0 +1,10 @@
+{
+  "id": "CTC-35c42a8d24a5",
+  "platform": "GameCube",
+  "game": "Star Fox Adventures",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Prototype a four-explorer staff-combat encounter in a single courtyard.",
+  "repository": "cooptheclassics/star-fox-adventures-gamecube-toolkit"
+}
