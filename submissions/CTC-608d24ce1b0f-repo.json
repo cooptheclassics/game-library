@@ -1,0 +1,10 @@
+{
+  "id": "CTC-608d24ce1b0f",
+  "platform": "Arcade / Neo Geo",
+  "game": "Final Fight (CPS-1, World)",
+  "original_mode": "2 co-op",
+  "target_size": "4",
+  "evidence": "MP groundwork",
+  "first_playable": "Add a fourth fighter to the public three-player Anniversary Edition and test one street fight.",
+  "repository": "cooptheclassics/final-fight-arcade-toolkit"
+}
