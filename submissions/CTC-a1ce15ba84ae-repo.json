@@ -1,0 +1,10 @@
+{
+  "id": "CTC-a1ce15ba84ae",
+  "platform": "GameCube",
+  "game": "Sonic Adventure 2: Battle",
+  "original_mode": "1 story. 2 versus",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Give four hunters separate emerald shards on one treasure-hunting stage.",
+  "repository": "cooptheclassics/sonic-adventure-2-gamecube-toolkit"
+}
