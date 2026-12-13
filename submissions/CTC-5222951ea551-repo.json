@@ -1,0 +1,10 @@
+{
+  "id": "CTC-5222951ea551",
+  "platform": "PlayStation",
+  "game": "Mega Man Legends",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Open one ruin to four Diggers defending separate approaches against Reaverbots.",
+  "repository": "cooptheclassics/mega-man-legends-ps1-toolkit"
+}
