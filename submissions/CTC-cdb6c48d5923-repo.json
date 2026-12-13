@@ -1,0 +1,10 @@
+{
+  "id": "CTC-cdb6c48d5923",
+  "platform": "Nintendo DS",
+  "game": "Pokémon Mystery Dungeon: Explorers of Sky",
+  "original_mode": "1 dungeon",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Replace follower AI with player orders on a four-member dungeon floor.",
+  "repository": "cooptheclassics/pmd-explorers-sky-ds-toolkit"
+}
