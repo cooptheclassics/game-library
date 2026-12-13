@@ -1,0 +1,10 @@
+{
+  "id": "CTC-14eda368ae42",
+  "platform": "PC",
+  "game": "Spelunky Classic",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Build one four-explorer mine with shared ropes, player revives and one exit.",
+  "repository": "cooptheclassics/spelunky-classic-pc-toolkit"
+}
