@@ -1,0 +1,10 @@
+{
+  "id": "CTC-9c3a13727d50",
+  "platform": "PC",
+  "game": "Doom 3",
+  "original_mode": "1 campaign, separate MP",
+  "target_size": "4",
+  "evidence": "MP groundwork",
+  "first_playable": "Turn a Mars facility sector into a four-marine blackout defense.",
+  "repository": "cooptheclassics/doom-3-pc-toolkit"
+}
