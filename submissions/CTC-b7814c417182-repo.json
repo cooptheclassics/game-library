@@ -1,0 +1,10 @@
+{
+  "id": "CTC-b7814c417182",
+  "platform": "GameCube",
+  "game": "Metroid Prime",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Have a four-hunter fireteam clear a single Chozo Ruins combat room.",
+  "repository": "cooptheclassics/metroid-prime-gamecube-toolkit"
+}
