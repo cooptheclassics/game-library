@@ -2849,7 +2849,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Give each player one active character during a Tartarus battle.",
-      "repository": null
+      "repository": "cooptheclassics/persona-3-portable-psp-toolkit"
     },
     {
       "id": "CTC-8e0de3d253ad",
