@@ -1,0 +1,10 @@
+{
+  "id": "CTC-4818860563a1",
+  "platform": "Nintendo 3DS",
+  "game": "Pokémon Super Mystery Dungeon",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Have four explorers submit moves on a small floor and reveal them together each turn.",
+  "repository": "cooptheclassics/pmd-super-3ds-toolkit"
+}
