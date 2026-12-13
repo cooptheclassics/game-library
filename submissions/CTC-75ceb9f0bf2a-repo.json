@@ -1,0 +1,10 @@
+{
+  "id": "CTC-75ceb9f0bf2a",
+  "platform": "NES",
+  "game": "The Legend of Zelda",
+  "original_mode": "1 quest",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Build one four-Link dungeon room with a shared key drop.",
+  "repository": "cooptheclassics/the-legend-of-zelda-nes-toolkit"
+}
