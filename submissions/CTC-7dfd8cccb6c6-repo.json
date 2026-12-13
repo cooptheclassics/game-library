@@ -1,0 +1,10 @@
+{
+  "id": "CTC-7dfd8cccb6c6",
+  "platform": "SNES",
+  "game": "Super Metroid",
+  "original_mode": "1 campaign",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Start with a four-Samus fight against one boss.",
+  "repository": "cooptheclassics/super-metroid-snes-toolkit"
+}
