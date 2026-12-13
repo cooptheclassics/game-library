@@ -1,0 +1,10 @@
+{
+  "id": "CTC-e25010ef3f1e",
+  "platform": "NES",
+  "game": "Double Dragon II: The Revenge",
+  "original_mode": "2 local",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Two players fight through streets together.",
+  "repository": "cooptheclassics/double-dragon-ii-nes-toolkit"
+}
