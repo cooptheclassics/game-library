@@ -1,0 +1,10 @@
+{
+  "id": "CTC-5a061269c3ea",
+  "platform": "NES",
+  "game": "Super Mario Bros.",
+  "original_mode": "1–2 alternating",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Four plumbers clear one ground course together, with a shared scroll boundary.",
+  "repository": "cooptheclassics/super-mario-bros-nes-toolkit"
+}
