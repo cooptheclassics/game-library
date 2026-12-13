@@ -1,0 +1,10 @@
+{
+  "id": "CTC-7ed95229be9d",
+  "platform": "Arcade / Neo Geo",
+  "game": "Asteroids (Atari, 1979)",
+  "original_mode": "1 active / 2 alternating",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Four ships share a wrapping asteroid field, each with a separate score and reserve lives.",
+  "repository": "cooptheclassics/asteroids-arcade-toolkit"
+}
