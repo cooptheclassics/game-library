@@ -1,0 +1,10 @@
+{
+  "id": "CTC-19ecdc4c29f9",
+  "platform": "PlayStation",
+  "game": "Tomb Raider",
+  "original_mode": "1",
+  "target_size": "4–8",
+  "evidence": "4+ documented",
+  "first_playable": "Use the existing shared-world PC remaster mod to build a four-person timed relic hunt.",
+  "repository": "cooptheclassics/tomb-raider-ps1-toolkit"
+}
