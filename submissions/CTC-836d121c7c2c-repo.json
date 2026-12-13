@@ -1,0 +1,10 @@
+{
+  "id": "CTC-836d121c7c2c",
+  "platform": "PC",
+  "game": "HoloCure: Save the Fans!",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "MP groundwork",
+  "first_playable": "Create a four-idol survival wave where each character covers a direction and the team picks upgrades between waves.",
+  "repository": "cooptheclassics/holocure-pc-toolkit"
+}
