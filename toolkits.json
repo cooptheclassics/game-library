@@ -3599,7 +3599,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Run a four-adventurer supply raid across a single underground level.",
-      "repository": null
+      "repository": "cooptheclassics/arx-fatalis-pc-toolkit"
     },
     {
       "id": "CTC-0cad931f0169",
@@ -3609,7 +3609,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Give four rescuers a single lock-and-key facility with a shared extraction point.",
-      "repository": null
+      "repository": "cooptheclassics/duke-nukem-ii-pc-toolkit"
     },
     {
       "id": "CTC-c042b08fae65",
@@ -3629,7 +3629,7 @@
       "target_size": "4–8",
       "evidence": "Code or tools",
       "first_playable": "Convert one escort into two player wings, one screening fighters and one intercepting bombers.",
-      "repository": null
+      "repository": "cooptheclassics/freespace-2-pc-toolkit"
     },
     {
       "id": "CTC-3a152b0afaf9",
@@ -3649,7 +3649,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Give four runners separate abilities in an act designed around parallel upper and lower routes.",
-      "repository": null
+      "repository": "cooptheclassics/sonic-mania-pc-toolkit"
     },
     {
       "id": "CTC-14eda368ae42",
@@ -3659,7 +3659,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Build one four-explorer mine with shared ropes, player revives and one exit.",
-      "repository": null
+      "repository": "cooptheclassics/spelunky-classic-pc-toolkit"
     },
     {
       "id": "CTC-67ce48c35110",
