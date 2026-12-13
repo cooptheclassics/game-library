@@ -1,0 +1,10 @@
+{
+  "id": "CTC-a433dee6996c",
+  "platform": "Nintendo 3DS",
+  "game": "Metroid: Samus Returns",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Have four hunters clear a single Metroid nest, with evacuation once the team meets the quota.",
+  "repository": "cooptheclassics/metroid-samus-returns-3ds-toolkit"
+}
