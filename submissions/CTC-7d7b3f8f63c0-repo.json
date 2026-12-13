@@ -1,0 +1,10 @@
+{
+  "id": "CTC-7d7b3f8f63c0",
+  "platform": "Genesis / Mega Drive",
+  "game": "ToeJam & Earl",
+  "original_mode": "2 co-op",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Four aliens explore the same floor and regroup at its elevator.",
+  "repository": "cooptheclassics/toejam-earl-genesis-toolkit"
+}
