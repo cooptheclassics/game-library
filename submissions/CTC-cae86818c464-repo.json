@@ -1,0 +1,10 @@
+{
+  "id": "CTC-cae86818c464",
+  "platform": "Nintendo 64",
+  "game": "Mystical Ninja Starring Goemon",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Let each of the four switchable heroes fight in a single dungeon chamber.",
+  "repository": "cooptheclassics/goemon-nintendo-64-toolkit"
+}
