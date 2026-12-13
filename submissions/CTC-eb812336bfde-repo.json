@@ -1,0 +1,10 @@
+{
+  "id": "CTC-eb812336bfde",
+  "platform": "Genesis / Mega Drive",
+  "game": "Landstalker",
+  "original_mode": "1 campaign",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Four adventurers operate floor switches and fight inside one isometric room.",
+  "repository": "cooptheclassics/landstalker-genesis-toolkit"
+}
