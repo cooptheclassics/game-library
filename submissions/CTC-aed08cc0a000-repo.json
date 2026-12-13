@@ -1,0 +1,10 @@
+{
+  "id": "CTC-aed08cc0a000",
+  "platform": "Arcade / Neo Geo",
+  "game": "Metal Slug (Neo Geo MVS, 1996)",
+  "original_mode": "2 co-op",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Four soldiers rescue prisoners in a single section of Mission 1.",
+  "repository": "cooptheclassics/metal-slug-arcade-toolkit"
+}
