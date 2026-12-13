@@ -1,0 +1,10 @@
+{
+  "id": "CTC-5850a427d51e",
+  "platform": "SNES",
+  "game": "Final Fantasy IV",
+  "original_mode": "1–2 battle controls",
+  "target_size": "4–5",
+  "evidence": "Code or tools",
+  "first_playable": "Give each player one active party member during a boss fight.",
+  "repository": "cooptheclassics/final-fantasy-iv-snes-toolkit"
+}
