@@ -1,0 +1,10 @@
+{
+  "id": "CTC-cbb3b4dfb2a0",
+  "platform": "SNES",
+  "game": "Donkey Kong Country",
+  "original_mode": "1–2 team or contest",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Give four Kongs simultaneous control on a short barrel-free jungle course.",
+  "repository": "cooptheclassics/donkey-kong-country-snes-toolkit"
+}
