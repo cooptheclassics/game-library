@@ -1,0 +1,10 @@
+{
+  "id": "CTC-404cc90cf180",
+  "platform": "Arcade / Neo Geo",
+  "game": "Moon Patrol (Irem)",
+  "original_mode": "1 active / 2 alternating",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Start four moon buggies on a shared autoscrolling course with ghosts for the other drivers.",
+  "repository": "cooptheclassics/moon-patrol-arcade-toolkit"
+}
