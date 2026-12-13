@@ -1,0 +1,10 @@
+{
+  "id": "CTC-e5c62442029b",
+  "platform": "NES",
+  "game": "Dr. Mario",
+  "original_mode": "2 versus",
+  "target_size": "4–8",
+  "evidence": "Code or tools",
+  "first_playable": "Run several bottles in separate clients and route garbage to live opponents.",
+  "repository": "cooptheclassics/dr-mario-nes-toolkit"
+}
