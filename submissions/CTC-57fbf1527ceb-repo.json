@@ -1,0 +1,10 @@
+{
+  "id": "CTC-57fbf1527ceb",
+  "platform": "Nintendo 3DS",
+  "game": "Fire Emblem Echoes: Shadows of Valentia",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Assign four commanders separate soldiers for one rout-the-enemy battle.",
+  "repository": "cooptheclassics/fire-emblem-echoes-3ds-toolkit"
+}
