@@ -1,0 +1,10 @@
+{
+  "id": "CTC-fab53f8df6b7",
+  "platform": "GameCube",
+  "game": "Fire Emblem: Path of Radiance",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Divide a deployed army among four commanders in one chapter, with a shared player phase.",
+  "repository": "cooptheclassics/fire-emblem-path-radiance-gamecube-toolkit"
+}
