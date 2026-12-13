@@ -1,0 +1,10 @@
+{
+  "id": "CTC-36af612d7a21",
+  "platform": "Game Boy / Color",
+  "game": "The Legend of Zelda: Oracle of Seasons",
+  "original_mode": "1 quest",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Four Links clear one overworld objective in a fixed season.",
+  "repository": "cooptheclassics/zelda-oracle-seasons-gbc-toolkit"
+}
