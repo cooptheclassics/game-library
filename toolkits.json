@@ -609,7 +609,7 @@
       "target_size": "4–5",
       "evidence": "Code or tools",
       "first_playable": "Start four or five different Kongs in Jungle Japes and let them split the color-coded banana routes.",
-      "repository": null
+      "repository": "cooptheclassics/donkey-kong-64-nintendo-64-toolkit"
     },
     {
       "id": "CTC-fa0261051252",
@@ -619,7 +619,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Make a four-glove relay where teammates throw and catch one ball across a short obstacle course.",
-      "repository": null
+      "repository": "cooptheclassics/glover-nintendo-64-toolkit"
     },
     {
       "id": "CTC-724ed3487d81",
