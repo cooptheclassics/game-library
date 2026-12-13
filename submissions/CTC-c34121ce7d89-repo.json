@@ -1,0 +1,10 @@
+{
+  "id": "CTC-c34121ce7d89",
+  "platform": "PlayStation",
+  "game": "Digimon World",
+  "original_mode": "1 adventure / 2 battle",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Expand the arena to four pet handlers in a two-on-two match.",
+  "repository": "cooptheclassics/digimon-world-ps1-toolkit"
+}
