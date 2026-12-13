@@ -1,0 +1,10 @@
+{
+  "id": "CTC-58ef8a210450",
+  "platform": "Game Boy Advance",
+  "game": "Pokémon FireRed / LeafGreen",
+  "original_mode": "1 story (link modes separate)",
+  "target_size": "4",
+  "evidence": "MP groundwork",
+  "first_playable": "Use GBA-PK Multiplayer for a four-trainer overworld meet-up and trade, then build a group objective on top.",
+  "repository": "cooptheclassics/pokemon-firered-leafgreen-gba-toolkit"
+}
