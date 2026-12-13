@@ -1,0 +1,10 @@
+{
+  "id": "CTC-5a8f4685fbbe",
+  "platform": "Game Boy Advance",
+  "game": "Castlevania: Harmony of Dissonance",
+  "original_mode": "1 campaign",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Give four hunters different subweapons in one boss arena.",
+  "repository": "cooptheclassics/castlevania-harmony-gba-toolkit"
+}
