@@ -1,0 +1,10 @@
+{
+  "id": "CTC-21d7e2022258",
+  "platform": "PlayStation 2",
+  "game": "Jak and Daxter: The Precursor Legacy",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "MP groundwork",
+  "first_playable": "Build a four-runner Power Cell relay on the OpenGOAL TeamRuns code.",
+  "repository": "cooptheclassics/jak-daxter-ps2-toolkit"
+}
