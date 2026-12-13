@@ -1,0 +1,10 @@
+{
+  "id": "CTC-d90bafad30c1",
+  "platform": "Genesis / Mega Drive",
+  "game": "Sonic 3 & Knuckles",
+  "original_mode": "1–2 (Tails assist)",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Use four characters in a special four-route act with a timed finish.",
+  "repository": "cooptheclassics/sonic-3-knuckles-genesis-toolkit"
+}
