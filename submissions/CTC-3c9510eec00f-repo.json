@@ -1,0 +1,10 @@
+{
+  "id": "CTC-3c9510eec00f",
+  "platform": "Nintendo 64",
+  "game": "Doom 64",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "MP groundwork",
+  "first_playable": "Start with a four-marine room clear on a Doom 64 EX map.",
+  "repository": "cooptheclassics/doom-64-nintendo-64-toolkit"
+}
