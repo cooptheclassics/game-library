@@ -29,7 +29,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Run four commandos through the opening side-scrolling segment.",
-      "repository": null
+      "repository": "cooptheclassics/contra-nes-toolkit"
     },
     {
       "id": "CTC-ab9fec5bdfb2",
@@ -489,7 +489,7 @@
       "target_size": "4–8",
       "evidence": "4+ documented",
       "first_playable": "Run an eight-person star hunt in one existing course with SM64CoopDX and a Lua scoring rule.",
-      "repository": null
+      "repository": "cooptheclassics/super-mario-64-nintendo-64-toolkit"
     },
     {
       "id": "CTC-068127a1bb6c",
