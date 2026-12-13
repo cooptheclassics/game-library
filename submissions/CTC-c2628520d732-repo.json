@@ -1,0 +1,10 @@
+{
+  "id": "CTC-c2628520d732",
+  "platform": "NES",
+  "game": "Super Mario Bros. 3",
+  "original_mode": "1–2 alternating, 2P battle",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Expand the compact Mario Bros. Battle room into a four-player shell-and-coin contest.",
+  "repository": "cooptheclassics/super-mario-bros-3-nes-toolkit"
+}
