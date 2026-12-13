@@ -3539,7 +3539,7 @@
       "target_size": "4",
       "evidence": "MP groundwork",
       "first_playable": "Run a four-knight relay in one zone. For shared boss HP, add and test enemy synchronization.",
-      "repository": null
+      "repository": "cooptheclassics/hollow-knight-pc-toolkit"
     },
     {
       "id": "CTC-836d121c7c2c",
@@ -3559,7 +3559,7 @@
       "target_size": "4",
       "evidence": "MP groundwork",
       "first_playable": "Build a four-wizard expedition with a shared wand cache and one biome exit.",
-      "repository": null
+      "repository": "cooptheclassics/noita-pc-toolkit"
     },
     {
       "id": "CTC-08f68f680f75",
