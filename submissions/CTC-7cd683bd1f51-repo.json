@@ -1,0 +1,10 @@
+{
+  "id": "CTC-7cd683bd1f51",
+  "platform": "PSP",
+  "game": "Final Fantasy Tactics: The War of the Lions",
+  "original_mode": "1 story / 2 link missions",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Give four players units in a single co-op Rendezvous mission.",
+  "repository": "cooptheclassics/ffa-war-lions-psp-toolkit"
+}
