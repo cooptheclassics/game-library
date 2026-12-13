@@ -1,0 +1,10 @@
+{
+  "id": "CTC-f400aa41907d",
+  "platform": "PlayStation 2",
+  "game": "Jak II",
+  "original_mode": "1",
+  "target_size": "4–8",
+  "evidence": "Code or tools",
+  "first_playable": "Set up a timed zoomer pursuit on a closed route through Haven City.",
+  "repository": "cooptheclassics/jak-ii-ps2-toolkit"
+}
