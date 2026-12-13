@@ -1,0 +1,10 @@
+{
+  "id": "CTC-d779b527ce06",
+  "platform": "Genesis / Mega Drive",
+  "game": "Ristar",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Give four players one vertical climb where they grab and release moving handholds.",
+  "repository": "cooptheclassics/ristar-genesis-toolkit"
+}
