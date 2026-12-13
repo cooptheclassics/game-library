@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "games": [
     {
       "id": "ehrgeiz",
       "title": "Ehrgeiz: God Bless the Ring",
-      "system": "PlayStation",
+      "system": "PlayStation", "players": [2, 3, 4],
       "edition": "USA · SLUS-00809",
       "mode": "Quest Mode · 2–4 online",
       "requirements": "Bring your USA CUE and BIN. Use RetroArch 1.22+ with PCSX ReARMed or Beetle PSX HW and your own BIOS.",
