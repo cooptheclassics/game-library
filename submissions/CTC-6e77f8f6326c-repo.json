@@ -1,0 +1,10 @@
+{
+  "id": "CTC-6e77f8f6326c",
+  "platform": "Nintendo 64",
+  "game": "Paper Mario",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Give Mario and three partners a turn apiece in a custom encounter.",
+  "repository": "cooptheclassics/paper-mario-nintendo-64-toolkit"
+}
