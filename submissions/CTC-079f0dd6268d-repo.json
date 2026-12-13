@@ -1,0 +1,10 @@
+{
+  "id": "CTC-079f0dd6268d",
+  "platform": "PC",
+  "game": "Cave Story",
+  "original_mode": "1 in original freeware",
+  "target_size": "4",
+  "evidence": "MP groundwork",
+  "first_playable": "Create a four-player room-clear challenge with separate weapons and one shared boss.",
+  "repository": "cooptheclassics/cave-story-pc-toolkit"
+}
