@@ -1,0 +1,10 @@
+{
+  "id": "CTC-ab9fec5bdfb2",
+  "platform": "NES",
+  "game": "Contra Force",
+  "original_mode": "2 co-op",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Give one of the four selectable squad members to each player.",
+  "repository": "cooptheclassics/contra-force-nes-toolkit"
+}
