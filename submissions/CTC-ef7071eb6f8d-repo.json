@@ -1,0 +1,10 @@
+{
+  "id": "CTC-ef7071eb6f8d",
+  "platform": "PlayStation",
+  "game": "Final Fantasy Tactics",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Give four players ownership of units in a custom battle.",
+  "repository": "cooptheclassics/final-fantasy-tactics-ps1-toolkit"
+}
