@@ -1,0 +1,10 @@
+{
+  "id": "CTC-b86d24a613fc",
+  "platform": "Nintendo 64",
+  "game": "Star Wars: Shadows of the Empire",
+  "original_mode": "1 campaign",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Fly four Rebel snowspeeders through one Hoth defense wave. Give one pilot the tow cable while three cover the approach.",
+  "repository": "cooptheclassics/shadows-empire-nintendo-64-toolkit"
+}
