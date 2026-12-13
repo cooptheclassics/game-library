@@ -1,0 +1,10 @@
+{
+  "id": "CTC-1d174683973e",
+  "platform": "PlayStation 2",
+  "game": "Dark Cloud",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Give four players party members on one dungeon floor and return to town together.",
+  "repository": "cooptheclassics/dark-cloud-ps2-toolkit"
+}
