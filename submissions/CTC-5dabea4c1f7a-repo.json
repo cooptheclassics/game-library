@@ -1,0 +1,10 @@
+{
+  "id": "CTC-5dabea4c1f7a",
+  "platform": "Arcade / Neo Geo",
+  "game": "Sinistar (Williams)",
+  "original_mode": "1 active / 2 alternating",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "One player mines, another gathers crystals and two intercept workers in the same asteroid field.",
+  "repository": "cooptheclassics/sinistar-arcade-toolkit"
+}
