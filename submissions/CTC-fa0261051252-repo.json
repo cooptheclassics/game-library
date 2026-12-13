@@ -1,0 +1,10 @@
+{
+  "id": "CTC-fa0261051252",
+  "platform": "Nintendo 64",
+  "game": "Glover",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Make a four-glove relay where teammates throw and catch one ball across a short obstacle course.",
+  "repository": "cooptheclassics/glover-nintendo-64-toolkit"
+}
