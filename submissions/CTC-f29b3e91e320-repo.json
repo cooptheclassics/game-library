@@ -1,0 +1,10 @@
+{
+  "id": "CTC-f29b3e91e320",
+  "platform": "Nintendo 64",
+  "game": "Super Mario 64",
+  "original_mode": "1",
+  "target_size": "4\u20138",
+  "evidence": "4+ documented",
+  "first_playable": "Run an eight-person star hunt in one existing course with SM64CoopDX and a Lua scoring rule.",
+  "repository": "cooptheclassics/super-mario-64-nintendo-64-toolkit"
+}
