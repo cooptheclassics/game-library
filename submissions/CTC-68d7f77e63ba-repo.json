@@ -1,0 +1,10 @@
+{
+  "id": "CTC-68d7f77e63ba",
+  "platform": "NES",
+  "game": "Mega Man 2",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Build a four-robot boss gauntlet with different weapons and a common boss health bar.",
+  "repository": "cooptheclassics/mega-man-2-nes-toolkit"
+}
