@@ -1,0 +1,10 @@
+{
+  "id": "CTC-30d3bc852b8a",
+  "platform": "PlayStation",
+  "game": "Legend of Mana",
+  "original_mode": "1–2",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Let four adventurers clear one side-view stage, using the guest hero as a control template.",
+  "repository": "cooptheclassics/legend-of-mana-ps1-toolkit"
+}
