@@ -1,0 +1,10 @@
+{
+  "id": "CTC-03ae58ee65b4",
+  "platform": "Arcade / Neo Geo",
+  "game": "Defender (Williams, original)",
+  "original_mode": "1 active / 2 alternating",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Four ships fly the same looping landscape, escorting and catching abducted humans.",
+  "repository": "cooptheclassics/defender-arcade-toolkit"
+}
