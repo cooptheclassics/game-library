@@ -1,0 +1,10 @@
+{
+  "id": "CTC-93745ba19b10",
+  "platform": "Game Boy / Color",
+  "game": "The Legend of Zelda: Link's Awakening DX",
+  "original_mode": "1 quest",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Four Links operate switches and fight together in one room.",
+  "repository": "cooptheclassics/zelda-links-awakening-gbc-toolkit"
+}
