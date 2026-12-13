@@ -1,0 +1,10 @@
+{
+  "id": "CTC-0cab44c12637",
+  "platform": "Nintendo 64",
+  "game": "Ogre Battle 64: Person of Lordly Caliber",
+  "original_mode": "1",
+  "target_size": "4–8",
+  "evidence": "Code or tools",
+  "first_playable": "Give each commander a deployed unit and let the group capture towns on a single real-time map.",
+  "repository": "cooptheclassics/ogre-battle-64-nintendo-64-toolkit"
+}
