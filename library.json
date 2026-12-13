@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 2,
+  "revision": 3,
   "games": [
     {
       "id": "ehrgeiz",
@@ -9,7 +9,7 @@
       "edition": "USA · SLUS-00809",
       "mode": "Quest Mode · 2–4 online",
       "requirements": "Bring your USA CUE and BIN. Use RetroArch 1.22+ with PCSX ReARMed or Beetle PSX HW and your own BIOS.",
-      "repository": "ehrgeiz",
+      "repository": "ehrgeiz-god-bless-the-ring-playstation-toolkit",
       "tag": "v0.1.0",
       "private": true,
       "kits": {
