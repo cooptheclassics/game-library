@@ -1,0 +1,10 @@
+{
+  "id": "CTC-cb5c95d77916",
+  "platform": "PlayStation 2",
+  "game": "The Lord of the Rings: The Two Towers",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "MP groundwork",
+  "first_playable": "Add four heroes to a defense of Balin’s Tomb on top of the existing two-player couch co-op alpha.",
+  "repository": "cooptheclassics/lotr-two-towers-ps2-toolkit"
+}
