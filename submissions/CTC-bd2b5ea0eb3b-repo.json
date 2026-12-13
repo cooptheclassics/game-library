@@ -1,0 +1,10 @@
+{
+  "id": "CTC-bd2b5ea0eb3b",
+  "platform": "Xbox",
+  "game": "Halo: Combat Evolved",
+  "original_mode": "1–2 Xbox campaign, separate MP",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Make one two-Warthog rescue on a Halo ring using the PC MCC toolchain.",
+  "repository": "cooptheclassics/halo-ce-xbox-toolkit"
+}
