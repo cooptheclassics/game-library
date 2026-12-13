@@ -1,0 +1,10 @@
+{
+  "id": "CTC-dd60c43814f1",
+  "platform": "Game Boy / Color",
+  "game": "Pokémon Red / Blue",
+  "original_mode": "1 story / 2 link",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Four trainers enter a round-robin link arena in paired battles.",
+  "repository": "cooptheclassics/pokemon-red-blue-gbc-toolkit"
+}
