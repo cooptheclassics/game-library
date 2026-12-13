@@ -9,7 +9,7 @@
       "target_size": "4",
       "evidence": "4+ documented",
       "first_playable": "Battle City Reforged already supports four tank drivers on one PC.",
-      "repository": null
+      "repository": "cooptheclassics/battle-city-nes-toolkit"
     },
     {
       "id": "CTC-b5b739e6d108",
@@ -39,7 +39,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Give one of the four selectable squad members to each player.",
-      "repository": null
+      "repository": "cooptheclassics/contra-force-nes-toolkit"
     },
     {
       "id": "CTC-e25010ef3f1e",
