@@ -1,0 +1,10 @@
+{
+  "id": "CTC-d4cf59e08270",
+  "platform": "Nintendo 3DS",
+  "game": "The Legend of Zelda: Ocarina of Time 3D",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "MP groundwork",
+  "first_playable": "Give four Links one room-clear goal in the 3DS multiplayer fork.",
+  "repository": "cooptheclassics/zelda-oot3d-3ds-toolkit"
+}
