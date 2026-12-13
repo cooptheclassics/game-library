@@ -1,0 +1,10 @@
+{
+  "id": "CTC-e8675581b4d7",
+  "platform": "Game Boy Advance",
+  "game": "Pokémon Mystery Dungeon: Red Rescue Team",
+  "original_mode": "1 dungeon",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Four players submit moves for four recruited team members on one ordinary floor.",
+  "repository": "cooptheclassics/pmd-red-rescue-gba-toolkit"
+}
