@@ -1,0 +1,10 @@
+{
+  "id": "CTC-3a3ea152e11f",
+  "platform": "Wii",
+  "game": "Rhythm Heaven Fever",
+  "original_mode": "1–2 depending on minigame",
+  "target_size": "4–8",
+  "evidence": "Code or tools",
+  "first_playable": "Give each player a percussion part on one clock, then score the ensemble.",
+  "repository": "cooptheclassics/rhythm-heaven-fever-wii-toolkit"
+}
