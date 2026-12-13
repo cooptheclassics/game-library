@@ -1,0 +1,10 @@
+{
+  "id": "CTC-11c04f9ba49f",
+  "platform": "Nintendo DS",
+  "game": "Castlevania: Order of Ecclesia",
+  "original_mode": "1 story",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Four Shanoas equip complementary glyphs against a single boss.",
+  "repository": "cooptheclassics/castlevania-order-ds-toolkit"
+}
