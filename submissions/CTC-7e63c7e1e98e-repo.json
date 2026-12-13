@@ -1,0 +1,10 @@
+{
+  "id": "CTC-7e63c7e1e98e",
+  "platform": "Nintendo 64",
+  "game": "The Legend of Zelda: Majora's Mask",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "MP groundwork",
+  "first_playable": "Give four players a one-cycle Termina scavenger hunt using Zelda64 Online's time-sync mode.",
+  "repository": "cooptheclassics/zelda-majoras-mask-nintendo-64-toolkit"
+}
