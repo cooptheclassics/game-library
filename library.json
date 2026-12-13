@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "games": [
+    {
+      "id": "ehrgeiz",
+      "title": "Ehrgeiz: God Bless the Ring",
+      "system": "PlayStation",
+      "edition": "USA · SLUS-00809",
+      "mode": "Quest Mode · 2–4 online",
+      "requirements": "Bring your USA CUE and BIN. Use RetroArch 1.22+ with PCSX ReARMed or Beetle PSX HW and your own BIOS.",
+      "repository": "ehrgeiz",
+      "tag": "v0.1.0",
+      "private": true,
+      "kits": {
+        "windows-x86_64": {
+          "asset": "Ehrgeiz-Coop-Kit.zip",
+          "sha256": "e8c8f82c362121470e5d1d728988b6630184fb551805a3830aabac280ef0af93",
+          "folder": "Ehrgeiz-Coop-Kit",
+          "entry": "Start Co-op.cmd"
+        }
+      }
+    }
+  ]
+}
