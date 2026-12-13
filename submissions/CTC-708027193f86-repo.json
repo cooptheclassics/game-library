@@ -1,0 +1,10 @@
+{
+  "id": "CTC-708027193f86",
+  "platform": "SNES",
+  "game": "The Legend of Zelda: A Link to the Past",
+  "original_mode": "1 campaign",
+  "target_size": "4",
+  "evidence": "MP groundwork",
+  "first_playable": "Use ALttP Online as the starting point for a four-Link room with shared combat.",
+  "repository": "cooptheclassics/the-legend-of-zelda-a-link-to-the-past-snes-toolkit"
+}
