@@ -1,0 +1,10 @@
+{
+  "id": "CTC-96c2e4fbce0e",
+  "platform": "Genesis / Mega Drive",
+  "game": "Shining Force",
+  "original_mode": "1 campaign",
+  "target_size": "4–8",
+  "evidence": "Code or tools",
+  "first_playable": "Give every player a few units in one set-piece battle.",
+  "repository": "cooptheclassics/shining-force-genesis-toolkit"
+}
