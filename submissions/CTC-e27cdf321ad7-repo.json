@@ -1,0 +1,10 @@
+{
+  "id": "CTC-e27cdf321ad7",
+  "platform": "Wii",
+  "game": "Donkey Kong Country Returns",
+  "original_mode": "1–2",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Run a four-Kong platforming stage with shared exits and synchronized respawn barrels.",
+  "repository": "cooptheclassics/dk-country-returns-wii-toolkit"
+}
