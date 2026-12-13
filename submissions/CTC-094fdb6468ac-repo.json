@@ -1,0 +1,10 @@
+{
+  "id": "CTC-094fdb6468ac",
+  "platform": "Wii",
+  "game": "Super Mario Galaxy",
+  "original_mode": "1 + pointer assist",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Put four independent collectible hunters on one spherical planetoid.",
+  "repository": "cooptheclassics/super-mario-galaxy-wii-toolkit"
+}
