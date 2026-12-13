@@ -1,0 +1,10 @@
+{
+  "id": "CTC-04be95f30e47",
+  "platform": "PC",
+  "game": "Fallout Tactics: Brotherhood of Steel",
+  "original_mode": "1 campaign, separate MP",
+  "target_size": "4",
+  "evidence": "4+ documented",
+  "first_playable": "Give four recruits different skills for one bunker assault.",
+  "repository": "cooptheclassics/fallout-tactics-pc-toolkit"
+}
