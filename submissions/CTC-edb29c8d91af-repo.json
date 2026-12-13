@@ -1,0 +1,10 @@
+{
+  "id": "CTC-edb29c8d91af",
+  "platform": "Arcade / Neo Geo",
+  "game": "Out Run (Sega, 1986)",
+  "original_mode": "1 driver",
+  "target_size": "4–8",
+  "evidence": "Code or tools",
+  "first_playable": "Use CannonBall for a timed pack race. Render the other cars as non-colliding opponents on a preselected route.",
+  "repository": "cooptheclassics/out-run-arcade-toolkit"
+}
