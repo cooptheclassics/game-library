@@ -1,0 +1,10 @@
+{
+  "id": "CTC-f9a40aac0073",
+  "platform": "Sega Dreamcast",
+  "game": "Sonic Adventure",
+  "original_mode": "1 main / limited 2P Tails",
+  "target_size": "4",
+  "evidence": "4+ documented",
+  "first_playable": "Build a four-character Emerald Coast run on SADX Multiplayer.",
+  "repository": "cooptheclassics/sonic-adventure-dreamcast-toolkit"
+}
