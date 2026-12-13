@@ -1,0 +1,10 @@
+{
+  "id": "CTC-67ce48c35110",
+  "platform": "PC",
+  "game": "Star Wars: Dark Forces",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Rebuild a detention-block rescue with two fire teams and a shared extraction lift.",
+  "repository": "cooptheclassics/dark-forces-pc-toolkit"
+}
