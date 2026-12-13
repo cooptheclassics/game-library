@@ -1,0 +1,10 @@
+{
+  "id": "CTC-2054d56eacb1",
+  "platform": "SNES",
+  "game": "Final Fantasy VI",
+  "original_mode": "1–2 battle controls",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Give each active party member an independent battle controller.",
+  "repository": "cooptheclassics/final-fantasy-vi-snes-toolkit"
+}
