@@ -1,0 +1,10 @@
+{
+  "id": "CTC-ec937e9c8487",
+  "platform": "Nintendo 64",
+  "game": "Aidyn Chronicles: The First Mage",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Each participant commands one character in a four-member tactical encounter.",
+  "repository": "cooptheclassics/aidyn-chronicles-nintendo-64-toolkit"
+}
