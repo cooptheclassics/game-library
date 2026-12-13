@@ -1,0 +1,10 @@
+{
+  "id": "CTC-ddfd7c7c64f5",
+  "platform": "Arcade / Neo Geo",
+  "game": "Robotron: 2084 (Williams)",
+  "original_mode": "1 active / 2 alternating",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Four twin-stick players enter from different corners and protect the same family.",
+  "repository": "cooptheclassics/robotron-arcade-toolkit"
+}
