@@ -1,0 +1,10 @@
+{
+  "id": "CTC-281b3c8403c9",
+  "platform": "PlayStation 2",
+  "game": "Final Fantasy XII",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Give four players the three party members and a guest in one hunt.",
+  "repository": "cooptheclassics/final-fantasy-xii-ps2-toolkit"
+}
