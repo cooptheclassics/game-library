@@ -1,0 +1,10 @@
+{
+  "id": "CTC-40be01a2d3de",
+  "platform": "Nintendo 64",
+  "game": "Banjo-Tooie",
+  "original_mode": "1 campaign. 4 minigames",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Build a four-person temple challenge around two separated Banjo-and-Kazooie pairs.",
+  "repository": "cooptheclassics/banjo-tooie-nintendo-64-toolkit"
+}
