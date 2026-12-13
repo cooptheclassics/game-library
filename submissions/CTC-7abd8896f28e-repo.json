@@ -1,0 +1,10 @@
+{
+  "id": "CTC-7abd8896f28e",
+  "platform": "Xbox",
+  "game": "Star Wars: Republic Commando",
+  "original_mode": "1 campaign, separate MP",
+  "target_size": "4",
+  "evidence": "MP groundwork",
+  "first_playable": "Put a player in each Delta Squad role for one breach, slice and extraction.",
+  "repository": "cooptheclassics/republic-commando-xbox-toolkit"
+}
