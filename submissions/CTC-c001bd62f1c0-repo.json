@@ -1,0 +1,10 @@
+{
+  "id": "CTC-c001bd62f1c0",
+  "platform": "PlayStation",
+  "game": "Driver 2",
+  "original_mode": "1 story / 2 driving",
+  "target_size": "4–8",
+  "evidence": "Code or tools",
+  "first_playable": "Run a cops-and-robbers chase in one city with a human getaway driver.",
+  "repository": "cooptheclassics/driver-2-ps1-toolkit"
+}
