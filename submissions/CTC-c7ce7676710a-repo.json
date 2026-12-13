@@ -1,0 +1,10 @@
+{
+  "id": "CTC-c7ce7676710a",
+  "platform": "Nintendo 64",
+  "game": "Blast Corps",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Give four drivers different demolition vehicles on the same carrier route.",
+  "repository": "cooptheclassics/blast-corps-nintendo-64-toolkit"
+}
