@@ -1,0 +1,10 @@
+{
+  "id": "CTC-95d1e954dd13",
+  "platform": "NES",
+  "game": "Final Fantasy III",
+  "original_mode": "1 campaign",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Give each player one job-changing hero in battles.",
+  "repository": "cooptheclassics/final-fantasy-iii-nes-toolkit"
+}
