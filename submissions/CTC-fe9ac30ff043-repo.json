@@ -1,0 +1,10 @@
+{
+  "id": "CTC-fe9ac30ff043",
+  "platform": "Wii",
+  "game": "Metroid Prime 3: Corruption",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Put four bounty hunters in one defense encounter and make the host own the room state.",
+  "repository": "cooptheclassics/metroid-prime-3-wii-toolkit"
+}
