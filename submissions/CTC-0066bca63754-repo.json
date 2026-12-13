@@ -1,0 +1,10 @@
+{
+  "id": "CTC-0066bca63754",
+  "platform": "Nintendo 64",
+  "game": "Banjo-Kazooie",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "MP groundwork",
+  "first_playable": "Send two pairs to collect Jiggies on opposite sides of Treasure Trove Cove.",
+  "repository": "cooptheclassics/banjo-kazooie-nintendo-64-toolkit"
+}
