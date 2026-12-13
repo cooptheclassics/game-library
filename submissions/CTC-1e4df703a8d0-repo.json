@@ -1,0 +1,10 @@
+{
+  "id": "CTC-1e4df703a8d0",
+  "platform": "Wii",
+  "game": "The Legend of Zelda: Skyward Sword",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Put four trainees in the training hall with independently aimed swords and shared targets.",
+  "repository": "cooptheclassics/zelda-skyward-sword-wii-toolkit"
+}
