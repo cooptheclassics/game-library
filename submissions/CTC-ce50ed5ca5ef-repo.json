@@ -1,0 +1,10 @@
+{
+  "id": "CTC-ce50ed5ca5ef",
+  "platform": "Nintendo 64",
+  "game": "Space Station Silicon Valley",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Assign four players different robot animals in a small enclosure with a shared objective.",
+  "repository": "cooptheclassics/space-station-silicon-valley-nintendo-64-toolkit"
+}
