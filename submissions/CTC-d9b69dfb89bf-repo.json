@@ -1,0 +1,10 @@
+{
+  "id": "CTC-d9b69dfb89bf",
+  "platform": "Nintendo 64",
+  "game": "Castlevania: Legacy of Darkness",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Put Cornell, Henry, Carrie and Reinhardt on the same Castle Wall stretch with one common exit.",
+  "repository": "cooptheclassics/castlevania-legacy-nintendo-64-toolkit"
+}
