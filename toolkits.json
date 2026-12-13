@@ -59,7 +59,7 @@
       "target_size": "4–8",
       "evidence": "Code or tools",
       "first_playable": "Run several bottles in separate clients and route garbage to live opponents.",
-      "repository": null
+      "repository": "cooptheclassics/dr-mario-nes-toolkit"
     },
     {
       "id": "CTC-aa0975d1f7a8",
@@ -69,7 +69,7 @@
       "target_size": "4",
       "evidence": "Code or tools",
       "first_playable": "Assign each of the four Warriors of Light a battle command menu.",
-      "repository": null
+      "repository": "cooptheclassics/final-fantasy-nes-toolkit"
     },
     {
       "id": "CTC-95d1e954dd13",
