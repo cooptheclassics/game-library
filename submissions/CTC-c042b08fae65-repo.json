@@ -1,0 +1,10 @@
+{
+  "id": "CTC-c042b08fae65",
+  "platform": "PC",
+  "game": "Enter the Gungeon",
+  "original_mode": "1–2 local",
+  "target_size": "4",
+  "evidence": "Code or tools",
+  "first_playable": "Stage a four-Gungeoneer boss room with individual loadouts and shared keys.",
+  "repository": "cooptheclassics/enter-gungeon-pc-toolkit"
+}
