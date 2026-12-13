@@ -1,0 +1,10 @@
+{
+  "id": "CTC-4260336738fd",
+  "platform": "PC",
+  "game": "Wolfenstein 3D",
+  "original_mode": "1",
+  "target_size": "4",
+  "evidence": "4+ documented",
+  "first_playable": "Build a four-way castle escape around a single shared key and exit.",
+  "repository": "cooptheclassics/wolfenstein-3d-pc-toolkit"
+}
